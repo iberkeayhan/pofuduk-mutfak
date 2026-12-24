@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="170" viewBox="0 0 760 170" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<radialGradient id="merdane-temas"><stop offset="0%" stop-color="#653719" stop-opacity="0.34"/><stop offset="73%" stop-color="#774929" stop-opacity="0.18020000000000003"/><stop offset="100%" stop-color="#754728" stop-opacity="0"/></radialGradient>
+<linearGradient id="merdane-govde" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#E9BC7E"/><stop offset="16%" stop-color="#FFE3AC"/><stop offset="38%" stop-color="#F3C587"/><stop offset="70%" stop-color="#D39654"/><stop offset="90%" stop-color="#AF6E3C"/><stop offset="100%" stop-color="#BC8049"/></linearGradient>
+<linearGradient id="merdane-sap" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#D49A5C"/><stop offset="22%" stop-color="#F0BE80"/><stop offset="58%" stop-color="#C07C44"/><stop offset="100%" stop-color="#8E522D"/></linearGradient>
+<linearGradient id="merdane-bilezik" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#B77843"/><stop offset="30%" stop-color="#D89B5D"/><stop offset="100%" stop-color="#7E4727"/></linearGradient>
+<radialGradient id="merdane-un"><stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.9"/><stop offset="55%" stop-color="#FFFFFF" stop-opacity="0.5"/><stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
+</defs>
+<ellipse cx="384" cy="142" rx="330" ry="24" fill="url(#merdane-temas)" />
+<path d="M152 66C132 62 120 60 104 56C82 48 50 44 32 54C14 64 12 104 30 116C50 128 82 122 104 114C120 110 132 108 152 104Z" fill="url(#merdane-sap)" stroke="#8A5230" stroke-width="3.5"/><path d="M34 68Q62 58 100 68" fill="none" stroke="#FFDDA6" stroke-width="5" opacity=".8"/><path d="M40 100Q70 106 98 98" fill="none" stroke="#9A5C33" stroke-width="3" opacity=".5"/><path d="M136 54Q152 50 164 54V116Q150 120 136 116Q130 85 136 54Z" fill="url(#merdane-bilezik)" stroke="#8A5230" stroke-width="3"/>
+<g transform="translate(760 0) scale(-1 1)"><path d="M152 66C132 62 120 60 104 56C82 48 50 44 32 54C14 64 12 104 30 116C50 128 82 122 104 114C120 110 132 108 152 104Z" fill="url(#merdane-sap)" stroke="#8A5230" stroke-width="3.5"/><path d="M34 68Q62 58 100 68" fill="none" stroke="#FFDDA6" stroke-width="5" opacity=".8"/><path d="M40 100Q70 106 98 98" fill="none" stroke="#9A5C33" stroke-width="3" opacity=".5"/><path d="M136 54Q152 50 164 54V116Q150 120 136 116Q130 85 136 54Z" fill="url(#merdane-bilezik)" stroke="#8A5230" stroke-width="3"/></g>
+<path d="M160 30C164 25 170 24 178 24Q380 18 582 24C590 24 597 26 600 31C609 62 609 108 600 139C597 144 590 146 582 146Q380 152 178 146C170 146 163 145 160 140C151 108 151 62 160 30Z" fill="url(#merdane-govde)" stroke="#925834" stroke-width="3.5"/>
+<path d="M182 60Q290 50 396 58T574 54M196 104Q300 112 376 104M430 112Q510 118 580 108M470 80Q520 74 566 80" fill="none" stroke="#B9793F" stroke-width="4" opacity=".5"/>
+<path d="M236 82C262 72 292 74 312 82C292 92 260 93 236 82Z" fill="none" stroke="#B9793F" stroke-width="3.5" opacity=".5"/>
+<path d="M178 40Q330 33 470 37M496 37Q520 37 540 38" fill="none" stroke="#FFF4D2" stroke-width="7" opacity=".85"/>
+<g fill="url(#merdane-un)" opacity=".85"><ellipse cx="410" cy="92" rx="76" ry="22" transform="rotate(-6 410 92)"/><ellipse cx="238" cy="120" rx="50" ry="14"/><ellipse cx="548" cy="66" rx="40" ry="16" transform="rotate(8 548 66)"/></g>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="130" height="100" viewBox="0 0 130 100" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<radialGradient id="kto-t"><stop offset="0%" stop-color="#653719" stop-opacity="0.34"/><stop offset="73%" stop-color="#774929" stop-opacity="0.18020000000000003"/><stop offset="100%" stop-color="#754728" stop-opacity="0"/></radialGradient><radialGradient id="kto-k" cx="39%" cy="32%" r="73%" fx="27%" fy="21%"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="45%" stop-color="#FFF8E8"/><stop offset="80%" stop-color="#F7E4BF"/><stop offset="100%" stop-color="#E3C692"/></radialGradient>
+</defs>
+<ellipse cx="66" cy="66" rx="58" ry="26" fill="url(#kto-t)"/><g transform="translate(64 54)"><path d="M-52 14C-56 -4 -40 -14 -30 -16C-26 -34 -4 -42 8 -34C10 -44 24 -46 24 -36C40 -32 40 -18 34 -12C52 -8 58 8 50 18C40 32 -40 34 -52 14Z" fill="url(#kto-k)" stroke="#CBA873" stroke-width="3.2"/><path d="M-34 4Q-26 -8 -10 -8M-14 -18Q-4 -30 10 -26M8 4Q26 6 34 -2" fill="none" stroke="#FFFFFF" stroke-width="6"/><path d="M-38 18Q0 30 38 16" fill="none" stroke="#DDBE8B" stroke-width="5" opacity=".6"/></g>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="560" viewBox="0 0 420 560" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+  <linearGradient id="sef-agiz-gulumse-dudak" x1="14%" y1="0%" x2="78%" y2="100%">
+    <stop offset="0%" stop-color="#92644A"/>
+    <stop offset="49%" stop-color="#694534"/>
+    <stop offset="100%" stop-color="#84583E"/>
+  </linearGradient>
+</defs>
+<path d="M183 298 Q196 316 213 300 Q232 312 244 291" fill="none" stroke="url(#sef-agiz-gulumse-dudak)" stroke-width="3.5"/>
+</svg>

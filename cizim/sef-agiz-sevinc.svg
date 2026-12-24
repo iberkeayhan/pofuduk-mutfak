@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="560" viewBox="0 0 420 560" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+  <linearGradient id="sef-agiz-sevinc-damak" x1="14%" y1="0%" x2="78%" y2="100%">
+    <stop offset="0%" stop-color="#583831"/>
+    <stop offset="65%" stop-color="#764438"/>
+    <stop offset="100%" stop-color="#A15F4B"/>
+  </linearGradient>
+  <radialGradient id="sef-agiz-sevinc-dil" cx="39%" cy="32%" r="73%" fx="27%" fy="21%">
+    <stop offset="0%" stop-color="#FFC1A1"/>
+    <stop offset="65%" stop-color="#EF9984"/>
+    <stop offset="100%" stop-color="#D57B68"/>
+  </radialGradient>
+</defs>
+<path d="M182 291 Q209 302 243 286 C249 304 236 323 218 326 C197 329 182 312 182 291Z" fill="url(#sef-agiz-sevinc-damak)" stroke="#74503B" stroke-width="3.5"/>
+<path d="M195 313 Q203 302 214 307 Q226 297 238 304 Q232 319 220 322 Q205 325 195 313Z" fill="url(#sef-agiz-sevinc-dil)"/>
+</svg>

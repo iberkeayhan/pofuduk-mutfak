@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="260" viewBox="0 0 260 260" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<radialGradient id="kesici-temas"><stop offset="0%" stop-color="#653719" stop-opacity="0.4"/><stop offset="73%" stop-color="#774929" stop-opacity="0.21200000000000002"/><stop offset="100%" stop-color="#754728" stop-opacity="0"/></radialGradient>
+<radialGradient id="kesici-celik" cx="39%" cy="32%" r="73%" fx="27%" fy="21%"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="40%" stop-color="#E9F1EF"/><stop offset="78%" stop-color="#BCCECC"/><stop offset="100%" stop-color="#8FA7A6"/></radialGradient>
+<linearGradient id="kesici-ic" x1="14%" y1="0%" x2="78%" y2="100%"><stop offset="0%" stop-color="#C2D2D0"/><stop offset="50%" stop-color="#EDF4F2"/><stop offset="100%" stop-color="#FFFFFF"/></linearGradient>
+<linearGradient id="kesici-sap" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#FFB9A8"/><stop offset="28%" stop-color="#F98D7C"/><stop offset="66%" stop-color="#E4635A"/><stop offset="100%" stop-color="#AF403C"/></linearGradient>
+<linearGradient id="kesici-metal" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="45%" stop-color="#D3DFDD"/><stop offset="100%" stop-color="#849D9C"/></linearGradient>
+<radialGradient id="kesici-gobek" cx="39%" cy="32%" r="73%" fx="27%" fy="21%"><stop offset="0%" stop-color="#FFF1A8"/><stop offset="60%" stop-color="#F9C740"/><stop offset="100%" stop-color="#D08E1E"/></radialGradient>
+</defs>
+<ellipse cx="82" cy="214" rx="68" ry="15" fill="url(#kesici-temas)" />
+<circle cx="70" cy="158" r="56" fill="url(#kesici-celik)" stroke="#7C9594" stroke-width="3.5"/>
+<circle cx="70" cy="158" r="42" fill="url(#kesici-ic)" stroke="#A5BAB8" stroke-width="2.5"/>
+<path d="M70 158L38 130A43 43 0 0 1 58 117ZM70 158L102 186A43 43 0 0 1 82 199Z" fill="#FFFFFF" opacity=".85"/>
+<path d="M23 150Q28 124 50 113" fill="none" stroke="#FFFFFF" stroke-width="5" />
+<g transform="translate(70 158) rotate(-39.5)">
+<path d="M-14 6Q-14 22 4 23L52 20L78 18V-10Z" fill="#4F3A34" opacity=".2" transform="translate(0 6)"/>
+<path d="M0 -16Q-17 -15 -17 0Q-17 15 0 16L46 13Q58 22 74 18V-18Q58 -22 46 -13Z" fill="url(#kesici-metal)" stroke="#7C9594" stroke-width="3.5"/>
+<path d="M2 -8L44 -6" fill="none" stroke="#FFFFFF" stroke-width="4" />
+<path d="M74 -21Q82 -25 88 -21V21Q82 25 74 21Q71 0 74 -21Z" fill="url(#kesici-metal)" stroke="#7C9594" stroke-width="3.5"/>
+<path d="M88 -17C104 -22 116 -15 134 -16C154 -18 172 -26 192 -23C212 -19 218 -9 217 2C216 15 208 23 192 24C172 26 154 17 134 17C116 16 104 22 88 17Z" fill="url(#kesici-sap)" stroke="#A9423C" stroke-width="3.5"/>
+<path d="M100 -9Q120 -8 138 -8Q164 -11 184 -14" fill="none" stroke="#FFE9E0" stroke-width="6" opacity=".9"/>
+<circle cx="199" cy="1" r="6.5" fill="#8E322F"/>
+<circle r="10" fill="url(#kesici-gobek)" stroke="#B57C1C" stroke-width="3"/><circle cx="-3" cy="-3" r="2.6" fill="#FFFDEB"/>
+</g>
+</svg>

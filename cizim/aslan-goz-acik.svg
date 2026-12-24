@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="620" viewBox="0 0 560 620" stroke-linecap="round" stroke-linejoin="round">
+<defs><radialGradient id="aslan-goz-acik-ak"><stop stop-color="#FFFFFF"/><stop offset="1" stop-color="#F0DAC2"/></radialGradient><radialGradient id="aslan-goz-acik-iris" cx="35%" cy="27%" r="75%"><stop stop-color="#A47A49"/><stop offset=".55" stop-color="#68482E"/><stop offset="1" stop-color="#A37143"/></radialGradient></defs>
+<g id="aslan-goz-acik-sol" transform="translate(214 259)"><ellipse rx="31" ry="37" fill="url(#aslan-goz-acik-ak)" stroke="#946641" stroke-width="4"/><ellipse cx="3" cy="0" rx="23" ry="29" fill="url(#aslan-goz-acik-iris)"/><ellipse cx="4" cy="0" rx="15" ry="21" fill="#32221B"/><ellipse cx="-4" cy="-13" rx="9" ry="10" fill="#FFFDF2"/><ellipse cx="13" cy="12" rx="4" ry="4.5" fill="#FCE7C3"/><path d="M-27 -13Q-35 -18 -38 -25M-18 -28Q-23 -34 -25 -36" fill="none" stroke="#805737" stroke-width="4"/></g><use href="#aslan-goz-acik-sol" transform="translate(560 0) scale(-1 1)"/>
+
+</svg>

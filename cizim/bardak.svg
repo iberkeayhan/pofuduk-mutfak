@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="420" viewBox="0 0 300 420" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<radialGradient id="bardak-temas40"><stop offset="0%" stop-color="#653719" stop-opacity="0.4"/><stop offset="73%" stop-color="#774929" stop-opacity="0.21000000000000002"/><stop offset="100%" stop-color="#754728" stop-opacity="0"/></radialGradient>
+</defs>
+<ellipse cx="154" cy="392" rx="122" ry="19" fill="url(#bardak-temas40)"/><path d="M34 50L62 366Q66 392 150 392Q234 392 238 366L266 50Z" fill="#FFFFFF" opacity=".32"/><path d="M62 366Q66 392 150 392Q234 392 238 366L236 372Q220 380 150 380Q80 380 63 372Z" fill="#FFFFFF" opacity=".7"/><ellipse cx="150" cy="50" rx="116" ry="22" fill="#FFFFFF" fill-opacity=".25" stroke="#A98468" stroke-width="3.5"/><path d="M34 50L62 366Q66 392 150 392Q234 392 238 366L266 50" fill="none" stroke="#A98468" stroke-width="3.5" opacity="0.6" />
+</svg>

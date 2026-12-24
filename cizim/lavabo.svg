@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="700" viewBox="0 0 900 700" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<radialGradient id="lavabo-temas"><stop offset="0%" stop-color="#653719" stop-opacity="0.42"/><stop offset="73%" stop-color="#774929" stop-opacity="0.223"/><stop offset="100%" stop-color="#754728" stop-opacity="0"/></radialGradient>
+<linearGradient id="lavabo-seramik" x1="14%" y1="0%" x2="78%" y2="100%"><stop offset="0%" stop-color="#FFFFF8"/><stop offset="40%" stop-color="#FFF8E8"/><stop offset="74%" stop-color="#EFDFC6"/><stop offset="100%" stop-color="#CDB596"/></linearGradient>
+<linearGradient id="lavabo-on" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#D9C2A0" stop-opacity=".1"/><stop offset="60%" stop-color="#C9AC86" stop-opacity=".32"/><stop offset="100%" stop-color="#A98A65" stop-opacity=".5"/></linearGradient>
+<linearGradient id="lavabo-ic" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#B9A587"/><stop offset="20%" stop-color="#D6C5A9"/><stop offset="52%" stop-color="#EADCC4"/><stop offset="100%" stop-color="#FBF2DF"/></linearGradient>
+<clipPath id="lavabo-kirp"><path d="M84 312C82 280 100 264 134 262Q450 252 766 262C800 264 818 280 816 312L800 508C796 556 768 578 720 582Q450 598 180 582C132 578 104 556 100 508Z"/></clipPath>
+<linearGradient id="lavabo-duvar" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#8F7A60" stop-opacity=".55"/><stop offset="100%" stop-color="#B39C7D" stop-opacity=".2"/></linearGradient>
+<radialGradient id="lavabo-taban"><stop offset="0%" stop-color="#FFFFF6" stop-opacity=".95"/><stop offset="60%" stop-color="#FFFBEC" stop-opacity=".55"/><stop offset="100%" stop-color="#FFF6E2" stop-opacity="0"/></radialGradient>
+<linearGradient id="lavabo-su" x1="14%" y1="0%" x2="78%" y2="100%"><stop offset="0%" stop-color="#E8FAFF" stop-opacity=".85"/><stop offset="50%" stop-color="#B6E4EE" stop-opacity=".7"/><stop offset="100%" stop-color="#82C6D8" stop-opacity=".75"/></linearGradient>
+<linearGradient id="lavabo-gider" x1="14%" y1="0%" x2="78%" y2="100%"><stop offset="0%" stop-color="#5C747D"/><stop offset="100%" stop-color="#A8C0C7"/></linearGradient>
+<linearGradient id="lavabo-celik" x1="14%" y1="0%" x2="78%" y2="100%"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="30%" stop-color="#D8E6EA"/><stop offset="65%" stop-color="#9FBAC4"/><stop offset="100%" stop-color="#6A8894"/></linearGradient>
+<linearGradient id="lavabo-bilezik" gradientUnits="userSpaceOnUse" x1="298" y1="0" x2="362" y2="0"><stop offset="0%" stop-color="#B9CED5"/><stop offset="25%" stop-color="#FFFFFF"/><stop offset="60%" stop-color="#A9C3CC"/><stop offset="100%" stop-color="#6D8C98"/></linearGradient>
+<linearGradient id="lavabo-uc" gradientUnits="userSpaceOnUse" x1="413" y1="0" x2="487" y2="0"><stop offset="0%" stop-color="#B9CED5"/><stop offset="25%" stop-color="#FFFFFF"/><stop offset="60%" stop-color="#A9C3CC"/><stop offset="100%" stop-color="#6D8C98"/></linearGradient>
+<linearGradient id="lavabo-vana" gradientUnits="userSpaceOnUse" x1="566" y1="0" x2="618" y2="0"><stop offset="0%" stop-color="#B9CED5"/><stop offset="25%" stop-color="#FFFFFF"/><stop offset="60%" stop-color="#A9C3CC"/><stop offset="100%" stop-color="#6D8C98"/></linearGradient>
+</defs>
+<ellipse cx="452" cy="672" rx="430" ry="26" fill="url(#lavabo-temas)"/>
+<path d="M34 262C32 228 52 210 88 208Q450 198 812 208C848 210 868 228 866 262L858 590C856 640 836 668 790 671Q450 682 110 671C64 668 44 640 42 590Z" fill="url(#lavabo-seramik)" stroke="#B59A79" stroke-width="4"/>
+<path d="M44 560Q450 640 856 560L855 600C852 642 832 664 788 667Q450 678 112 667C68 664 48 642 45 600Z" fill="url(#lavabo-on)"/>
+<path d="M60 607Q450 668 840 607" fill="none" stroke="#5FBFA9" stroke-width="11" opacity="0.9"/>
+<path d="M60 603Q450 663 520 634" fill="none" stroke="#C9F0E2" stroke-width="0.1"/>
+<path d="M66 602Q220 632 380 636" fill="none" stroke="#BDEBDB" stroke-width="4" opacity="0.9"/>
+<path d="M74 308C72 272 94 254 130 252Q450 242 770 252C806 254 828 272 826 308L810 512C806 564 776 588 724 592Q450 608 176 592C124 588 94 564 90 512Z" fill="#FFFFFA" opacity="0.95"/>
+<path d="M84 312C82 280 100 264 134 262Q450 252 766 262C800 264 818 280 816 312L800 508C796 556 768 578 720 582Q450 598 180 582C132 578 104 556 100 508Z" fill="url(#lavabo-ic)" stroke="#C2A987" stroke-width="3"/>
+<g clip-path="url(#lavabo-kirp)">
+<path d="M70 250H830V330Q800 398 690 404Q450 414 210 404Q100 398 70 330Z" fill="url(#lavabo-duvar)"/>
+<path d="M84 300C96 380 130 404 190 412C150 450 118 500 112 560L80 520ZM816 300C804 380 770 404 710 412C750 450 782 500 788 560L820 520Z" fill="#A98F6F" opacity="0.16"/>
+<ellipse cx="450" cy="494" rx="300" ry="82" fill="url(#lavabo-taban)"/>
+<path d="M250 498C244 462 330 440 450 440C580 440 664 462 656 500C650 540 560 556 446 555C330 554 256 538 250 498Z" fill="url(#lavabo-su)" stroke="#8CC9D6" stroke-width="2.5"/>
+<path d="M290 482Q330 458 400 454M560 540Q610 532 628 514" fill="none" stroke="#FFFFFF" stroke-width="6" opacity="0.9"/>
+<ellipse cx="450" cy="500" rx="150" ry="38" fill="none" stroke="#FFFFFF" stroke-width="3" opacity="0.6"/>
+<ellipse cx="450" cy="504" rx="50" ry="17" fill="#8FA7AE" stroke="#6B8791" stroke-width="3"/>
+<ellipse cx="450" cy="501" rx="42" ry="13" fill="url(#lavabo-gider)"/>
+<path d="M428 500h44M436 494h28M436 507h28" fill="none" stroke="#3F545C" stroke-width="3.5" opacity="0.8"/>
+</g>
+<path d="M110 566Q90 540 88 500" fill="none" stroke="#FFFFFF" stroke-width="6" opacity="0.9"/>
+<path d="M58 268Q58 236 92 230Q220 224 330 222" fill="none" stroke="#FFFFFF" stroke-width="7" opacity="0.95"/>
+<path d="M62 480Q58 400 56 330" fill="none" stroke="#FFFFFF" stroke-width="6" opacity="0.8"/>
+<ellipse cx="338" cy="240" rx="76" ry="13" fill="#8B6B48" opacity="0.28"/>
+<ellipse cx="592" cy="240" rx="60" ry="11" fill="#8B6B48" opacity="0.28"/>
+<path d="M330 208V126C330 14 450 14 450 126V146" fill="none" stroke="#66828E" stroke-width="58"/>
+<path d="M330 208V126C330 14 450 14 450 126V146" fill="none" stroke="#8FADB8" stroke-width="51"/>
+<path d="M330 208V126C330 14 450 14 450 126V146" fill="none" stroke="#BBD0D7" stroke-width="36" transform="translate(-4 -3)"/>
+<path d="M330 208V126C330 14 450 14 450 126V146" fill="none" stroke="#E3EEF1" stroke-width="20" transform="translate(-8 -6)"/>
+<path d="M317 214V124C317 60 352 38 384 36" fill="none" stroke="#FFFFFF" stroke-width="8"/>
+<path d="M437 118V138" fill="none" stroke="#FFFFFF" stroke-width="8"/>
+<path d="M282 236C282 214 300 206 330 206C360 206 378 214 378 236Q330 250 282 236Z" fill="url(#lavabo-celik)" stroke="#66828E" stroke-width="3.5"/>
+<path d="M292 226Q300 214 318 212" fill="none" stroke="#FFFFFF" stroke-width="5" opacity="0.9"/>
+<path d="M298 196Q330 204 362 196V212Q330 220 298 212Z" fill="url(#lavabo-bilezik)" stroke="#66828E" stroke-width="3"/>
+<path d="M413 138Q450 146 487 138L482 172Q450 184 418 172Z" fill="url(#lavabo-uc)" stroke="#66828E" stroke-width="3.5"/>
+<ellipse cx="450" cy="174" rx="28" ry="7" fill="#48606A"/>
+<path d="M566 238V206H618V238Q592 248 566 238Z" fill="url(#lavabo-vana)" stroke="#66828E" stroke-width="3"/>
+<ellipse cx="592" cy="206" rx="26" ry="7" fill="#48606A"/>
+</svg>

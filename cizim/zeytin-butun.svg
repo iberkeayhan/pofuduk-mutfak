@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="240" viewBox="0 0 420 240" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<radialGradient id="zeytin-butun-temas"><stop offset="0%" stop-color="#653719" stop-opacity="0.42"/><stop offset="73%" stop-color="#774929" stop-opacity="0.223"/><stop offset="100%" stop-color="#754728" stop-opacity="0"/></radialGradient>
+<radialGradient id="zeytin-butun-kabuk" cx="39%" cy="32%" r="73%" fx="27%" fy="21%"><stop offset="0%" stop-color="#A08DA0"/><stop offset="28%" stop-color="#63505F"/><stop offset="70%" stop-color="#382A34"/><stop offset="100%" stop-color="#221920"/></radialGradient>
+<linearGradient id="zeytin-butun-delik" x1="14%" y1="0%" x2="78%" y2="100%"><stop offset="0%" stop-color="#1A1218"/><stop offset="100%" stop-color="#6E5A66"/></linearGradient>
+</defs>
+<ellipse cx="60" cy="175" rx="48" ry="12" fill="url(#zeytin-butun-temas)"/>
+<ellipse cx="138" cy="157" rx="48" ry="12" fill="url(#zeytin-butun-temas)"/>
+<ellipse cx="214" cy="177" rx="48" ry="12" fill="url(#zeytin-butun-temas)"/>
+<ellipse cx="292" cy="157" rx="48" ry="12" fill="url(#zeytin-butun-temas)"/>
+<ellipse cx="368" cy="175" rx="48" ry="12" fill="url(#zeytin-butun-temas)"/>
+<g transform="translate(56 130) rotate(-8)">
+<path d="M-2 -52C26 -54 45 -30 45 0C46 30 26 52 0 52C-27 53 -45 30 -45 0C-46 -30 -27 -52 -2 -52Z" fill="url(#zeytin-butun-kabuk)" stroke="#251B22" stroke-width="3.5"/>
+<ellipse cx="6" cy="-3" rx="12" ry="13" fill="url(#zeytin-butun-delik)" stroke="#1E151B" stroke-width="2.5"/>
+<path d="M-2 9Q8 15 17 6" fill="none" stroke="#A48C95" stroke-width="3.5" opacity="0.8"/>
+<path d="M-31 -8C-28 -26 -20 -36 -8 -40" fill="none" stroke="#F8F0F5" stroke-width="8" opacity="0.9"/>
+<path d="M22 36Q34 24 36 8" fill="none" stroke="#8D7A8C" stroke-width="5" opacity="0.6"/>
+</g>
+<g transform="translate(134 112) rotate(10)">
+<path d="M-2 -52C26 -54 45 -30 45 0C46 30 26 52 0 52C-27 53 -45 30 -45 0C-46 -30 -27 -52 -2 -52Z" fill="url(#zeytin-butun-kabuk)" stroke="#251B22" stroke-width="3.5"/>
+<ellipse cx="6" cy="-3" rx="12" ry="13" fill="url(#zeytin-butun-delik)" stroke="#1E151B" stroke-width="2.5"/>
+<path d="M-2 9Q8 15 17 6" fill="none" stroke="#A48C95" stroke-width="3.5" opacity="0.8"/>
+<path d="M-31 -8C-28 -26 -20 -36 -8 -40" fill="none" stroke="#F8F0F5" stroke-width="8" opacity="0.9"/>
+<path d="M22 36Q34 24 36 8" fill="none" stroke="#8D7A8C" stroke-width="5" opacity="0.6"/>
+</g>
+<g transform="translate(210 132) rotate(-5)">
+<path d="M-2 -52C26 -54 45 -30 45 0C46 30 26 52 0 52C-27 53 -45 30 -45 0C-46 -30 -27 -52 -2 -52Z" fill="url(#zeytin-butun-kabuk)" stroke="#251B22" stroke-width="3.5"/>
+<ellipse cx="6" cy="-3" rx="12" ry="13" fill="url(#zeytin-butun-delik)" stroke="#1E151B" stroke-width="2.5"/>
+<path d="M-2 9Q8 15 17 6" fill="none" stroke="#A48C95" stroke-width="3.5" opacity="0.8"/>
+<path d="M-31 -8C-28 -26 -20 -36 -8 -40" fill="none" stroke="#F8F0F5" stroke-width="8" opacity="0.9"/>
+<path d="M22 36Q34 24 36 8" fill="none" stroke="#8D7A8C" stroke-width="5" opacity="0.6"/>
+</g>
+<g transform="translate(288 112) rotate(8)">
+<path d="M-2 -52C26 -54 45 -30 45 0C46 30 26 52 0 52C-27 53 -45 30 -45 0C-46 -30 -27 -52 -2 -52Z" fill="url(#zeytin-butun-kabuk)" stroke="#251B22" stroke-width="3.5"/>
+<ellipse cx="6" cy="-3" rx="12" ry="13" fill="url(#zeytin-butun-delik)" stroke="#1E151B" stroke-width="2.5"/>
+<path d="M-2 9Q8 15 17 6" fill="none" stroke="#A48C95" stroke-width="3.5" opacity="0.8"/>
+<path d="M-31 -8C-28 -26 -20 -36 -8 -40" fill="none" stroke="#F8F0F5" stroke-width="8" opacity="0.9"/>
+<path d="M22 36Q34 24 36 8" fill="none" stroke="#8D7A8C" stroke-width="5" opacity="0.6"/>
+</g>
+<g transform="translate(364 130) rotate(-10)">
+<path d="M-2 -52C26 -54 45 -30 45 0C46 30 26 52 0 52C-27 53 -45 30 -45 0C-46 -30 -27 -52 -2 -52Z" fill="url(#zeytin-butun-kabuk)" stroke="#251B22" stroke-width="3.5"/>
+<ellipse cx="6" cy="-3" rx="12" ry="13" fill="url(#zeytin-butun-delik)" stroke="#1E151B" stroke-width="2.5"/>
+<path d="M-2 9Q8 15 17 6" fill="none" stroke="#A48C95" stroke-width="3.5" opacity="0.8"/>
+<path d="M-31 -8C-28 -26 -20 -36 -8 -40" fill="none" stroke="#F8F0F5" stroke-width="8" opacity="0.9"/>
+<path d="M22 36Q34 24 36 8" fill="none" stroke="#8D7A8C" stroke-width="5" opacity="0.6"/>
+</g>
+</svg>

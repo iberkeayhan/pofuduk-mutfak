@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 60 60" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<radialGradient id="seker-3-b2" cx="39%" cy="32%" r="73%" fx="27%" fy="21%"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="30%" stop-color="#D9C4F6"/><stop offset="75%" stop-color="#A380DA"/><stop offset="100%" stop-color="#6B4C9E"/></radialGradient>
+</defs>
+<g transform="translate(30 30) rotate(0) scale(1.15)"><circle r="17" fill="url(#seker-3-b2)" stroke="#6B4C9E" stroke-width="2.8"/><path d="M-10 -3Q-8 -10 -1 -11" fill="none" stroke="#FFFFFF" stroke-width="4" opacity="0.9" /></g>
+</svg>

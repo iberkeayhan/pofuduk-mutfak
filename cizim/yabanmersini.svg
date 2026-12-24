@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="140" viewBox="0 0 140 140" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<radialGradient id="yabanmersini-temas42"><stop offset="0%" stop-color="#653719" stop-opacity="0.42"/><stop offset="73%" stop-color="#774929" stop-opacity="0.22000000000000003"/><stop offset="100%" stop-color="#754728" stop-opacity="0"/></radialGradient>
+<radialGradient id="yabanmersini-yab" cx="39%" cy="32%" r="73%" fx="27%" fy="21%"><stop offset="0%" stop-color="#C9D4FA"/><stop offset="30%" stop-color="#8598DC"/><stop offset="66%" stop-color="#5265B4"/><stop offset="100%" stop-color="#2E3A7C"/></radialGradient>
+<linearGradient id="yabanmersini-yt" x1="14%" y1="0%" x2="78%" y2="100%"><stop offset="0%" stop-color="#6C7DC6"/><stop offset="100%" stop-color="#3C4A93"/></linearGradient>
+</defs>
+<ellipse cx="74" cy="80" rx="62" ry="56" fill="url(#yabanmersini-temas42)"/><g transform="translate(70 69) rotate(0) scale(1)"><path d="M0 -56C34 -58 58 -32 57 2C56 36 32 57 0 56C-34 56 -58 34 -57 0C-56 -34 -32 -57 0 -56Z" fill="url(#yabanmersini-yab)" stroke="#2F3974" stroke-width="3" /><path d="M52 -10C54 28 28 50 -6 50C-24 49 -38 42 -47 28C-20 44 36 34 52 -10Z" fill="#232C66" opacity=".3"/><g transform="translate(8 -12) rotate(0)"><path d="M0 -26L8 -14L23 -15L16 -1L23 13L8 12L0 24L-8 12L-23 12L-15 -1L-22 -15L-8 -14Z" fill="url(#yabanmersini-yt)" stroke="#2A3470" stroke-width="3" /><ellipse cx="0" cy="-1" rx="10" ry="9" fill="#262F68" /><path d="M-7 -4q3 -5 8 -5" fill="none" stroke="#94A4E4" stroke-width="2.6" opacity="0.9" /></g><path d="M-44 -8C-42 -28 -30 -42 -16 -46" fill="none" stroke="#FFFFFF" stroke-width="7" opacity="0.75" /></g>
+</svg>

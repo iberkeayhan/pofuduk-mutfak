@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="100" viewBox="0 0 460 100" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<linearGradient id="kat-domates-yan" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#FF7A5E"/><stop offset="50%" stop-color="#E2422E"/><stop offset="100%" stop-color="#A92A1E"/></linearGradient>
+<linearGradient id="kat-domates-ust" x1="14%" y1="0%" x2="78%" y2="100%"><stop offset="0%" stop-color="#FFA68A"/><stop offset="60%" stop-color="#F36A50"/><stop offset="100%" stop-color="#DE4A35"/></linearGradient>
+<linearGradient id="kat-domates-ic" x1="14%" y1="0%" x2="78%" y2="100%"><stop offset="0%" stop-color="#FFC2A8"/><stop offset="100%" stop-color="#F78268"/></linearGradient>
+</defs>
+<ellipse cx="107" cy="58" rx="92" ry="20" fill="#5A1A10" opacity="0.22"/>
+<path d="M12 24V52C12 75.9 196 75.9 196 52V24Z" fill="url(#kat-domates-yan)" stroke="#A32C20" stroke-width="3.2"/>
+<ellipse cx="104" cy="24" rx="92" ry="18" fill="url(#kat-domates-ust)" stroke="#A32C20" stroke-width="3.2"/>
+<ellipse cx="104" cy="24" rx="80" ry="13.5" fill="url(#kat-domates-ic)"/>
+<ellipse cx="58" cy="24" rx="22" ry="4.2" fill="#E0502F"/>
+<path d="M48 24h4M61 23h4M69 25h3" fill="none" stroke="#FFEFA8" stroke-width="3"/>
+<ellipse cx="104" cy="17" rx="26" ry="4.2" fill="#E0502F"/>
+<path d="M94 17h4M107 16h4M115 18h3" fill="none" stroke="#FFEFA8" stroke-width="3"/>
+<ellipse cx="150" cy="24" rx="22" ry="4.2" fill="#E0502F"/>
+<path d="M140 24h4M153 23h4M161 25h3" fill="none" stroke="#FFEFA8" stroke-width="3"/>
+<ellipse cx="104" cy="31" rx="26" ry="4.2" fill="#E0502F"/>
+<path d="M94 31h4M107 30h4M115 32h3" fill="none" stroke="#FFEFA8" stroke-width="3"/>
+<path d="M24 44Q44 58 76 62" fill="none" stroke="#FFD9CB" stroke-width="6" opacity="0.9"/>
+<ellipse cx="359" cy="58" rx="92" ry="20" fill="#5A1A10" opacity="0.22"/>
+<path d="M264 24V52C264 75.9 448 75.9 448 52V24Z" fill="url(#kat-domates-yan)" stroke="#A32C20" stroke-width="3.2"/>
+<ellipse cx="356" cy="24" rx="92" ry="18" fill="url(#kat-domates-ust)" stroke="#A32C20" stroke-width="3.2"/>
+<ellipse cx="356" cy="24" rx="80" ry="13.5" fill="url(#kat-domates-ic)"/>
+<ellipse cx="310" cy="24" rx="22" ry="4.2" fill="#E0502F"/>
+<path d="M300 24h4M313 23h4M321 25h3" fill="none" stroke="#FFEFA8" stroke-width="3"/>
+<ellipse cx="356" cy="17" rx="26" ry="4.2" fill="#E0502F"/>
+<path d="M346 17h4M359 16h4M367 18h3" fill="none" stroke="#FFEFA8" stroke-width="3"/>
+<ellipse cx="402" cy="24" rx="22" ry="4.2" fill="#E0502F"/>
+<path d="M392 24h4M405 23h4M413 25h3" fill="none" stroke="#FFEFA8" stroke-width="3"/>
+<ellipse cx="356" cy="31" rx="26" ry="4.2" fill="#E0502F"/>
+<path d="M346 31h4M359 30h4M367 32h3" fill="none" stroke="#FFEFA8" stroke-width="3"/>
+<path d="M276 44Q296 58 328 62" fill="none" stroke="#FFD9CB" stroke-width="6" opacity="0.9"/>
+<ellipse cx="233" cy="62" rx="92" ry="20" fill="#5A1A10" opacity="0.22"/>
+<path d="M138 28V56C138 79.9 322 79.9 322 56V28Z" fill="url(#kat-domates-yan)" stroke="#A32C20" stroke-width="3.2"/>
+<ellipse cx="230" cy="28" rx="92" ry="18" fill="url(#kat-domates-ust)" stroke="#A32C20" stroke-width="3.2"/>
+<ellipse cx="230" cy="28" rx="80" ry="13.5" fill="url(#kat-domates-ic)"/>
+<ellipse cx="184" cy="28" rx="22" ry="4.2" fill="#E0502F"/>
+<path d="M174 28h4M187 27h4M195 29h3" fill="none" stroke="#FFEFA8" stroke-width="3"/>
+<ellipse cx="230" cy="21" rx="26" ry="4.2" fill="#E0502F"/>
+<path d="M220 21h4M233 20h4M241 22h3" fill="none" stroke="#FFEFA8" stroke-width="3"/>
+<ellipse cx="276" cy="28" rx="22" ry="4.2" fill="#E0502F"/>
+<path d="M266 28h4M279 27h4M287 29h3" fill="none" stroke="#FFEFA8" stroke-width="3"/>
+<ellipse cx="230" cy="35" rx="26" ry="4.2" fill="#E0502F"/>
+<path d="M220 35h4M233 34h4M241 36h3" fill="none" stroke="#FFEFA8" stroke-width="3"/>
+<path d="M150 48Q170 62 202 66" fill="none" stroke="#FFD9CB" stroke-width="6" opacity="0.9"/>
+</svg>

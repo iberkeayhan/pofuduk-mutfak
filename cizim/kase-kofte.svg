@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="250" height="220" viewBox="0 0 250 220" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<radialGradient id="kase-kofte-temas"><stop offset="0%" stop-color="#653719" stop-opacity="0.32"/><stop offset="73%" stop-color="#774929" stop-opacity="0.17"/><stop offset="100%" stop-color="#754728" stop-opacity="0"/></radialGradient>
+<radialGradient id="kase-kofte-sir" cx="39%" cy="32%" r="73%" fx="27%" fy="21%"><stop offset="0%" stop-color="#EBF8FF"/><stop offset="24%" stop-color="#BFE3F6"/><stop offset="53%" stop-color="#8CC8E8"/><stop offset="81%" stop-color="#5FA3CC"/><stop offset="100%" stop-color="#3F7CA6"/></radialGradient>
+<linearGradient id="kase-kofte-yansima" x1="14%" y1="0%" x2="78%" y2="100%"><stop offset="0%" stop-color="#EBF8FF" stop-opacity=".14"/><stop offset="53%" stop-color="#2C5A7D" stop-opacity=".3"/><stop offset="100%" stop-color="#5FA3CC" stop-opacity=".85"/></linearGradient>
+<linearGradient id="kase-kofte-agiz" gradientUnits="userSpaceOnUse" x1="60" y1="34" x2="256" y2="170"><stop offset="0%" stop-color="#FFFFEA"/><stop offset="38%" stop-color="#FFF3D7"/><stop offset="73%" stop-color="#E7CA9D"/><stop offset="100%" stop-color="#FFEFCC"/></linearGradient>
+<linearGradient id="kase-kofte-ic" x1="14%" y1="0%" x2="78%" y2="100%"><stop offset="0%" stop-color="#2C5A7D"/><stop offset="100%" stop-color="#5FA3CC"/></linearGradient>
+<linearGradient id="kase-kofte-kyan" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#7E4527"/><stop offset="100%" stop-color="#45220F"/></linearGradient>
+<radialGradient id="kase-kofte-kust" cx="39%" cy="32%" r="73%" fx="27%" fy="21%"><stop offset="0%" stop-color="#C98A58"/><stop offset="50%" stop-color="#93532F"/><stop offset="100%" stop-color="#6A3820"/></radialGradient>
+</defs>
+<g transform="translate(2 44) scale(.725 .61)">
+<ellipse cx="173" cy="269" rx="131" ry="23" fill="url(#kase-kofte-temas)"/>
+<path d="M18 101 C22 171 42 220 95 248 Q99 266 128 271 Q188 282 229 267 Q241 262 244 249 C288 232 314 177 322 108Z" fill="url(#kase-kofte-sir)" stroke="#4681AA" stroke-width="3.5"/>
+<path d="M33 151 Q63 191 87 204 C138 246 244 244 291 181 Q309 156 316 134 Q302 216 243 243 Q229 250 226 261 Q173 280 111 261 Q101 257 97 243 Q50 222 33 151Z" fill="url(#kase-kofte-yansima)"/>
+<path d="M51 166 Q58 182 73 195" fill="none" stroke="#E0F4FF" stroke-width="3.5"/>
+<path d="M106 254q28 11 58 11q-29 4 -53 -5z" fill="#FFF0CD" opacity="0.85"/>
+<path d="M17 100 C16 62 80 36 159 34 C247 30 319 54 323 95 C329 137 267 166 179 169 C92 172 20 151 17 100Z" fill="url(#kase-kofte-agiz)" stroke="#4681AA" stroke-width="3.5"/>
+<path d="M31 98 C31 67 89 47 159 46 C236 41 304 61 309 94 C314 128 252 151 177 155 C98 158 34 137 31 98Z" fill="url(#kase-kofte-ic)"/>
+</g>
+<path d="M34 100C40 60 80 34 125 34C172 34 210 60 217 98C210 124 170 136 125 136C78 136 40 124 34 100Z" fill="#2C5A7D" opacity="0.75"/>
+<g transform="translate(92 58) rotate(-8)">
+<ellipse cx="3" cy="14" rx="50" ry="26" fill="#3E1D12" opacity="0.35"/>
+<path d="M-48 0C-50 18 -34 34 0 35C34 34 50 18 48 0Z" fill="url(#kase-kofte-kyan)" stroke="#432114" stroke-width="3"/>
+<ellipse cx="0" cy="0" rx="48" ry="25" fill="url(#kase-kofte-kust)" stroke="#432114" stroke-width="3"/>
+<path d="M-34 -9L16 -21M-40 5L36 -14M-22 17L42 1" fill="none" stroke="#34180D" stroke-width="6" opacity="0.8"/>
+<path d="M-38 -8Q-26 -19 -8 -21" fill="none" stroke="#FFDDB4" stroke-width="4.5" opacity="0.8"/>
+</g>
+<g transform="translate(160 60) rotate(9)">
+<ellipse cx="3" cy="14" rx="50" ry="26" fill="#3E1D12" opacity="0.35"/>
+<path d="M-48 0C-50 18 -34 34 0 35C34 34 50 18 48 0Z" fill="url(#kase-kofte-kyan)" stroke="#432114" stroke-width="3"/>
+<ellipse cx="0" cy="0" rx="48" ry="25" fill="url(#kase-kofte-kust)" stroke="#432114" stroke-width="3"/>
+<path d="M-34 -9L16 -21M-40 5L36 -14M-22 17L42 1" fill="none" stroke="#34180D" stroke-width="6" opacity="0.8"/>
+<path d="M-38 -8Q-26 -19 -8 -21" fill="none" stroke="#FFDDB4" stroke-width="4.5" opacity="0.8"/>
+</g>
+<g transform="translate(126 40) rotate(2)">
+<ellipse cx="3" cy="14" rx="50" ry="26" fill="#3E1D12" opacity="0.35"/>
+<path d="M-48 0C-50 18 -34 34 0 35C34 34 50 18 48 0Z" fill="url(#kase-kofte-kyan)" stroke="#432114" stroke-width="3"/>
+<ellipse cx="0" cy="0" rx="48" ry="25" fill="url(#kase-kofte-kust)" stroke="#432114" stroke-width="3"/>
+<path d="M-34 -9L16 -21M-40 5L36 -14M-22 17L42 1" fill="none" stroke="#34180D" stroke-width="6" opacity="0.8"/>
+<path d="M-38 -8Q-26 -19 -8 -21" fill="none" stroke="#FFDDB4" stroke-width="4.5" opacity="0.8"/>
+</g>
+<g transform="translate(74 90) rotate(-6)">
+<ellipse cx="3" cy="14" rx="50" ry="26" fill="#3E1D12" opacity="0.35"/>
+<path d="M-48 0C-50 18 -34 34 0 35C34 34 50 18 48 0Z" fill="url(#kase-kofte-kyan)" stroke="#432114" stroke-width="3"/>
+<ellipse cx="0" cy="0" rx="48" ry="25" fill="url(#kase-kofte-kust)" stroke="#432114" stroke-width="3"/>
+<path d="M-34 -9L16 -21M-40 5L36 -14M-22 17L42 1" fill="none" stroke="#34180D" stroke-width="6" opacity="0.8"/>
+<path d="M-38 -8Q-26 -19 -8 -21" fill="none" stroke="#FFDDB4" stroke-width="4.5" opacity="0.8"/>
+</g>
+<g transform="translate(178 90) rotate(6)">
+<ellipse cx="3" cy="14" rx="50" ry="26" fill="#3E1D12" opacity="0.35"/>
+<path d="M-48 0C-50 18 -34 34 0 35C34 34 50 18 48 0Z" fill="url(#kase-kofte-kyan)" stroke="#432114" stroke-width="3"/>
+<ellipse cx="0" cy="0" rx="48" ry="25" fill="url(#kase-kofte-kust)" stroke="#432114" stroke-width="3"/>
+<path d="M-34 -9L16 -21M-40 5L36 -14M-22 17L42 1" fill="none" stroke="#34180D" stroke-width="6" opacity="0.8"/>
+<path d="M-38 -8Q-26 -19 -8 -21" fill="none" stroke="#FFDDB4" stroke-width="4.5" opacity="0.8"/>
+</g>
+<g transform="translate(126 82) rotate(0)">
+<ellipse cx="3" cy="14" rx="50" ry="26" fill="#3E1D12" opacity="0.35"/>
+<path d="M-48 0C-50 18 -34 34 0 35C34 34 50 18 48 0Z" fill="url(#kase-kofte-kyan)" stroke="#432114" stroke-width="3"/>
+<ellipse cx="0" cy="0" rx="48" ry="25" fill="url(#kase-kofte-kust)" stroke="#432114" stroke-width="3"/>
+<path d="M-34 -9L16 -21M-40 5L36 -14M-22 17L42 1" fill="none" stroke="#34180D" stroke-width="6" opacity="0.8"/>
+<path d="M-38 -8Q-26 -19 -8 -21" fill="none" stroke="#FFDDB4" stroke-width="4.5" opacity="0.8"/>
+</g>
+<g transform="translate(2 44) scale(.725 .61)">
+<path d="M31 98C34 137 98 158 177 155C252 151 314 128 309 94L323 95C329 137 267 166 179 169C92 172 20 151 17 100Z" fill="url(#kase-kofte-agiz)"/>
+<path d="M17 100C20 151 92 172 179 169C267 166 329 137 323 95" fill="none" stroke="#4681AA" stroke-width="3.5"/>
+<path d="M31 98C34 137 98 158 177 155C252 151 314 128 309 94" fill="none" stroke="#CFA874" stroke-width="2.5" opacity="0.7"/>
+<path d="M70 144Q100 156 136 159" fill="none" stroke="#FFFFF4" stroke-width="4" opacity="0.9"/>
+</g>
+</svg>

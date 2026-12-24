@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="620" viewBox="0 0 560 620" stroke-linecap="round" stroke-linejoin="round">
+<defs>
+<radialGradient id="aslan-govde-golge"><stop stop-color="#784326" stop-opacity=".35"/><stop offset="1" stop-color="#784326" stop-opacity="0"/></radialGradient>
+<radialGradient id="aslan-govde-altin" cx="34%" cy="23%" r="79%"><stop stop-color="#FFE5A1"/><stop offset=".47" stop-color="#F5C46F"/><stop offset=".82" stop-color="#DFA052"/><stop offset="1" stop-color="#C18140"/></radialGradient>
+<radialGradient id="aslan-govde-yele" cx="32%" cy="20%" r="85%"><stop stop-color="#E9A361"/><stop offset=".38" stop-color="#CF7D3D"/><stop offset=".77" stop-color="#A65B30"/><stop offset="1" stop-color="#774226"/></radialGradient>
+<radialGradient id="aslan-govde-yuz" cx="38%" cy="24%" r="75%"><stop stop-color="#FFF0B6"/><stop offset=".52" stop-color="#FFD17E"/><stop offset=".85" stop-color="#EAB05D"/><stop offset="1" stop-color="#D19344"/></radialGradient>
+<radialGradient id="aslan-govde-agiz" cx="36%" cy="22%" r="84%"><stop stop-color="#FFF8DF"/><stop offset=".57" stop-color="#FFE6B1"/><stop offset="1" stop-color="#EAC17E"/></radialGradient>
+<radialGradient id="aslan-govde-kulak"><stop stop-color="#D18B75"/><stop offset="1" stop-color="#F7C09A"/></radialGradient>
+<radialGradient id="aslan-govde-burun" cx="32%" cy="26%" r="77%"><stop stop-color="#9B6950"/><stop offset=".5" stop-color="#704532"/><stop offset="1" stop-color="#4A2E27"/></radialGradient>
+<radialGradient id="aslan-govde-allik"><stop stop-color="#E98470" stop-opacity=".72"/><stop offset="1" stop-color="#F7AB85" stop-opacity="0"/></radialGradient>
+<linearGradient id="aslan-govde-fular" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#99E3D1"/><stop offset=".54" stop-color="#59BAA7"/><stop offset="1" stop-color="#2D8A80"/></linearGradient>
+</defs>
+<ellipse cx="280" cy="596" rx="238" ry="21" fill="url(#aslan-govde-golge)"/>
+<path d="M403 544C483 569 527 528 513 485C508 470 493 471 484 481" fill="none" stroke="#BD8041" stroke-width="28"/><path d="M403 540C483 561 519 528 508 488" fill="none" stroke="#F4C477" stroke-width="17"/>
+<path d="M487 479Q470 452 481 430Q505 439 511 455Q518 433 526 437Q539 465 513 488Q496 494 487 479Z" fill="url(#aslan-govde-yele)" stroke="#94532D" stroke-width="3"/>
+<path d="M166 410C102 456 113 548 151 586Q280 618 411 586C450 544 457 461 393 411Z" fill="url(#aslan-govde-altin)" stroke="#B07A40" stroke-width="4"/>
+<ellipse cx="280" cy="517" rx="95" ry="78" fill="url(#aslan-govde-agiz)"/>
+<g id="aslan-govde-pati">
+<path d="M157 447C112 469 83 514 92 560Q96 599 164 601Q238 607 246 581C251 563 227 548 201 550Q184 550 184 531L198 451Z" fill="url(#aslan-govde-altin)" stroke="#B17C42" stroke-width="3.5"/>
+<path d="M104 546Q103 506 145 475" fill="none" stroke="#FFF2C2" stroke-width="9" opacity=".75"/>
+<path d="M176 561Q172 578 178 589M201 562Q197 581 203 592" fill="none" stroke="#B27640" stroke-width="4"/>
+</g><use href="#aslan-govde-pati" transform="translate(560 0) scale(-1 1)"/>
+<path d="M280 74C306 60 343 65 359 91C394 83 425 100 437 132C474 136 490 164 484 193C515 215 518 249 499 272C522 301 510 339 480 352C485 386 455 415 421 416C410 449 376 467 344 451C318 475 279 477 254 455C223 477 187 464 171 439C135 444 108 422 103 394C69 386 52 353 69 325C43 296 49 261 72 241C49 211 63 175 95 160C92 123 120 102 153 106C176 75 210 67 238 86Q253 69 280 74Z" fill="url(#aslan-govde-yele)" stroke="#95532D" stroke-width="4"/>
+<g fill="none" stroke="#F3B578" stroke-width="9" opacity=".56"><path d="M92 223Q72 190 117 169M113 141Q133 123 160 131M190 104Q214 88 234 104M279 92Q310 73 332 104M92 286Q73 306 96 328M120 353Q103 378 137 395M455 157Q472 172 462 196M466 316Q486 341 459 361"/></g>
+<g fill="none" stroke="#844426" stroke-width="5" opacity=".42"><path d="M145 112Q155 154 180 164M77 258Q103 251 114 278M108 384Q133 365 153 384M170 434Q186 406 207 409M352 442Q364 407 391 409M437 392Q439 365 463 349M452 224Q482 235 486 260M391 105Q405 129 388 150"/></g>
+<g id="aslan-govde-kulak-sol"><circle cx="151" cy="167" r="53" fill="url(#aslan-govde-altin)" stroke="#AE713C" stroke-width="4"/><circle cx="151" cy="169" r="34" fill="url(#aslan-govde-kulak)" stroke="#D28D66" stroke-width="3"/><path d="M115 151Q131 124 151 126" fill="none" stroke="#FFF0BA" stroke-width="7"/></g><use href="#aslan-govde-kulak-sol" transform="translate(560 0) scale(-1 1)"/>
+<path d="M280 139C363 126 424 188 431 269C440 355 376 423 280 428C182 425 119 362 129 269C136 188 196 132 280 139Z" fill="url(#aslan-govde-yuz)" stroke="#B97D40" stroke-width="3.5"/>
+<path d="M145 269Q140 209 194 174" fill="none" stroke="#FFF3C6" stroke-width="10" opacity=".75"/>
+<path d="M245 151Q263 121 274 122Q273 140 286 147Q304 121 320 124L310 151" fill="url(#aslan-govde-altin)" stroke="#C48746" stroke-width="3"/>
+<path d="M172 215Q193 194 221 199M339 199Q367 194 388 215" fill="none" stroke="#A86A3B" stroke-width="6"/>
+<path d="M160 334C167 303 220 295 280 319C340 295 393 303 400 334C406 373 359 410 280 413C201 410 154 373 160 334Z" fill="url(#aslan-govde-agiz)"/>
+<ellipse cx="177" cy="323" rx="33" ry="22" fill="url(#aslan-govde-allik)"/><ellipse cx="383" cy="323" rx="33" ry="22" fill="url(#aslan-govde-allik)"/>
+<path d="M245 293Q280 283 315 293C323 306 300 329 280 330C260 329 237 306 245 293Z" fill="url(#aslan-govde-burun)" stroke="#553528" stroke-width="3"/>
+<path d="M253 298Q265 294 277 295" stroke="#E3B69A" stroke-width="5" fill="none"/>
+<g fill="#AF8053"><circle cx="220" cy="333" r="3.7"/><circle cx="232" cy="347" r="3.4"/><circle cx="207" cy="348" r="3"/><circle cx="340" cy="333" r="3.7"/><circle cx="328" cy="347" r="3.4"/><circle cx="353" cy="348" r="3"/></g>
+<g fill="none" stroke="#AA7247" stroke-width="3.5" opacity=".86"><path d="M185 331L148 319M185 348L143 352M375 331L412 319M375 348L417 352"/></g>
+<path d="M181 416Q280 461 379 416L388 446Q280 493 172 446Z" fill="url(#aslan-govde-fular)" stroke="#398C7D" stroke-width="3.5"/><path d="M194 431Q240 450 270 452" fill="none" stroke="#D5F9E8" stroke-width="6"/><path d="M286 458Q326 470 349 507L314 529L280 478L256 521L232 503Q250 470 270 458Z" fill="url(#aslan-govde-fular)" stroke="#398C7D" stroke-width="3.5"/><ellipse cx="280" cy="463" rx="23" ry="17" fill="url(#aslan-govde-fular)" stroke="#398C7D" stroke-width="3"/>
+
+</svg>

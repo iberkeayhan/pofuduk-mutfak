@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="560" viewBox="0 0 420 560" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+  <radialGradient id="sef-govde-temas" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#653719" stop-opacity=".22"/>
+    <stop offset="73%" stop-color="#774929" stop-opacity=".17"/>
+    <stop offset="100%" stop-color="#754728" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="sef-govde-post" cx="39%" cy="32%" r="73%" fx="27%" fy="21%">
+    <stop offset="0%" stop-color="#D89F71"/>
+    <stop offset="55%" stop-color="#BD8054"/>
+    <stop offset="100%" stop-color="#99603F"/>
+  </radialGradient>
+  <radialGradient id="sef-govde-bas" cx="39%" cy="32%" r="73%" fx="27%" fy="21%">
+    <stop offset="0%" stop-color="#E2AE80"/>
+    <stop offset="38%" stop-color="#D1986D"/>
+    <stop offset="75%" stop-color="#BE845C"/>
+    <stop offset="100%" stop-color="#9D6444"/>
+  </radialGradient>
+  <radialGradient id="sef-govde-kulak" cx="39%" cy="32%" r="73%" fx="27%" fy="21%">
+    <stop offset="0%" stop-color="#BE8569"/>
+    <stop offset="60%" stop-color="#D79E7B"/>
+    <stop offset="100%" stop-color="#E7B48E"/>
+  </radialGradient>
+  <radialGradient id="sef-govde-maske" cx="39%" cy="32%" r="73%" fx="27%" fy="21%">
+    <stop offset="0%" stop-color="#FFF1CC"/>
+    <stop offset="53%" stop-color="#F9DFB6"/>
+    <stop offset="100%" stop-color="#E9C295"/>
+  </radialGradient>
+  <radialGradient id="sef-govde-yanak" cx="39%" cy="32%" r="73%" fx="27%" fy="21%">
+    <stop offset="0%" stop-color="#FFF5DD"/>
+    <stop offset="64%" stop-color="#FFE7C3"/>
+    <stop offset="100%" stop-color="#F1CCA4"/>
+  </radialGradient>
+  <radialGradient id="sef-govde-burun" cx="39%" cy="32%" r="73%" fx="27%" fy="21%">
+    <stop offset="0%" stop-color="#9A715B"/>
+    <stop offset="37%" stop-color="#795342"/>
+    <stop offset="81%" stop-color="#51372F"/>
+    <stop offset="100%" stop-color="#49312A"/>
+  </radialGradient>
+  <radialGradient id="sef-govde-allik" cx="39%" cy="32%" r="73%" fx="27%" fy="21%">
+    <stop offset="0%" stop-color="#F08F80" stop-opacity=".95"/>
+    <stop offset="100%" stop-color="#F0B493" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="sef-govde-onluk" x1="14%" y1="0%" x2="78%" y2="100%">
+    <stop offset="0%" stop-color="#82DBC2"/>
+    <stop offset="22%" stop-color="#4FC6B1"/>
+    <stop offset="58%" stop-color="#2BB3A3"/>
+    <stop offset="100%" stop-color="#238F85"/>
+  </linearGradient>
+  <linearGradient id="sef-govde-cep" x1="14%" y1="0%" x2="78%" y2="100%">
+    <stop offset="0%" stop-color="#98E1CB"/>
+    <stop offset="58%" stop-color="#60C6B3"/>
+    <stop offset="100%" stop-color="#49AA9C"/>
+  </linearGradient>
+  <radialGradient id="sef-govde-sapka" cx="39%" cy="32%" r="73%" fx="27%" fy="21%">
+    <stop offset="0%" stop-color="#FFFFF4"/>
+    <stop offset="55%" stop-color="#FFF8E6"/>
+    <stop offset="87%" stop-color="#F1E3CC"/>
+    <stop offset="100%" stop-color="#D9C8B2"/>
+  </radialGradient>
+  <linearGradient id="sef-govde-bant" x1="14%" y1="0%" x2="78%" y2="100%">
+    <stop offset="0%" stop-color="#FFFEF2"/>
+    <stop offset="51%" stop-color="#FFF4DE"/>
+    <stop offset="100%" stop-color="#E3CCB0"/>
+  </linearGradient>
+  <radialGradient id="sef-govde-yaprak" cx="35%" cy="30%" r="75%"><stop offset="0%" stop-color="#FFB3A6"/><stop offset="60%" stop-color="#F47C6E"/><stop offset="100%" stop-color="#D9574F"/></radialGradient>
+  <radialGradient id="sef-govde-gobek" cx="35%" cy="30%" r="75%"><stop offset="0%" stop-color="#FFEFA0"/><stop offset="100%" stop-color="#F5B82E"/></radialGradient>
+</defs>
+<ellipse cx="207" cy="536" rx="115" ry="23" fill="url(#sef-govde-temas)"/>
+<path d="M135 330 C116 343 92 342 74 359 Q53 374 49 396 Q45 412 61 422 Q78 432 96 422 L111 414 Q101 461 107 484 Q108 512 126 532 Q128 551 155 552 Q178 555 195 541 Q218 546 240 538 Q264 552 287 543 Q300 537 298 517 C324 471 327 408 311 373 C303 350 278 339 259 330Z" fill="url(#sef-govde-post)" stroke="#94603F" stroke-width="3.5"/>
+<path d="M58 403 Q71 415 90 407 Q84 422 67 420 Q55 419 58 403Z" fill="#925736"/>
+<path d="M61 402 l3 -9 M74 406 l4 -9" fill="none" stroke="#70452F" stroke-width="4"/>
+<path d="M150 347 Q157 342 168 347 L175 388 Q207 398 244 383 L253 341 Q261 337 270 345 L265 389 Q269 414 299 426 L313 510 Q253 541 139 521 L118 438 Q144 419 151 389Z" fill="url(#sef-govde-onluk)" stroke="#278C80" stroke-width="3.5"/>
+<path d="M128 441 Q162 433 171 395 Q162 452 145 458 L150 513 L143 514Z M271 422 Q284 434 294 434 L303 501 Q291 510 270 513Z" fill="#219689"/>
+<path d="M169 407 Q207 420 246 404" fill="none" stroke="#9CE1CD" stroke-width="6"/>
+<path d="M180 444 Q208 449 239 441 Q246 479 221 484 Q187 493 180 444Z" fill="url(#sef-govde-cep)" stroke="#278C80" stroke-width="6"/>
+<path d="M147 488q4 -20 17 -31q-9 17 -10 33z M272 439q16 25 16 51q-4 -30 -16 -41z" fill="#159283" opacity=".5"/>
+<ellipse cx="166" cy="388" rx="5" ry="5" fill="#FFDD8D"/>
+<ellipse cx="253" cy="384" rx="5" ry="5" fill="#FFDD8D"/>
+<path d="M96 173 C81 154 58 157 50 175 C40 195 52 215 73 219 Q60 237 62 253 Q62 264 58 271 Q63 271 66 268 Q65 281 63 285 Q68 284 70 280 Q70 291 76 300 C95 330 136 349 172 356 C219 368 280 355 309 326 Q327 308 335 281 Q339 285 343 284 Q338 274 339 268 Q342 270 346 270 Q340 258 340 247 Q339 233 332 220 C356 211 364 185 351 165 C340 148 318 149 303 165 C262 128 148 126 96 173Z" fill="url(#sef-govde-bas)" stroke="#94603F" stroke-width="3.5"/>
+<path d="M59 178 Q74 160 88 184 L73 204 Q56 203 59 178Z M318 174 Q336 153 346 176 Q354 196 331 206Z" fill="url(#sef-govde-kulak)"/>
+<path d="M75 279 Q88 298 116 304 Q145 343 209 346 Q304 348 334 264 Q330 317 284 340 Q239 365 187 354 Q98 347 75 279Z" fill="#A36946" opacity=".44"/>
+<path d="M92 250 C95 228 119 210 143 211 C175 211 181 228 205 227 C228 224 234 206 266 208 C294 210 312 231 314 255 C318 282 300 304 278 318 C247 342 203 347 166 335 C123 328 84 298 92 250Z" fill="url(#sef-govde-maske)"/>
+<path d="M104 276 Q111 253 138 250 Q155 247 165 255 Q141 250 126 266 Q114 282 104 276Z" fill="url(#sef-govde-yanak)"/>
+<ellipse cx="119" cy="277" rx="20" ry="12" fill="url(#sef-govde-allik)"/>
+<ellipse cx="289" cy="271" rx="20" ry="12" fill="url(#sef-govde-allik)"/>
+<path d="M163 270 C164 251 186 244 208 251 C228 240 252 245 257 260 C264 277 250 293 233 293 Q219 294 212 284 C199 300 165 296 163 270Z" fill="url(#sef-govde-yanak)"/>
+<path d="M184 262 C184 254 197 251 210 251 C224 250 236 251 237 258 C237 266 224 279 213 280 Q195 280 184 262Z" fill="url(#sef-govde-burun)" stroke="#94603F" stroke-width="5"/>
+<path d="M194 259 q8 -4 17 -3" fill="none" stroke="#A1745C" stroke-width="4"/>
+<path d="M134 285 Q110 277 86 278 M134 292 Q106 291 83 297 M274 278 Q303 265 324 265 M275 286 Q299 280 325 285" fill="none" stroke="#94603F" stroke-width="3.5"/>
+<ellipse cx="144" cy="280" rx="2.7" ry="2.7" fill="#875C40"/>
+<ellipse cx="151" cy="287" rx="2.7" ry="2.7" fill="#875C40"/>
+<ellipse cx="142" cy="294" rx="2.7" ry="2.7" fill="#875C40"/>
+<ellipse cx="264" cy="274" rx="2.7" ry="2.7" fill="#875C40"/>
+<ellipse cx="258" cy="281" rx="2.7" ry="2.7" fill="#875C40"/>
+<ellipse cx="267" cy="287" rx="2.7" ry="2.7" fill="#875C40"/>
+<g transform="rotate(-6 190 122)">
+<path d="M108 124 C81 120 69 102 75 82 Q81 57 107 54 C114 27 139 17 163 27 C180 5 217 4 235 27 C263 17 289 32 292 59 C319 65 326 87 316 108 Q308 127 281 130 L275 158 Q200 146 117 167Z" fill="url(#sef-govde-sapka)" stroke="#BBAA94" stroke-width="3.5"/>
+<path d="M78 93 Q94 114 117 106 Q128 124 143 122 Q193 111 226 113 Q294 122 317 94 Q316 120 283 127 L275 151 Q196 142 117 159 L112 120 Q85 117 78 93Z" fill="#E8D5B9" opacity=".54"/>
+<path d="M109 128 Q180 109 282 119 L278 157 Q192 145 116 167Z" fill="url(#sef-govde-bant)" stroke="#BBAA94" stroke-width="3.5"/>
+<path d="M131 137 Q183 124 239 127" fill="none" stroke="#FFFFFF" stroke-width="6"/>
+<path d="M128 95 q-9 -11 -6 -21 M181 95 q-6 -16 -1 -30 M245 99 q12 -11 12 -23" fill="none" stroke="#DDC7AC" stroke-width="5"/>
+<g transform="translate(258 134) rotate(8)">
+<path d="M-18 14 q-22 2 -28 18 q20 6 32 -10z M17 13 q22 0 29 15 q-19 8 -32 -7z" fill="#6DBB7C" stroke="#478F5B" stroke-width="2.5"/>
+<g fill="url(#sef-govde-yaprak)" stroke="#C04E48" stroke-width="2.5"><ellipse cx="0" cy="-17" rx="12.5" ry="15" transform="rotate(0)"/><ellipse cx="0" cy="-17" rx="12.5" ry="15" transform="rotate(72)"/><ellipse cx="0" cy="-17" rx="12.5" ry="15" transform="rotate(144)"/><ellipse cx="0" cy="-17" rx="12.5" ry="15" transform="rotate(216)"/><ellipse cx="0" cy="-17" rx="12.5" ry="15" transform="rotate(288)"/></g>
+<circle r="9.5" fill="url(#sef-govde-gobek)" stroke="#D0921F" stroke-width="2"/></g>
+</g>
+</svg>

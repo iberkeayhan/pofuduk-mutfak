@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="420" viewBox="0 0 300 420" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<linearGradient id="bardak-on-cam" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#FFFFFF" stop-opacity=".7"/><stop offset="13%" stop-color="#FFFFFF" stop-opacity=".2"/><stop offset="50%" stop-color="#FFFFFF" stop-opacity=".02"/><stop offset="86%" stop-color="#8A4A3A" stop-opacity=".08"/><stop offset="100%" stop-color="#8A4A3A" stop-opacity=".3"/></linearGradient>
+</defs>
+<path d="M34 50L62 366Q66 392 150 392Q234 392 238 366L266 50Z" fill="url(#bardak-on-cam)" stroke="#A98468" stroke-width="3.5" /><path d="M34 50Q40 72 150 72Q260 72 266 50" fill="none" stroke="#A98468" stroke-width="3.5" /><path d="M44 60Q70 76 150 77" fill="none" stroke="#FFFFFF" stroke-width="4.5" opacity="0.95" /><path d="M62 106L80 308M83 330L85 346" fill="none" stroke="#FFFFFF" stroke-width="14" opacity="0.7" /><path d="M88 112L102 280" fill="none" stroke="#FFFFFF" stroke-width="5" opacity="0.45" /><path d="M240 120L226 296" fill="none" stroke="#FFFFFF" stroke-width="6" opacity="0.5" /><path d="M80 380Q110 386 150 386" fill="none" stroke="#FFFFFF" stroke-width="5" opacity="0.9" />
+</svg>

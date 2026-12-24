@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="360" viewBox="0 0 180 360" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<linearGradient id="spatula-metal" x1="12%" y1="0%" x2="88%" y2="100%">
+<stop offset="0%" stop-color="#FFFFFF"/>
+<stop offset="32%" stop-color="#DCE9ED"/>
+<stop offset="70%" stop-color="#A8C2CB"/>
+<stop offset="100%" stop-color="#75929E"/>
+</linearGradient>
+<linearGradient id="spatula-sap" x1="14%" y1="0%" x2="82%" y2="100%">
+<stop offset="0%" stop-color="#FFE4AE"/>
+<stop offset="32%" stop-color="#ECB978"/>
+<stop offset="66%" stop-color="#CD8C4D"/>
+<stop offset="100%" stop-color="#925430"/>
+</linearGradient>
+<linearGradient id="spatula-halka" x1="10%" y1="0%" x2="90%" y2="100%">
+<stop offset="0%" stop-color="#FFB5A4"/>
+<stop offset="50%" stop-color="#EC6E60"/>
+<stop offset="100%" stop-color="#B03E3A"/>
+</linearGradient>
+</defs>
+<path d="M80 144H100L98 206H82Z" fill="url(#spatula-metal)" stroke="#5C7A86" stroke-width="3.5"/>
+<path d="M85 152V198" fill="none" stroke="#FFFFFF" stroke-width="3.5" opacity=".85"/>
+<path d="M40 20Q90 12 140 20Q154 22 152 38L142 128Q138 152 110 156H70Q42 152 38 128L28 38Q26 22 40 20Z" fill="url(#spatula-metal)" stroke="#5C7A86" stroke-width="4"/>
+<path d="M36 42Q38 28 56 26Q90 22 122 26" fill="none" stroke="#FFFFFF" stroke-width="5.5" opacity=".9"/>
+<path d="M46 132Q54 146 74 148H106Q126 146 134 132" fill="none" stroke="#6E8C98" stroke-width="3" opacity=".5"/>
+<rect x="52" y="42" width="13" height="82" rx="6.5" fill="#4D6A75" stroke="#5C7A86" stroke-width="2.5"/>
+<rect x="83.5" y="38" width="13" height="88" rx="6.5" fill="#4D6A75" stroke="#5C7A86" stroke-width="2.5"/>
+<rect x="115" y="42" width="13" height="82" rx="6.5" fill="#4D6A75" stroke="#5C7A86" stroke-width="2.5"/>
+<path d="M74 202Q90 198 106 202L108 218Q90 223 72 218Z" fill="url(#spatula-halka)" stroke="#9B3835" stroke-width="3.5"/>
+<path d="M78 208Q90 205 102 208" fill="none" stroke="#FFDAD1" stroke-width="3.5" opacity=".85"/>
+<path d="M74 218H106L112 316Q113 346 90 348Q67 346 68 316Z" fill="url(#spatula-sap)" stroke="#8C5330" stroke-width="4"/>
+<path d="M78 230L75 316" fill="none" stroke="#FFF0CA" stroke-width="6" opacity=".85"/>
+<path d="M97 242Q101 274 98 302" fill="none" stroke="#A6673A" stroke-width="3" opacity=".55"/>
+<circle cx="90" cy="326" r="8" fill="#FFF3DC" stroke="#8C5330" stroke-width="3"/>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="130" height="520" viewBox="0 0 130 520" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<linearGradient id="tkag" x1="14%" y1="0%" x2="78%" y2="100%"><stop offset="0%" stop-color="#FFE0A4"/><stop offset="33%" stop-color="#EAB777"/><stop offset="60%" stop-color="#CE8D4F"/><stop offset="100%" stop-color="#955532"/></linearGradient><linearGradient id="tkas" gradientUnits="userSpaceOnUse" x1="0" y1="420" x2="0" y2="512"><stop offset="0%" stop-color="#fff"/><stop offset="100%" stop-color="#fff" stop-opacity=".12"/></linearGradient><mask id="tkam"><rect width="130" height="520" fill="url(#tkas)"/></mask>
+</defs>
+<g mask="url(#tkam)"><path d="M50 26Q50 8 65 8Q80 8 80 26L77 366C104 378 118 408 114 444C110 486 90 510 65 510C40 510 20 486 16 444C12 408 26 378 53 366Z" fill="url(#tkag)" stroke="#925834" stroke-width="3.5"/><path d="M65 392C88 392 100 414 98 442C96 472 84 494 65 494C46 494 34 472 32 442C30 414 42 392 65 392Z" fill="#AE683B" opacity=".55"/><path d="M58 26V350" fill="none" stroke="#FFEBC2" stroke-width="6" opacity=".9"/><path d="M70 120q5 60 0 110M70 260q4 40 0 80" fill="none" stroke="#A8693C" stroke-width="3" opacity=".6"/></g>
+</svg>

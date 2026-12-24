@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1060" viewBox="0 0 2000 1060" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+  <linearGradient id="tezgah-pervaz" x2="0%" y2="100%">
+    <stop offset="0%" stop-color="#F9DCAD"/>
+    <stop offset="27%" stop-color="#E5B788"/>
+    <stop offset="68%" stop-color="#C5966D"/>
+    <stop offset="100%" stop-color="#B68159"/>
+  </linearGradient>
+  <linearGradient id="tezgah-kayin" x1="14%" y1="0%" x2="78%" y2="100%">
+    <stop offset="0%" stop-color="#E2B78E"/>
+    <stop offset="43%" stop-color="#E2B991"/>
+    <stop offset="78%" stop-color="#D6AB83"/>
+    <stop offset="100%" stop-color="#C99B78"/>
+  </linearGradient>
+</defs>
+<path d="M0 0H2000V1060H0Z" fill="url(#tezgah-pervaz)"/>
+<path d="M0 46 Q552 54 1003 45T2000 49 V1060H0Z" fill="url(#tezgah-kayin)"/>
+<path d="M0 0H2000V12 Q1320 19 985 13 T0 17Z" fill="#FFDEA4"/>
+<path d="M-5 46 Q420 51 878 45 T1550 45 T2005 46" fill="none" stroke="#A37756" stroke-width="3.5"/>
+<path d="M0 58 Q401 62 840 55 T1563 57 T2000 57" fill="none" stroke="#CBA37D" stroke-width="3.5"/>
+<path d="M-40 201 Q74 185 175 196 T407 193 Q471 184 505 188 M176 206 Q220 210 262 204 M1508 263 Q1565 252 1624 258 T1796 256 M360 554 Q403 545 447 551 T526 549 M1284 486 Q1350 473 1450 479 T1690 474 M-14 860 Q162 845 257 858 T530 847 M1824 733 Q1936 718 2038 724" fill="none" stroke="#CCA47E" stroke-width="5"/>
+<path d="M120 347 Q167 336 219 341 M1419 103 Q1468 96 1519 99 M1505 495 Q1548 493 1580 489 M545 619 Q581 612 651 614" fill="none" stroke="#EDD0A9" stroke-width="6"/>
+<path d="M1413 262 Q1437 244 1473 251 Q1492 257 1510 257 Q1488 260 1465 257 Q1440 254 1413 262Z M248 371 Q267 358 296 361 Q311 366 335 363 Q314 372 289 367 Q269 364 248 371Z" fill="#C69A73"/>
+</svg>

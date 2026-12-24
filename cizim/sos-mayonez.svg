@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="380" viewBox="0 0 180 380" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<linearGradient id="sos-mayonez-uc" gradientUnits="userSpaceOnUse" x1="66" y1="0" x2="114" y2="0"><stop offset="0%" stop-color="#E3CE92"/><stop offset="22%" stop-color="#FFFDEB"/><stop offset="50%" stop-color="#F8E9B8"/><stop offset="100%" stop-color="#C4A762"/></linearGradient>
+<linearGradient id="sos-mayonez-halka" gradientUnits="userSpaceOnUse" x1="48" y1="0" x2="132" y2="0"><stop offset="0%" stop-color="#F3E6CF"/><stop offset="25%" stop-color="#FFFFFA"/><stop offset="60%" stop-color="#F3DFC0"/><stop offset="100%" stop-color="#C2A27A"/></linearGradient>
+<linearGradient id="sos-mayonez-gov" gradientUnits="userSpaceOnUse" x1="28" y1="0" x2="152" y2="0"><stop offset="0%" stop-color="#E3CE92"/><stop offset="22%" stop-color="#FFFDEB"/><stop offset="50%" stop-color="#F8E9B8"/><stop offset="100%" stop-color="#C4A762"/></linearGradient>
+<radialGradient id="sos-mayonez-etiket" cx="39%" cy="32%" r="73%" fx="27%" fy="21%"><stop offset="0%" stop-color="#FFFFFA"/><stop offset="70%" stop-color="#FFF6E2"/><stop offset="100%" stop-color="#EAD6B4"/></radialGradient>
+<radialGradient id="sos-mayonez-dom" cx="39%" cy="32%" r="73%" fx="27%" fy="21%"><stop offset="0%" stop-color="#FFEB8A"/><stop offset="35%" stop-color="#FFC52E"/><stop offset="100%" stop-color="#E5970F"/></radialGradient>
+<linearGradient id="sos-mayonez-yap" x1="14%" y1="0%" x2="78%" y2="100%"><stop offset="0%" stop-color="#A6DB72"/><stop offset="100%" stop-color="#3E8B3B"/></linearGradient>
+</defs>
+<path d="M66 298H114L99 360Q90 372 81 360Z" fill="url(#sos-mayonez-uc)" stroke="#A98C49" stroke-width="3.5"/>
+<path d="M76 306L86 350" fill="none" stroke="#FFFFFF" stroke-width="5" opacity="0.75"/>
+<path d="M54 270H126Q132 270 132 278V296Q132 304 124 304H56Q48 304 48 296V278Q48 270 54 270Z" fill="url(#sos-mayonez-halka)" stroke="#A98A65" stroke-width="3.5"/>
+<path d="M66 276V298M82 276V298M98 276V298M114 276V298" fill="none" stroke="#C2A27A" stroke-width="3" opacity="0.7"/>
+<path d="M28 48C28 24 44 12 68 10Q90 7 112 10C136 12 152 24 152 48L150 232C150 258 136 272 114 274Q90 277 66 274C44 272 30 258 30 232Z" fill="url(#sos-mayonez-gov)" stroke="#A98C49" stroke-width="4"/>
+<path d="M30 226Q90 246 150 226V240C148 260 134 270 114 272Q90 275 66 272C46 270 32 260 30 240Z" fill="#7A6430" opacity="0.16"/>
+<ellipse cx="90" cy="148" rx="47" ry="55" fill="#8ECDEB" stroke="#3F7FA8" stroke-width="3.5"/>
+<path d="M42 212V60Q44 34 66 26" fill="none" stroke="#FFFFFF" stroke-width="10" opacity="0.75"/>
+<path d="M138 70V200" fill="none" stroke="#FFFFFF" stroke-width="4" opacity="0.3"/>
+<path d="M90 110C110 110 126 140 126 158C126 180 110 190 90 190C70 190 54 180 54 158C54 140 70 110 90 110Z" fill="#FFFDF2" stroke="#C9AE6A" stroke-width="3.5"/>
+<ellipse cx="90" cy="160" rx="22" ry="21" fill="url(#sos-mayonez-dom)" stroke="#C98A14" stroke-width="3"/>
+<path d="M78 156Q80 146 90 144" fill="none" stroke="#FFF6C8" stroke-width="5" opacity="0.95"/>
+</svg>

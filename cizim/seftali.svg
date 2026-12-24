@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="140" viewBox="0 0 140 140" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<radialGradient id="seftali-temas42"><stop offset="0%" stop-color="#653719" stop-opacity="0.42"/><stop offset="73%" stop-color="#774929" stop-opacity="0.22000000000000003"/><stop offset="100%" stop-color="#754728" stop-opacity="0"/></radialGradient>
+<linearGradient id="seftali-set" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#FFB24A"/><stop offset="45%" stop-color="#FFD071"/><stop offset="100%" stop-color="#FFB650"/></linearGradient>
+<linearGradient id="seftali-skab" x1="14%" y1="0%" x2="78%" y2="100%"><stop offset="0%" stop-color="#FFC08A"/><stop offset="50%" stop-color="#F2785C"/><stop offset="100%" stop-color="#C94A48"/></linearGradient>
+</defs>
+<ellipse cx="74" cy="80" rx="62" ry="56" fill="url(#seftali-temas42)"/><g transform="translate(70 69) rotate(0) scale(1)"><g transform="translate(0 -6)"><path d="M-60 -26C-66 26 -24 54 8 52C40 50 66 18 60 -28C56 -38 46 -38 40 -30C30 -14 16 -8 0 -8C-16 -8 -32 -14 -42 -28C-48 -36 -58 -36 -60 -26Z" fill="url(#seftali-skab)" stroke="#B4493C" stroke-width="3" /><path d="M-55 -24C-58 20 -22 42 6 41C36 40 58 12 55 -25C52 -33 47 -32 43 -26C32 -9 16 -2 0 -2C-18 -2 -34 -9 -45 -25C-49 -31 -54 -32 -55 -24Z" fill="url(#seftali-set)" /><path d="M-40 -20C-28 -5 -14 1 0 1C16 1 30 -5 40 -20C36 6 18 14 0 14C-20 14 -36 4 -40 -20Z" fill="#E8503E" opacity=".75"/><path d="M-28 6L-34 20M-14 13L-17 28M1 15L2 31M16 12L21 27M29 5L38 17" fill="none" stroke="#EE7440" stroke-width="3.4" opacity="0.75" /><path d="M-49 -12C-49 6 -40 20 -28 28" fill="none" stroke="#FFFFFF" stroke-width="5" opacity="0.8" /></g></g>
+</svg>

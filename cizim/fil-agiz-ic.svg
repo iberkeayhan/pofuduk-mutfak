@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="620" viewBox="0 0 560 620" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<radialGradient id="fil-agiz-ic-dudak" cx="39%" cy="32%" r="73%" fx="27%" fy="21%"><stop offset="0%" stop-color="#FFC6B6"/><stop offset="55%" stop-color="#E9998E"/><stop offset="100%" stop-color="#B96C66"/></radialGradient>
+<radialGradient id="fil-agiz-ic-al"><stop offset="0%" stop-color="#F48F82" stop-opacity=".6"/><stop offset="100%" stop-color="#F7B8A6" stop-opacity="0"/></radialGradient>
+</defs>
+<ellipse cx="196" cy="348" rx="32" ry="22" fill="url(#fil-agiz-ic-al)"/><ellipse cx="364" cy="348" rx="32" ry="22" fill="url(#fil-agiz-ic-al)"/>
+<path d="M226 338Q240 352 236 374M334 338Q320 352 324 374" fill="none" stroke="#7D97AA" stroke-width="4"/>
+<path d="M280 341C296 335 309 346 308 360C309 375 296 385 280 380C264 385 251 375 252 360C251 346 264 335 280 341Z" fill="url(#fil-agiz-ic-dudak)" stroke="#74504E" stroke-width="4"/>
+<ellipse cx="280" cy="361" rx="12" ry="9" fill="#4E2A28"/>
+<path d="M262 352Q266 346 273 346" fill="none" stroke="#FFFFFF" stroke-width="4" opacity="0.8"/>
+<path d="M264 396Q280 402 296 396" fill="none" stroke="#94ABBA" stroke-width="4"/>
+</svg>

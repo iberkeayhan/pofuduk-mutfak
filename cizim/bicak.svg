@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="200" viewBox="0 0 300 200" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<linearGradient id="bicak-agiz" x1="14%" y1="0%" x2="78%" y2="100%"><stop offset="0%" stop-color="#F2FFFA"/><stop offset="35%" stop-color="#BFEEDF"/><stop offset="75%" stop-color="#7FD3BF"/><stop offset="100%" stop-color="#4FAE9A"/></linearGradient>
+<linearGradient id="bicak-keskin" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#FFFFFF" stop-opacity=".95"/><stop offset="100%" stop-color="#D5F5EC" stop-opacity=".85"/></linearGradient>
+<radialGradient id="bicak-sap" cx="39%" cy="32%" r="73%" fx="27%" fy="21%"><stop offset="0%" stop-color="#FFC9BB"/><stop offset="35%" stop-color="#F98A7B"/><stop offset="75%" stop-color="#E0605A"/><stop offset="100%" stop-color="#B0413F"/></radialGradient>
+<linearGradient id="bicak-bilezik" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#FFF3C4"/><stop offset="40%" stop-color="#FFD04E"/><stop offset="100%" stop-color="#D8922A"/></linearGradient>
+<linearGradient id="bicak-yildiz" x1="14%" y1="0%" x2="78%" y2="100%"><stop offset="0%" stop-color="#FFF6C4"/><stop offset="100%" stop-color="#FFC93C"/></linearGradient>
+</defs>
+<path d="M176 48C120 40 74 40 44 50C16 60 6 84 14 108C22 130 44 142 70 146q7 5 13 0q7 5 13 0q7 5 13 0q7 5 13 0q7 5 13 0q7 5 13 0q7 5 13 0q7 5 13 0L180 140Z" fill="url(#bicak-agiz)" stroke="#3F9384" stroke-width="4"/>
+<path d="M178 112C130 118 66 116 14 98C18 122 38 138 70 143q7 5 13 0q7 5 13 0q7 5 13 0q7 5 13 0q7 5 13 0q7 5 13 0q7 5 13 0q7 5 13 0L178 138Z" fill="url(#bicak-keskin)"/>
+<path d="M28 78C40 60 80 54 130 56" fill="none" stroke="#FFFFFF" stroke-width="8" opacity="0.95"/>
+<path d="M44 92Q100 104 164 98" fill="none" stroke="#5DBBA6" stroke-width="3" opacity="0.5"/>
+<path d="M190 50C216 48 246 46 268 52C292 58 298 78 290 94C282 110 258 112 238 106C220 102 206 104 190 106Z" fill="url(#bicak-sap)" stroke="#A9423C" stroke-width="4"/>
+<path d="M204 60Q240 54 270 62" fill="none" stroke="#FFF0EA" stroke-width="7" opacity="0.9"/>
+<path d="M170 40Q183 34 196 38V116Q196 146 182 148Q170 146 170 128Z" fill="url(#bicak-bilezik)" stroke="#B77A20" stroke-width="3.5"/>
+<path d="M178 50V96" fill="none" stroke="#FFFBE4" stroke-width="5" opacity="0.8"/>
+<path d="M248 66C249.1 66 251.7 74.5 253.3 75.7C254.9 76.9 263.8 76.7 264.2 77.7C264.5 78.8 257.2 83.9 256.6 85.8C255.9 87.7 258.8 96.1 258 96.8C257.1 97.4 250 92 248 92C246 92 238.9 97.4 238 96.8C237.2 96.1 240.1 87.7 239.4 85.8C238.8 83.9 231.5 78.8 231.8 77.7C232.2 76.7 241.1 76.9 242.7 75.7C244.3 74.5 246.9 66 248 66Z" fill="url(#bicak-yildiz)" stroke="#D8922A" stroke-width="2.5"/>
+</svg>

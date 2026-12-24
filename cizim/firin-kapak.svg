@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="760" viewBox="0 0 900 760" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<radialGradient id="firin-kapak-temas"><stop offset="0%" stop-color="#653719" stop-opacity="0.4"/><stop offset="73%" stop-color="#774929" stop-opacity="0.21200000000000002"/><stop offset="100%" stop-color="#754728" stop-opacity="0"/></radialGradient>
+<linearGradient id="firin-kapak-emaye" x1="14%" y1="0%" x2="78%" y2="100%"><stop offset="0%" stop-color="#C6F3E2"/><stop offset="24%" stop-color="#8CDDC9"/><stop offset="60%" stop-color="#58C7B5"/><stop offset="100%" stop-color="#319D92"/></linearGradient>
+<linearGradient id="firin-kapak-cita" x1="14%" y1="0%" x2="78%" y2="100%"><stop offset="0%" stop-color="#FFFBE8"/><stop offset="45%" stop-color="#F6DFB8"/><stop offset="100%" stop-color="#C2945F"/></linearGradient>
+<linearGradient id="firin-kapak-cam" x1="14%" y1="0%" x2="78%" y2="100%"><stop offset="0%" stop-color="#FFE3AE" stop-opacity="0.3"/><stop offset="45%" stop-color="#C76A35" stop-opacity="0.3"/><stop offset="100%" stop-color="#5A2415" stop-opacity="0.5"/></linearGradient>
+<linearGradient id="firin-kapak-kulp" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#FFFFF6"/><stop offset="35%" stop-color="#FFF2D6"/><stop offset="75%" stop-color="#E8C797"/><stop offset="100%" stop-color="#B98A58"/></linearGradient>
+<radialGradient id="firin-kapak-mil" cx="39%" cy="32%" r="73%" fx="27%" fy="21%"><stop offset="0%" stop-color="#FFC9BA"/><stop offset="40%" stop-color="#F47C6E"/><stop offset="100%" stop-color="#B94640"/></radialGradient>
+<clipPath id="firin-kapak-camkirp"><path d="M238 334Q450 334 662 334Q696 334 696 368Q696 453 696 538Q696 572 662 572Q450 572 238 572Q204 572 204 538Q204 453 204 368Q204 334 238 334Z"/></clipPath>
+</defs>
+<ellipse cx="458" cy="632" rx="330" ry="17" fill="url(#firin-kapak-temas)" />
+<path d="M180 202Q450 200 720 202Q780 202 780 262Q782 416 780 570Q780 630 720 630Q450 632 180 630Q120 630 120 570Q118 416 120 262Q120 202 180 202ZM238 334Q450 334 662 334Q696 334 696 368Q696 453 696 538Q696 572 662 572Q450 572 238 572Q204 572 204 538Q204 453 204 368Q204 334 238 334Z" fill="url(#firin-kapak-emaye)" fill-rule="evenodd" stroke="#23847B" stroke-width="4"/>
+<path d="M762 262Q772 420 760 570Q752 612 706 614L200 616Q190 612 204 604L690 602Q734 598 740 556Q750 420 762 262Z" fill="#1B7F78" opacity=".34"/>
+<path d="M140 330Q134 252 154 232Q168 220 210 218M250 216H320" fill="none" stroke="#F0FFF8" stroke-width="8" opacity=".9"/>
+<path d="M234 318Q450 317 666 318Q712 318 712 364Q713 453 712 542Q712 588 666 588Q450 589 234 588Q188 588 188 542Q187 453 188 364Q188 318 234 318ZM238 334Q450 334 662 334Q696 334 696 368Q696 453 696 538Q696 572 662 572Q450 572 238 572Q204 572 204 538Q204 453 204 368Q204 334 238 334Z" fill="url(#firin-kapak-cita)" fill-rule="evenodd" stroke="#A67C4F" stroke-width="3.5"/>
+<path d="M238 334Q450 334 662 334Q696 334 696 368Q696 453 696 538Q696 572 662 572Q450 572 238 572Q204 572 204 538Q204 453 204 368Q204 334 238 334Z" fill="url(#firin-kapak-cam)" />
+<g clip-path="url(#firin-kapak-camkirp)"><path d="M286 320L396 320L236 590L126 590Z" fill="#FFFFFF" opacity=".3"/><path d="M424 320L456 320L296 590L264 590Z" fill="#FFFFFF" opacity=".24"/><path d="M700 380Q700 560 660 574H300" fill="none" stroke="#3E160C" stroke-width="12" opacity=".25"/></g>
+<path d="M218 540Q214 400 220 366Q226 346 262 346" fill="none" stroke="#FFFFFF" stroke-width="5" opacity=".65"/>
+<path d="M222 282Q450 292 678 282Q696 286 690 300Q450 316 212 300Q206 286 222 282Z" fill="#17645F" opacity=".35"/>
+<ellipse cx="262" cy="262" rx="27" ry="31" fill="url(#firin-kapak-mil)" stroke="#A9423C" stroke-width="3.5"/><ellipse cx="638" cy="262" rx="27" ry="31" fill="url(#firin-kapak-mil)" stroke="#A9423C" stroke-width="3.5"/>
+<path d="M222 240Q450 230 678 240Q700 243 700 262Q700 282 678 285Q450 294 222 285Q200 282 200 262Q200 243 222 240Z" fill="url(#firin-kapak-kulp)" stroke="#A67C4F" stroke-width="3.5"/>
+<path d="M224 252Q400 245 560 248M584 249Q600 249 614 250" fill="none" stroke="#FFFFFF" stroke-width="7" />
+</svg>

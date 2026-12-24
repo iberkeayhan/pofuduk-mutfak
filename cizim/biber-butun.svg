@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="240" viewBox="0 0 420 240" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<radialGradient id="biber-butun-temas"><stop offset="0%" stop-color="#653719" stop-opacity="0.4"/><stop offset="73%" stop-color="#774929" stop-opacity="0.212"/><stop offset="100%" stop-color="#754728" stop-opacity="0"/></radialGradient>
+<radialGradient id="biber-butun-kabuk" cx="39%" cy="32%" r="73%" fx="27%" fy="21%"><stop offset="0%" stop-color="#B4EA86"/><stop offset="30%" stop-color="#6CC25A"/><stop offset="72%" stop-color="#389743"/><stop offset="100%" stop-color="#226B32"/></radialGradient>
+<linearGradient id="biber-butun-sap" x1="14%" y1="0%" x2="78%" y2="100%"><stop offset="0%" stop-color="#D3EF95"/><stop offset="50%" stop-color="#8CBF52"/><stop offset="100%" stop-color="#4C7F33"/></linearGradient>
+</defs>
+<ellipse cx="200" cy="210" rx="170" ry="24" fill="url(#biber-butun-temas)"/>
+<path d="M318 116C330 100 356 84 348 58C340 26 300 16 262 24C226 10 178 10 146 26C112 20 74 30 62 56C54 72 58 84 64 90C44 98 42 136 64 146C52 158 56 184 76 198C96 214 126 216 148 210C184 226 232 224 262 212C304 222 342 206 350 174C356 146 330 132 318 116Z" fill="url(#biber-butun-kabuk)" stroke="#2B763A" stroke-width="4"/>
+<path d="M314 112C286 70 160 62 64 90C52 78 60 50 86 38C130 20 270 14 330 40C350 54 336 92 314 112Z" fill="#CFF59C" opacity="0.26"/>
+<path d="M314 122C286 176 160 176 64 146C54 160 60 186 86 200C140 220 280 224 338 192C356 170 336 140 314 122Z" fill="#1C5A2B" opacity="0.26"/>
+<path d="M316 112C280 72 160 64 66 90M316 122C280 172 160 176 66 146" fill="none" stroke="#1F6530" stroke-width="6" opacity="0.55"/>
+<path d="M306 116C268 84 160 76 78 100M300 130C262 162 170 164 84 140" fill="none" stroke="#C4F096" stroke-width="4" opacity="0.6"/>
+<path d="M88 58C116 38 170 32 220 34M244 33q14 0 26 3" fill="none" stroke="#F8FFE8" stroke-width="12" opacity="0.92"/>
+<path d="M66 112Q64 122 68 130M84 176Q92 188 106 192" fill="none" stroke="#F4FFE0" stroke-width="7" opacity="0.65"/>
+<path d="M320 86C344 88 346 146 320 148C300 142 300 92 320 86Z" fill="#174F26" opacity="0.5"/>
+<path d="M322 92C338 88 344 104 358 104C378 102 390 88 402 98C412 110 402 134 384 136C366 138 350 132 342 142C334 152 318 148 320 134C312 122 312 104 322 92Z" fill="url(#biber-butun-sap)" stroke="#416F2C" stroke-width="3.5"/>
+<path d="M334 106Q360 120 390 106" fill="none" stroke="#EFFBC8" stroke-width="5" opacity="0.85"/>
+</svg>

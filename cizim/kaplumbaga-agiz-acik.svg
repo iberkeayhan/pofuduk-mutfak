@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="620" viewBox="0 0 560 620" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<linearGradient id="kaplumbaga-agiz-acik-damak" x1="14%" y1="0%" x2="78%" y2="100%"><stop offset="0%" stop-color="#4E2A28"/><stop offset="60%" stop-color="#743B37"/><stop offset="100%" stop-color="#A15850"/></linearGradient><radialGradient id="kaplumbaga-agiz-acik-dil" cx="39%" cy="32%" r="73%" fx="27%" fy="21%"><stop offset="0%" stop-color="#FFC6B6"/><stop offset="60%" stop-color="#F39C90"/><stop offset="100%" stop-color="#D37469"/></radialGradient><clipPath id="kaplumbaga-agiz-acik-kirp"><path d="M220 324Q280 342 340 324C346 366 320 402 280 402C240 402 214 366 220 324Z"/></clipPath>
+</defs>
+<path d="M220 324Q280 342 340 324C346 366 320 402 280 402C240 402 214 366 220 324Z" fill="url(#kaplumbaga-agiz-acik-damak)" stroke="#4F7A3C" stroke-width="4.5"/><g clip-path="url(#kaplumbaga-agiz-acik-kirp)"><path d="M232 394C236 366 262 360 280 372C298 360 324 366 328 394C310 412 250 412 232 394Z" fill="url(#kaplumbaga-agiz-acik-dil)" /><path d="M280 376V392" fill="none" stroke="#D37469" stroke-width="3" /></g><path d="M220 324Q280 342 340 324C346 366 320 402 280 402C240 402 214 366 220 324Z" fill="none" stroke="#4F7A3C" stroke-width="4.5" />
+</svg>

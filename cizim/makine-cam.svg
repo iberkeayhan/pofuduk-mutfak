@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="700" viewBox="0 0 760 700" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<radialGradient id="makine-cam-cam" cx="39%" cy="32%" r="73%" fx="27%" fy="21%"><stop offset="0%" stop-color="#FFFFFF" stop-opacity=".35"/><stop offset="45%" stop-color="#FFFFFF" stop-opacity=".04"/><stop offset="80%" stop-color="#FFFFFF" stop-opacity=".02"/><stop offset="100%" stop-color="#33627F" stop-opacity=".22"/></radialGradient>
+<clipPath id="makine-cam-k"><path d="M150 372A150 150 0 0 1 450 372A150 150 0 0 1 150 372Z"/></clipPath>
+</defs>
+<circle cx="300" cy="372" r="150" fill="url(#makine-cam-cam)" stroke="#B08A55" stroke-width="4"/><g clip-path="url(#makine-cam-k)"><path d="M230 202L280 202L180 542L130 542Z" fill="#FFFFFF" opacity=".2"/><path d="M300 202L318 202L218 542L200 542Z" fill="#FFFFFF" opacity=".16"/></g><path d="M172 342C182 290 212 260 252 248" fill="none" stroke="#FFFFFF" stroke-width="10" opacity="0.85" /><path d="M426 406C416 446 390 472 360 484" fill="none" stroke="#FFFFFF" stroke-width="6" opacity="0.5" />
+</svg>

@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="420" viewBox="0 0 560 420" stroke-linecap="round" stroke-linejoin="round">
+<defs><radialGradient id="donut-sir-kase-yabanmersini-sivi" cx="35%" cy="25%" r="78%"><stop offset="0%" stop-color="#E7D9FF"/><stop offset="40%" stop-color="#B59BEA"/><stop offset="85%" stop-color="#8763C4"/><stop offset="100%" stop-color="#604294"/></radialGradient></defs><ellipse cx="280" cy="151" rx="213" ry="78" fill="url(#donut-sir-kase-yabanmersini-sivi)" stroke="#604294" stroke-width="3"/><path d="M96 141Q151 84 244 86" fill="none" stroke="#FFFFFF" stroke-width="8" opacity=".65"/><path d="M310 216Q405 208 442 172" fill="none" stroke="#E7D9FF" stroke-width="5" opacity=".7"/>
+</svg>

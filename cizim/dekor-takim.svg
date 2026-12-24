@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="545" viewBox="0 0 1000 545" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+  <linearGradient id="dekor-takim-ahsap" x1="14%" y1="0%" x2="78%" y2="100%"><stop offset="0%" stop-color="#F8E2BB"/><stop offset="45%" stop-color="#E9CBA6"/><stop offset="100%" stop-color="#D3B08E"/></linearGradient>
+  <linearGradient id="dekor-takim-mercan" x1="10%" y1="0%" x2="85%" y2="100%"><stop offset="0%" stop-color="#F6CDB9"/><stop offset="55%" stop-color="#E8B09B"/><stop offset="100%" stop-color="#D3957F"/></linearGradient>
+  <linearGradient id="dekor-takim-nane" x1="10%" y1="0%" x2="85%" y2="100%"><stop offset="0%" stop-color="#DDEEE0"/><stop offset="55%" stop-color="#BFD9C8"/><stop offset="100%" stop-color="#A2C2B0"/></linearGradient>
+  <linearGradient id="dekor-takim-mavi" x1="10%" y1="0%" x2="85%" y2="100%"><stop offset="0%" stop-color="#E4EEF0"/><stop offset="55%" stop-color="#C3D7DF"/><stop offset="100%" stop-color="#A5BECA"/></linearGradient>
+  <linearGradient id="dekor-takim-krem" x1="10%" y1="0%" x2="85%" y2="100%"><stop offset="0%" stop-color="#FFFBEC"/><stop offset="60%" stop-color="#F7EAD0"/><stop offset="100%" stop-color="#E2CFAE"/></linearGradient>
+  <radialGradient id="dekor-takim-bakir" cx="39%" cy="32%" r="73%"><stop offset="0%" stop-color="#F4D8B4"/><stop offset="58%" stop-color="#DFBA9B"/><stop offset="100%" stop-color="#C79D80"/></radialGradient>
+  <radialGradient id="dekor-takim-metal" cx="39%" cy="32%" r="73%"><stop offset="0%" stop-color="#DCE5D6"/><stop offset="66%" stop-color="#B9CBC1"/><stop offset="100%" stop-color="#9DB0A8"/></radialGradient>
+  <radialGradient id="dekor-takim-sari" cx="36%" cy="30%" r="75%"><stop offset="0%" stop-color="#FFEDBE"/><stop offset="60%" stop-color="#F0D08F"/><stop offset="100%" stop-color="#D9B06F"/></radialGradient>
+  <radialGradient id="dekor-takim-elma" cx="36%" cy="30%" r="75%"><stop offset="0%" stop-color="#F8CDBB"/><stop offset="60%" stop-color="#E5A18E"/><stop offset="100%" stop-color="#CC8573"/></radialGradient>
+  <radialGradient id="dekor-takim-armut" cx="36%" cy="30%" r="75%"><stop offset="0%" stop-color="#E6EEBF"/><stop offset="60%" stop-color="#C6D596"/><stop offset="100%" stop-color="#A5BA7A"/></radialGradient>
+  <radialGradient id="dekor-takim-buhar"><stop offset="0%" stop-color="#FFF" stop-opacity=".85"/><stop offset="55%" stop-color="#FFF" stop-opacity=".45"/><stop offset="100%" stop-color="#FFF" stop-opacity="0"/></radialGradient>
+  <radialGradient id="dekor-takim-golge"><stop offset="0%" stop-color="#8A6246" stop-opacity=".34"/><stop offset="100%" stop-color="#8A6246" stop-opacity="0"/></radialGradient>
+</defs>
+<g stroke="#A49176" stroke-width="3" stroke-opacity=".72">
+<!-- lamba -->
+<path d="M65 0V146" fill="none"/>
+<path d="M56 158V147Q56 141 65 141T74 147V158Z" fill="url(#dekor-takim-ahsap)"/>
+<circle cx="65" cy="228" r="12" fill="#FFF2C2" stroke="#D9B97F"/>
+<path d="M20 222C24 178 44 156 65 156S106 178 110 222Q65 236 20 222Z" fill="url(#dekor-takim-mercan)"/>
+<path d="M22 214Q65 228 108 214L110 222Q65 236 20 222Z" fill="#FBE9C6" stroke="none"/>
+<path d="M38 200Q42 180 54 170" fill="none" stroke="#FFF1E4" stroke-width="6" stroke-opacity=".9"/>
+<!-- saat -->
+<g transform="translate(140)">
+<path d="M26 64L70 28L114 64V148Q114 156 106 156H34Q26 156 26 148Z" fill="url(#dekor-takim-ahsap)"/>
+<path d="M70 5L134 58Q137 61 134 64L127 71Q124 74 120 71L70 30L20 71Q16 74 13 71L6 64Q3 61 6 58Z" fill="url(#dekor-takim-mercan)"/>
+<path d="M20 60L66 22" fill="none" stroke="#FFEFE2" stroke-width="4" stroke-opacity=".8"/>
+<circle cx="70" cy="102" r="35" fill="url(#dekor-takim-krem)"/>
+<g stroke="none"><circle cx="70" cy="75" r="4" fill="#DE9C86"/><circle cx="97" cy="102" r="4" fill="#DDB56C"/><circle cx="70" cy="129" r="4" fill="#8FB59F"/><circle cx="43" cy="102" r="4" fill="#9DB7C6"/></g>
+<path d="M70 102V84M70 102L84 110" fill="none" stroke="#94785A" stroke-width="5" stroke-opacity="1"/><circle cx="70" cy="102" r="4.5" fill="#94785A" stroke="none"/>
+<path d="M70 52q-8 -7 -4 -11q3 -2 4 2q1 -4 4 -2q4 4 -4 11Z" fill="#E8A893" stroke="none"/>
+<rect x="17" y="148" width="106" height="16" rx="7" fill="url(#dekor-takim-ahsap)"/>
+</g>
+<!-- sarkac -->
+<path d="M315 3V74" fill="none" stroke="#B89A72" stroke-width="5"/>
+<circle cx="315" cy="86" r="18" fill="url(#dekor-takim-sari)"/><path d="M305 82q3 -7 9 -8" fill="none" stroke="#FFF9E2" stroke-width="4"/>
+<!-- ip ve bayraklar -->
+<path d="M352 6Q532 50 712 6" fill="none" stroke="#C4A884" stroke-width="3.5"/>
+<circle cx="354" cy="6" r="4" fill="#D9BC93" stroke="none"/><circle cx="710" cy="6" r="4" fill="#D9BC93" stroke="none"/>
+<g stroke-width="2.5">
+<path id="dekor-takim-bayrak" d="M353 43H397Q399 43 398 46L379 92Q375 98 371 92L352 46Q351 43 353 43Z" fill="#F1BCAA" stroke="#C98F7B"/>
+<path d="M405 43H449Q451 43 450 46L431 92Q427 98 423 92L404 46Q403 43 405 43Z" fill="#F5DDA0" stroke="#CBAA68"/>
+<path d="M457 43H501Q503 43 502 46L483 92Q479 98 475 92L456 46Q455 43 457 43Z" fill="#BFDCC9" stroke="#8FB59F"/>
+<path d="M509 43H553Q555 43 554 46L535 92Q531 98 527 92L508 46Q507 43 509 43Z" fill="#C4D8E6" stroke="#93AFC2"/>
+<path d="M561 43H605Q607 43 606 46L587 92Q583 98 579 92L560 46Q559 43 561 43Z" fill="#D8CAE4" stroke="#AC9ABF"/>
+</g>
+<path d="M352 46H398M404 46H450M456 46H502M508 46H554M560 46H606" stroke="#FFF9EA" stroke-width="5" stroke-opacity=".75"/>
+<g stroke="none" fill="#FFF9EA" fill-opacity=".8"><circle cx="375" cy="64" r="5"/><circle cx="479" cy="64" r="5"/><circle cx="583" cy="64" r="5"/><path d="M427 71q-9 -7 -5 -12q4 -2 5 2q1 -4 5 -2q4 5 -5 12Z M531 71q-9 -7 -5 -12q4 -2 5 2q1 -4 5 -2q4 5 -5 12Z"/></g>
+<!-- bulut, kus, kelebek, buhar -->
+<path d="M632 86Q622 84 624 74Q627 64 638 67Q642 48 660 50Q672 42 684 54Q700 50 704 64Q720 64 722 76Q722 86 712 86Z" fill="#FFFDF3" stroke="none"/>
+<path d="M640 80Q672 86 708 80" fill="none" stroke="#EADFC2" stroke-width="4"/>
+<path d="M744 12Q758 4 770 20Q782 4 796 12Q782 14 774 28Q770 32 766 28Q758 14 744 12Z" fill="#A9B8AE" stroke="none"/>
+<g stroke-width="2"><path d="M764 66Q752 44 744 52Q740 62 760 70Q746 74 750 82Q760 88 765 72Z M766 66Q778 44 786 52Q790 62 770 70Q784 74 780 82Q770 88 765 72Z" fill="#F0BFA9" stroke="#C98F7B"/><path d="M765 60V80" stroke="#94785A" stroke-width="4"/></g>
+<ellipse cx="825" cy="40" rx="24" ry="38" fill="url(#dekor-takim-buhar)" stroke="none"/>
+<!-- cerceveler -->
+<g id="dekor-takim-cerceve"><path d="M925 4L900 22H950Z" fill="none" stroke="#C4A884"/><rect x="866" y="18" width="118" height="88" rx="10" fill="url(#dekor-takim-ahsap)"/><rect x="878" y="30" width="94" height="64" rx="5" fill="#FFF8E6"/></g>
+<path d="M925 84C896 68 900 44 915 44Q923 44 925 52Q927 44 935 44C950 44 954 68 925 84Z" fill="#EDB6A5" stroke="#C98F7B"/>
+<use href="#dekor-takim-cerceve" y="115"/>
+<path d="M903 192Q912 172 934 168Q946 168 944 178Q936 192 906 197Q901 197 903 192Z" fill="#F0C393" stroke="#CB9A66"/><path d="M942 170q2 -12 11 -14M943 171q8 -6 15 -3" fill="none" stroke="#9BBB8C" stroke-width="5"/><path d="M917 180l5 5M928 174l4 5" stroke="#D3A06A"/>
+<!-- raf -->
+<path d="M36 284L48 312H60L66 284Z M322 284L330 312H342L352 284Z" fill="#D9B289"/>
+<path d="M10 262H380Q387 262 387 268V280Q387 287 380 287H10Q3 287 3 280V268Q3 262 10 262Z" fill="url(#dekor-takim-ahsap)"/>
+<path d="M12 268H376" stroke="#FFF3D6" stroke-width="4" stroke-opacity=".8"/>
+<path d="M100 287v7q0 6 6 6M190 287v7q0 6 6 6M280 287v7q0 6 6 6" fill="none" stroke="#B49A78" stroke-width="4"/>
+<!-- kavanozlar -->
+<g id="dekor-takim-kavanoz"><path d="M362 124H408Q416 132 416 142V182Q416 194 404 194H366Q354 194 354 182V142Q354 132 362 124Z" fill="#FAF3DF"/></g>
+<path d="M357 150Q372 143 386 149T413 147V181Q413 191 403 191H367Q357 191 357 181Z" fill="#EFC98F" stroke="none"/>
+<rect x="358" y="107" width="54" height="18" rx="6" fill="url(#dekor-takim-nane)"/><path d="M364 136v28" stroke="#FFFDF2" stroke-width="5"/>
+<use href="#dekor-takim-kavanoz" x="74"/>
+<path d="M431 142Q446 136 460 142T487 140V181Q487 191 477 191H441Q431 191 431 181Z" fill="#E6AE9B" stroke="none"/><g fill="#F3CDBE" stroke="none"><circle cx="446" cy="158" r="6"/><circle cx="466" cy="153" r="6"/><circle cx="456" cy="174" r="6"/><circle cx="475" cy="172" r="6"/></g>
+<rect x="432" y="107" width="54" height="18" rx="6" fill="url(#dekor-takim-sari)"/><path d="M438 136v28" stroke="#FFFDF2" stroke-width="5"/>
+<use href="#dekor-takim-kavanoz" x="148"/>
+<path d="M505 158Q520 151 534 157T561 155V181Q561 191 551 191H515Q505 191 505 181Z" fill="#B5CFA6" stroke="none"/>
+<rect x="506" y="107" width="54" height="18" rx="6" fill="url(#dekor-takim-mercan)"/><path d="M512 136v28" stroke="#FFFDF2" stroke-width="5"/>
+<!-- fincan -->
+<path d="M632 128Q652 126 650 142T630 158" fill="none" stroke="#A49176" stroke-width="11"/><path d="M632 128Q652 126 650 142T630 158" fill="none" stroke="#C3D7DF" stroke-width="6" stroke-opacity="1"/>
+<path d="M578 116H636V148Q636 170 614 170H600Q578 170 578 148Z" fill="url(#dekor-takim-mavi)"/><path d="M578 116H636V122H578Z" fill="#F3F8F6" stroke="none"/><path d="M607 156q-13 -9 -7 -17q5 -3 7 3q2 -6 7 -3q6 8 -7 17Z" fill="#FFF6E6" stroke="none"/>
+<!-- bitki -->
+<path d="M714 176Q712 146 716 122M714 160Q702 142 688 138M716 156Q732 138 742 136" fill="none" stroke="#819A72"/>
+<path d="M716 142Q700 120 718 102Q732 120 716 142Z M702 148Q674 150 668 124Q698 118 702 148Z M728 146Q732 118 762 118Q762 144 728 146Z" fill="#A5C396" stroke="#7F9C71"/>
+<path d="M690 170H740Q745 170 744 175L736 204Q735 208 730 208H699Q694 208 693 204L686 175Q685 170 690 170Z" fill="url(#dekor-takim-mercan)"/><path d="M693 180H738" stroke="#F9D8C4" stroke-width="4"/>
+<!-- tava, kepce, spatula -->
+<path d="M440 212Q440 206 446 206T452 212L453 276H439Z" fill="url(#dekor-takim-ahsap)"/><circle cx="446" cy="214" r="3" fill="#F7EAD0"/>
+<circle cx="446" cy="314" r="42" fill="url(#dekor-takim-bakir)"/><circle cx="446" cy="314" r="31" fill="none" stroke="#C09A7E" stroke-width="2.5"/><path d="M423 304Q428 290 443 288" fill="none" stroke="#FBE7C6" stroke-width="5"/>
+<path d="M521 212Q521 206 526 206T531 212L532 296H520Z" fill="url(#dekor-takim-metal)"/><path d="M500 312Q500 294 526 294T552 312Q552 340 526 340T500 312Z" fill="url(#dekor-takim-metal)"/><path d="M509 312Q510 302 520 300" fill="none" stroke="#F1F6EC" stroke-width="4"/>
+<path d="M580 212Q580 206 585 206T590 212L591 284H579Z" fill="url(#dekor-takim-ahsap)"/><path d="M569 284H601Q605 284 605 289L602 340Q602 345 597 345H573Q568 345 568 340L565 289Q565 284 569 284Z" fill="url(#dekor-takim-ahsap)"/><path d="M577 296V332M585 296V332M593 296V332" stroke="#C6A27D" stroke-width="4"/>
+<!-- caydanlik -->
+<ellipse cx="702" cy="331" rx="66" ry="8" fill="url(#dekor-takim-golge)" stroke="none"/>
+<path d="M664 262Q664 219 702 219T740 262" fill="none" stroke="#A49176" stroke-width="13"/><path d="M664 262Q664 219 702 219T740 262" fill="none" stroke="#E0C19B" stroke-width="7" stroke-opacity="1"/>
+<path d="M662 302Q642 300 640 280Q638 268 626 264L634 256Q654 262 656 278Q658 286 668 284Z" fill="url(#dekor-takim-mavi)"/>
+<path d="M702 254C742 254 758 280 756 304Q754 330 736 330H668Q650 330 648 304C646 280 662 254 702 254Z" fill="url(#dekor-takim-mavi)"/>
+<path d="M674 258Q678 246 702 246T730 258Q702 266 674 258Z" fill="url(#dekor-takim-mavi)"/><circle cx="702" cy="241" r="7" fill="url(#dekor-takim-sari)"/>
+<path d="M664 290Q668 272 684 268" fill="none" stroke="#FBFFFB" stroke-width="6"/><g fill="#FFF6E6" stroke="none"><circle cx="700" cy="300" r="6"/><circle cx="725" cy="292" r="6"/><circle cx="722" cy="314" r="6"/><circle cx="676" cy="312" r="6"/></g>
+<!-- sepet -->
+<ellipse cx="90" cy="452" rx="80" ry="9" fill="url(#dekor-takim-golge)" stroke="none"/>
+<path d="M96 344Q88 338 90 332" stroke="#94785A" stroke-width="5" fill="none"/>
+<path d="M118 404Q112 372 128 358Q134 340 142 358Q160 372 152 404Z" fill="url(#dekor-takim-armut)"/><path d="M136 352q0 -8 6 -12" fill="none" stroke="#94785A" stroke-width="4"/>
+<circle cx="44" cy="384" r="29" fill="url(#dekor-takim-sari)"/><circle cx="36" cy="374" r="4" fill="#FFF6D6" stroke="none"/>
+<path d="M92 348Q108 338 120 350Q130 366 118 392H64Q54 364 66 350Q78 338 92 348Z" fill="url(#dekor-takim-elma)"/><path d="M72 358q4 -8 11 -8" fill="none" stroke="#FFE6DA" stroke-width="5"/>
+<path d="M97 341q6 -11 18 -9q-4 12 -18 9Z" fill="#A5C396" stroke="#7F9C71"/>
+<path d="M14 394H166Q172 394 171 400L160 440Q158 450 146 450H34Q22 450 20 440L9 400Q8 394 14 394Z" fill="url(#dekor-takim-ahsap)"/>
+<path d="M16 412H164M20 430H160" stroke="#C6A27D" stroke-width="3"/><path d="M36 398L42 446M62 398L65 446M90 398V446M118 398L115 446M144 398L138 446" stroke="#C6A27D" stroke-width="3"/>
+<rect x="5" y="388" width="170" height="14" rx="7" fill="url(#dekor-takim-ahsap)"/>
+<!-- kasiklik -->
+<ellipse cx="245" cy="487" rx="48" ry="8" fill="url(#dekor-takim-golge)" stroke="none"/>
+<path d="M226 420L214 366L222 364L236 420Z" fill="url(#dekor-takim-ahsap)"/><ellipse cx="214" cy="352" rx="13" ry="19" transform="rotate(-12 214 352)" fill="url(#dekor-takim-ahsap)"/>
+<path d="M242 420V362H249V420Z" fill="url(#dekor-takim-mercan)"/><path d="M233 334Q246 328 258 334L256 364H235Z" fill="url(#dekor-takim-mercan)"/>
+<path d="M256 420L268 376L275 378L265 420Z" fill="url(#dekor-takim-metal)"/><path d="M270 380C258 362 270 340 281 340S300 366 274 380M272 380C268 362 274 344 281 340C288 348 284 366 274 380" fill="none" stroke="#9DB0A8" stroke-width="3.5"/>
+<path d="M206 402H284L279 476Q278 486 268 486H222Q212 486 211 476Z" fill="url(#dekor-takim-krem)"/><path d="M208 428H282L281 446H209Z" fill="#BFD9C8" stroke="none"/><rect x="200" y="396" width="90" height="14" rx="7" fill="url(#dekor-takim-krem)"/><path d="M220 420V468" stroke="#FFFEF6" stroke-width="5"/>
+<!-- havlu -->
+<path d="M322 378H418V520Q418 526 412 526H328Q322 526 322 520Z" fill="url(#dekor-takim-krem)"/><path d="M322 476H418V488H322Z M322 496H418V503H322Z" fill="#EDB6A5" stroke="none"/><path d="M346 382Q342 430 346 470M394 382Q398 430 393 470" fill="none" stroke="#E2CFAE" stroke-width="4"/><path d="M370 446q-19 -13 -10 -25q8 -4 10 4q2 -8 10 -4q9 12 -10 25Z" fill="#BFD9C8" stroke="none"/><path d="M328 526v9M342 526v9M356 526v9M370 526v9M384 526v9M398 526v9M412 526v9" stroke="#D9C39E"/>
+<rect x="313" y="372" width="114" height="11" rx="5.5" fill="url(#dekor-takim-ahsap)"/>
+</g>
+</svg>

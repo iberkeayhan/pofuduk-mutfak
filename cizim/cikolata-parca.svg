@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="140" viewBox="0 0 140 140" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<linearGradient id="cikolata-parca-u" x1="14%" y1="0%" x2="78%" y2="100%"><stop offset="0%" stop-color="#B87A56"/><stop offset="100%" stop-color="#8A5236"/></linearGradient><linearGradient id="cikolata-parca-s" x1="14%" y1="0%" x2="78%" y2="100%"><stop offset="0%" stop-color="#8A5236"/><stop offset="100%" stop-color="#5E3320"/></linearGradient><linearGradient id="cikolata-parca-r" x1="14%" y1="0%" x2="78%" y2="100%"><stop offset="0%" stop-color="#6B3C26"/><stop offset="100%" stop-color="#42210F"/></linearGradient>
+</defs>
+<path d="M18 52L76 24L124 50L68 82Z" fill="url(#cikolata-parca-u)"/><path d="M18 52L68 82L66 126L20 94Z" fill="url(#cikolata-parca-s)"/><path d="M68 82L124 50L120 92L66 126Z" fill="url(#cikolata-parca-r)"/><path d="M18 52L76 24L124 50L120 92L66 126L20 94Z" fill="none" stroke="#3A1C0E" stroke-width="4"/><path d="M18 52L68 82L124 50M68 82L66 126" fill="none" stroke="#3A1C0E" stroke-width="2.5" opacity=".7"/><path d="M40 53L76 36L102 50L68 68Z" fill="#7A452C" opacity=".55"/><path d="M28 50L70 30" stroke="#F0C8A8" stroke-width="6" opacity=".8"/><path d="M26 64L28 84" stroke="#C99070" stroke-width="5" opacity=".6"/>
+</svg>

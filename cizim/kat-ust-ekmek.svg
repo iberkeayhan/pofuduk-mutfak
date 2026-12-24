@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="230" viewBox="0 0 460 230" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<radialGradient id="kat-ust-ekmek-ek" cx="39%" cy="32%" r="73%" fx="27%" fy="21%"><stop offset="0%" stop-color="#FFE3A8"/><stop offset="33%" stop-color="#F8C070"/><stop offset="70%" stop-color="#DF9443"/><stop offset="100%" stop-color="#AB6027"/></radialGradient>
+</defs>
+<path d="M16 180C8 90 104 12 230 12C356 12 452 90 444 180C442 200 424 204 398 208Q230 226 62 208C36 204 18 200 16 180Z" fill="url(#kat-ust-ekmek-ek)" stroke="#9C5A28" stroke-width="4"/>
+<path d="M20 176C110 194 270 194 372 164C404 152 424 130 430 108C446 150 444 188 424 200Q230 222 36 200Q22 196 20 176Z" fill="#A35A22" opacity="0.32"/>
+<path d="M52 122C70 80 116 48 166 38M190 34q12 -2 22 -2" fill="none" stroke="#FFF7DC" stroke-width="13" opacity="0.82"/>
+<path d="M36 200Q230 220 424 200" fill="none" stroke="#F6CF92" stroke-width="5" opacity="0.65"/>
+</svg>

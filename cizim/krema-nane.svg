@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="126" viewBox="0 0 120 126" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<radialGradient id="krema-nane-g" cx="44%" cy="38%" r="66%" fx="34%" fy="18%"><stop offset="0%" stop-color="#F2FFF9"/><stop offset="34%" stop-color="#C4F0DE"/><stop offset="70%" stop-color="#93DAC0"/><stop offset="100%" stop-color="#65BB9F"/></radialGradient>
+</defs>
+<path d="M60 8C86 6 104 26 108 54C112 86 98 114 64 118C30 120 10 96 10 62C10 30 32 10 60 8Z" fill="url(#krema-nane-g)" stroke="#4A9A82" stroke-width="2.4" stroke-opacity=".5"/><path d="M96 34C106 62 100 96 70 110C92 88 98 62 96 34Z" fill="#4A9A82" opacity=".26"/><path d="M34 30C44 20 58 17 70 19" fill="none" stroke="#FFFFFF" stroke-width="7" opacity=".62"/>
+</svg>

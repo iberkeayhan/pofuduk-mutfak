@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="620" viewBox="0 0 560 620" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<linearGradient id="tavsan-agiz-kapali-dudak" x1="14%" y1="0%" x2="78%" y2="100%"><stop offset="0%" stop-color="#9A6A5C"/><stop offset="50%" stop-color="#7A4F45"/><stop offset="100%" stop-color="#8E6052"/></linearGradient>
+</defs>
+<path d="M280 308V336" fill="none" stroke="#8E6052" stroke-width="4" /><path d="M236 340Q246 368 280 338Q314 368 324 340" fill="none" stroke="url(#tavsan-agiz-kapali-dudak)" stroke-width="5" /><path d="M266 372Q280 378 294 372" fill="none" stroke="#C9ADA0" stroke-width="4" />
+</svg>

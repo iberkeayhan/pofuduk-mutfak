@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="620" viewBox="0 0 560 620" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<linearGradient id="penguen-goz-mutlu-kirpik" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#4C3630"/><stop offset="100%" stop-color="#7A5F54"/></linearGradient>
+</defs>
+<path d="M180 272Q210 232 240 272M320 272Q350 232 380 272" fill="none" stroke="url(#penguen-goz-mutlu-kirpik)" stroke-width="6" /><path d="M184 262q-9 0 -14 -6M192 253q-6 -4 -8 -11M376 262q9 0 14 -6M368 253q6 -4 8 -11" fill="none" stroke="#5A4038" stroke-width="4.6" />
+</svg>

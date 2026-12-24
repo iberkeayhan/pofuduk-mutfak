@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="124" height="124" viewBox="0 0 124 124" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<radialGradient id="firin-baslat-dugme" cx="39%" cy="32%" r="73%" fx="27%" fy="21%"><stop offset="0%" stop-color="#E6FFC9"/><stop offset="35%" stop-color="#9FE07A"/><stop offset="75%" stop-color="#5DBB57"/><stop offset="100%" stop-color="#358A43"/></radialGradient>
+<linearGradient id="firin-baslat-alev" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#FFC247"/><stop offset="100%" stop-color="#F26A3D"/></linearGradient>
+</defs>
+<circle cx="62" cy="62" r="57" fill="url(#firin-baslat-dugme)" stroke="#2F7A3C" stroke-width="3.5"/>
+<circle cx="62" cy="62" r="42" fill="#FFFBEA" stroke="#3F9349" stroke-width="3"/>
+<path d="M64 26C70 42 88 48 86 70C84 88 72 95 61 95C48 95 38 85 39 70C40 59 47 56 49 46C54 50 56 54 56 59C62 50 65 40 64 26Z" fill="url(#firin-baslat-alev)" stroke="#C9502F" stroke-width="3"/>
+<path d="M62 88C54 88 50 82 51 75C52 69 58 67 60 60C67 66 73 71 72 79C71 85 67 88 62 88Z" fill="#FFE58A"/>
+<path d="M20 48Q26 28 44 19" fill="none" stroke="#FFFFFF" stroke-width="6" opacity=".9"/>
+</svg>

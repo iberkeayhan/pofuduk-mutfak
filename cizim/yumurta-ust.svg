@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="130" height="176" viewBox="0 0 130 176" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<radialGradient id="yumurta-ust-k" cx="39%" cy="32%" r="73%" fx="27%" fy="21%"><stop offset="0%" stop-color="#FFF7EA"/><stop offset="38%" stop-color="#FBE0C2"/><stop offset="74%" stop-color="#ECBD93"/><stop offset="100%" stop-color="#C98F64"/></radialGradient><linearGradient id="yumurta-ust-i" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#FFFBF2"/><stop offset="60%" stop-color="#F4DEC6"/><stop offset="100%" stop-color="#D2AB88"/></linearGradient>
+</defs>
+<path d="M9 90Q18 70 65 68Q112 70 121 92L110 106L96 98L82 112L68 100L52 112L38 100L24 108Z" fill="url(#yumurta-ust-i)" stroke="#B07A50" stroke-width="3"/><path d="M9 92C6 52 36 6 65 6C94 6 124 52 121 92L108 80L96 90L82 74L68 90L54 74L38 90L26 78Z" fill="url(#yumurta-ust-k)" stroke="#B07A50" stroke-width="3.5"/><path d="M30 78C32 56 42 38 54 28" fill="none" stroke="#FFFFFF" stroke-width="9" opacity=".85"/><path d="M25 100l1 5" fill="none" stroke="#FFFFFF" stroke-width="8" opacity=".6"/>
+</svg>

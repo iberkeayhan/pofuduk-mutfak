@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="620" viewBox="0 0 560 620" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<linearGradient id="fil-agiz-acik-damak" x1="14%" y1="0%" x2="78%" y2="100%"><stop offset="0%" stop-color="#4E2A28"/><stop offset="50%" stop-color="#743B37"/><stop offset="100%" stop-color="#A15850"/></linearGradient>
+<radialGradient id="fil-agiz-acik-dil" cx="39%" cy="32%" r="73%" fx="27%" fy="21%"><stop offset="0%" stop-color="#FFC6B6"/><stop offset="50%" stop-color="#F39C90"/><stop offset="100%" stop-color="#D37469"/></radialGradient>
+<clipPath id="fil-agiz-acik-kirp"><path d="M228 340Q280 352 332 340C340 372 316 398 280 398C244 398 220 372 228 340Z"/></clipPath>
+</defs>
+<path d="M228 340Q280 352 332 340C340 372 316 398 280 398C244 398 220 372 228 340Z" fill="url(#fil-agiz-acik-damak)" stroke="#74504E" stroke-width="4" /><g clip-path="url(#fil-agiz-acik-kirp)"><path d="M236 392C240 368 262 362 280 370C298 362 320 368 324 392C310 406 250 406 236 392Z" fill="url(#fil-agiz-acik-dil)" /><path d="M280 374V388" fill="none" stroke="#D37469" stroke-width="3" /></g><path d="M228 340Q280 352 332 340C340 372 316 398 280 398C244 398 220 372 228 340Z" fill="none" stroke="#74504E" stroke-width="4.5" /><path d="M222 336q3 5 8 6M338 336q-3 5 -8 6" fill="none" stroke="#8E6260" stroke-width="4.5" />
+</svg>

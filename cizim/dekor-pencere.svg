@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="370" height="330" viewBox="0 0 370 330" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+  <linearGradient id="dekor-pencere-cerceve" x1="14%" y1="0%" x2="78%" y2="100%"><stop offset="0%" stop-color="#FCE8C2"/><stop offset="46%" stop-color="#EACFAB"/><stop offset="100%" stop-color="#D3B08E"/></linearGradient>
+  <linearGradient id="dekor-pencere-perde" x2="100%" y2="20%"><stop offset="0%" stop-color="#EDB9A7"/><stop offset="40%" stop-color="#F8D8C9"/><stop offset="70%" stop-color="#EFC1B0"/><stop offset="100%" stop-color="#F8D8C9"/></linearGradient>
+</defs>
+<g stroke="#A49176" stroke-width="3" stroke-opacity=".72">
+<g id="dekor-pencere-yan">
+<path d="M36 136C38 84 66 56 100 45C102 108 86 158 58 194C74 220 76 252 71 286H36Z" fill="url(#dekor-pencere-perde)" stroke="#C99786"/>
+<path d="M60 82Q62 140 45 190M81 62Q80 126 52 190M48 204Q55 240 51 282M56 204Q66 240 62 282" fill="none" stroke="#DDA391" stroke-width="3"/>
+<path d="M34 186Q50 200 68 188L70 200Q50 212 34 200Z" fill="#F5DDA0" stroke="#CBAA68"/>
+</g>
+<use href="#dekor-pencere-yan" transform="matrix(-1 0 0 1 370 0)"/>
+<path d="M66 78C104 44 144 35 185 35S266 44 304 78Q280 92 246 62Q216 80 185 58Q154 80 124 62Q90 92 66 78Z" fill="#FBE6D3" stroke="#D3AC94"/>
+<path d="M20 290V134C20 52 92 20 185 20S350 52 350 134V290H330V136C330 68 266 38 185 38S40 68 40 136V290Z" fill="url(#dekor-pencere-cerceve)"/>
+<path d="M28 270V136C28 66 88 34 160 28" fill="none" stroke="#FFF6E0" stroke-width="4" stroke-opacity=".9"/>
+<path d="M14 282H356Q364 282 364 290V302Q364 311 355 311H15Q6 311 6 302V290Q6 282 14 282Z" fill="url(#dekor-pencere-cerceve)"/>
+<path d="M18 289H350" stroke="#FFF6E0" stroke-width="4" stroke-opacity=".9"/>
+<path d="M30 311Q185 322 340 311" fill="none" stroke="#C9AD8A" stroke-width="4" stroke-opacity=".5"/>
+</g>
+</svg>

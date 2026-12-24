@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="345" viewBox="0 0 1400 345" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+  <linearGradient id="dekor-dolap-kapak" x1="10%" y1="0%" x2="80%" y2="100%"><stop offset="0%" stop-color="#DDECDD"/><stop offset="60%" stop-color="#CADFCF"/><stop offset="100%" stop-color="#B7D0C0"/></linearGradient>
+  <linearGradient id="dekor-dolap-ahsap" x2="0%" y2="100%"><stop offset="0%" stop-color="#FBE8C4"/><stop offset="50%" stop-color="#EBCFAA"/><stop offset="100%" stop-color="#D5B390"/></linearGradient>
+  <linearGradient id="dekor-dolap-ic" x2="0%" y2="100%"><stop offset="0%" stop-color="#E9CFAC"/><stop offset="30%" stop-color="#F6E4C6"/><stop offset="100%" stop-color="#FAEBD1"/></linearGradient>
+  <linearGradient id="dekor-dolap-mavi" x1="10%" x2="85%" y2="100%"><stop offset="0%" stop-color="#E4EEF0"/><stop offset="55%" stop-color="#C3D7DF"/><stop offset="100%" stop-color="#A5BECA"/></linearGradient>
+  <linearGradient id="dekor-dolap-mercan" x1="10%" x2="85%" y2="100%"><stop offset="0%" stop-color="#F6CDB9"/><stop offset="55%" stop-color="#E8B09B"/><stop offset="100%" stop-color="#D3957F"/></linearGradient>
+  <linearGradient id="dekor-dolap-krem" x1="10%" x2="85%" y2="100%"><stop offset="0%" stop-color="#FFFBEC"/><stop offset="60%" stop-color="#F7EAD0"/><stop offset="100%" stop-color="#E2CFAE"/></linearGradient>
+  <linearGradient id="dekor-dolap-sari" x1="10%" x2="85%" y2="100%"><stop offset="0%" stop-color="#FCEBBB"/><stop offset="60%" stop-color="#F0D08F"/><stop offset="100%" stop-color="#DDB777"/></linearGradient>
+  <linearGradient id="dekor-dolap-golge" x2="0%" y2="100%"><stop offset="0%" stop-color="#B48E69" stop-opacity=".3"/><stop offset="100%" stop-color="#B48E69" stop-opacity="0"/></linearGradient>
+</defs>
+<g stroke="#A49176" stroke-width="3" stroke-opacity=".62">
+<path d="M0 322H1400V345H0Z" fill="url(#dekor-dolap-golge)" stroke="none"/>
+<path d="M6 20H1394V322H6Z" fill="url(#dekor-dolap-ahsap)"/>
+<path d="M446 30H954V312H446Z" fill="url(#dekor-dolap-ic)"/>
+<!-- kapaklar -->
+<g id="dekor-dolap-cift">
+<g id="dekor-dolap-tek"><rect x="16" y="30" width="203" height="282" rx="10" fill="url(#dekor-dolap-kapak)"/>
+<path d="M42 286V110Q42 60 117 60T193 110V286Z" fill="#D5E7D8" stroke="#A7C3B2" stroke-width="3.5"/><path d="M50 280V112Q52 74 100 69" fill="none" stroke="#F3FAEF" stroke-width="4"/><path d="M24 300V42" stroke="#F3FAEF" stroke-width="4"/></g>
+<use href="#dekor-dolap-tek" x="211"/>
+<circle cx="206" cy="246" r="8" fill="url(#dekor-dolap-sari)"/><circle cx="240" cy="246" r="8" fill="url(#dekor-dolap-sari)"/>
+<g fill="#EAF3E3" stroke="none"><path id="dekor-dolap-cicek" d="M117 196q-15 -8 -8 -20q8 -7 8 4q0 -11 8 -4q7 12 -8 20Z M117 200q15 8 8 20q-8 7 -8 -4q0 11 -8 4q-7 -12 8 -20Z M115 198q-8 15 -20 8q-7 -8 4 -8q-11 0 -4 -8q12 -7 20 8Z M119 198q8 -15 20 -8q7 8 -4 8q11 0 4 8q-12 7 -20 -8Z"/><use href="#dekor-dolap-cicek" x="211"/></g>
+</g>
+<use href="#dekor-dolap-cift" x="954"/>
+<!-- raflar -->
+<path d="M446 142H954V154H446Z M446 224H954V236H446Z" fill="url(#dekor-dolap-ahsap)"/>
+<path d="M446 154H954V166H446Z M446 236H954V248H446Z M446 30H954V44H446Z" fill="#B48E69" fill-opacity=".16" stroke="none"/>
+<!-- ust raf: tabak yigini, kase, surahi -->
+<path d="M478 140Q466 118 470 106H562Q566 118 554 140Z" fill="url(#dekor-dolap-mercan)"/><path d="M474 112H558" stroke="#FCE3D6" stroke-width="5"/>
+<path d="M618 140V92Q618 80 630 80H662Q674 80 674 92V140Z" fill="url(#dekor-dolap-krem)"/><path d="M618 104H674V118H618Z" fill="#BFD9C8" stroke="none"/><rect x="612" y="70" width="68" height="14" rx="6" fill="url(#dekor-dolap-ahsap)"/>
+<path d="M728 140V104Q728 92 740 92H768Q780 92 780 104V140Z" fill="url(#dekor-dolap-krem)"/><path d="M728 112H780V124H728Z" fill="#EDB6A5" stroke="none"/><rect x="723" y="83" width="62" height="13" rx="6" fill="url(#dekor-dolap-ahsap)"/>
+<path d="M842 140Q830 122 834 110H920Q924 122 912 140Z" fill="url(#dekor-dolap-mavi)"/><path d="M838 116H916" stroke="#F6FBF8" stroke-width="5"/>
+<!-- orta raf: dik tabaklar ve fincanlar -->
+<g stroke-width="2.5"><circle cx="494" cy="194" r="29" fill="url(#dekor-dolap-mavi)"/><circle cx="494" cy="194" r="18" fill="#F3F7F2"/>
+<circle cx="560" cy="194" r="29" fill="url(#dekor-dolap-sari)"/><circle cx="560" cy="194" r="18" fill="#FFF8E4"/>
+<circle cx="626" cy="194" r="29" fill="url(#dekor-dolap-mercan)"/><circle cx="626" cy="194" r="18" fill="#FFF3EA"/></g>
+<g id="dekor-dolap-fincan"><path d="M742 188q16 -2 15 10t-19 12" fill="none" stroke="#A49176" stroke-width="9"/><path d="M742 188q16 -2 15 10t-19 12" fill="none" stroke="#CFE0D3" stroke-width="4.5" stroke-opacity="1"/><path d="M698 180H744V206Q744 223 728 223H714Q698 223 698 206Z" fill="url(#dekor-dolap-kapak)"/><path d="M698 183H744" stroke="#F6FBF1" stroke-width="5"/></g>
+<path d="M828 188q16 -2 15 10t-19 12" fill="none" stroke="#A49176" stroke-width="9"/><path d="M828 188q16 -2 15 10t-19 12" fill="none" stroke="#EDC0AE" stroke-width="4.5" stroke-opacity="1"/><path d="M784 180H830V206Q830 223 814 223H800Q784 223 784 206Z" fill="url(#dekor-dolap-mercan)"/><path d="M784 183H830" stroke="#FCE9DE" stroke-width="5"/>
+<path d="M914 188q16 -2 15 10t-19 12" fill="none" stroke="#A49176" stroke-width="9"/><path d="M914 188q16 -2 15 10t-19 12" fill="none" stroke="#F3D9A0" stroke-width="4.5" stroke-opacity="1"/><path d="M870 180H916V206Q916 223 900 223H886Q870 223 870 206Z" fill="url(#dekor-dolap-sari)"/><path d="M870 183H916" stroke="#FFF7DE" stroke-width="5"/>
+<!-- alt raf: kavanozlar, ust uste kase -->
+<g id="dekor-dolap-kavanoz"><path d="M476 266H514Q522 272 522 280V300Q522 311 511 311H479Q468 311 468 300V280Q468 272 476 266Z" fill="#FAF3DF"/><rect x="472" y="253" width="46" height="14" rx="5" fill="url(#dekor-dolap-mercan)"/></g>
+<path d="M470 286Q482 280 494 284T520 283V300Q520 309 511 309H479Q470 309 470 300Z" fill="#EFC98F" stroke="none"/>
+<use href="#dekor-dolap-kavanoz" x="70"/><path d="M540 290Q552 284 564 288T590 287V300Q590 309 581 309H549Q540 309 540 300Z" fill="#B5CFA6" stroke="none"/>
+<use href="#dekor-dolap-kavanoz" x="140"/><path d="M610 282Q622 276 634 280T660 279V300Q660 309 651 309H619Q610 309 610 300Z" fill="#D8CAE4" stroke="none"/>
+<path d="M712 311Q700 296 703 288H797Q800 296 788 311Z" fill="url(#dekor-dolap-krem)"/><path d="M718 288Q708 276 711 268H789Q792 276 782 288Z" fill="url(#dekor-dolap-kapak)"/><path d="M724 268Q716 258 719 251H781Q784 258 776 268Z" fill="url(#dekor-dolap-mavi)"/>
+<path d="M848 311V278Q848 262 882 262T916 278V311Z" fill="url(#dekor-dolap-sari)"/><path d="M842 276Q842 258 882 258T922 276Q922 281 916 281H848Q842 281 842 276Z" fill="url(#dekor-dolap-ahsap)"/><circle cx="882" cy="254" r="6" fill="url(#dekor-dolap-ahsap)"/>
+<!-- pervaz -->
+<path d="M0 6Q0 0 6 0H1394Q1400 0 1400 6V18Q1400 26 1392 26H8Q0 26 0 18Z" fill="url(#dekor-dolap-ahsap)"/>
+<path d="M0 312H1400V320Q1400 326 1394 326H6Q0 326 0 320Z" fill="url(#dekor-dolap-ahsap)"/><path d="M8 316H1392" stroke="#FFF6E0" stroke-width="3"/>
+</g>
+</svg>

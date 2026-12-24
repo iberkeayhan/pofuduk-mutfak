@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="620" viewBox="0 0 560 620" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<linearGradient id="tavsan-goz-mutlu-kirpik" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#4C3630"/><stop offset="100%" stop-color="#7A5F54"/></linearGradient>
+</defs>
+<path d="M178 262Q208 222 238 262M322 262Q352 222 382 262" fill="none" stroke="url(#tavsan-goz-mutlu-kirpik)" stroke-width="6" /><path d="M182 252q-9 0 -14 -6M190 243q-6 -4 -8 -11M378 252q9 0 14 -6M370 243q6 -4 8 -11" fill="none" stroke="#5A4038" stroke-width="4.6" /><path d="M182 188Q200 176 220 184M340 184Q360 176 378 188" fill="none" stroke="#A08A7E" stroke-width="4.5" />
+</svg>

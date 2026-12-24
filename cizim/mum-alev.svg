@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="70" height="96" viewBox="0 0 70 96" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<radialGradient id="mum-alev-i" ><stop offset="0%" stop-color="#FFE9A0" stop-opacity="0.7"/><stop offset="100%" stop-color="#FFD060" stop-opacity="0"/></radialGradient>
+</defs>
+<ellipse cx="35" cy="56" rx="35" ry="40" fill="url(#mum-alev-i)"/><path d="M35 6C44 26 60 38 58 60C56 80 46 88 35 88C24 88 14 80 12 60C10 42 28 30 35 6Z" fill="#FFB22E" stroke="#EE8420" stroke-width="3"/><path d="M36 34C42 48 49 54 47 66C46 78 41 82 35 82C28 82 24 76 24 66C24 54 33 48 36 34Z" fill="#FFF1A0"/>
+</svg>

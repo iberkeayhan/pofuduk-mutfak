@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="90" height="60" viewBox="0 0 90 60" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<linearGradient id="peynir-tane-1-serit1" x1="14%" y1="0%" x2="78%" y2="100%"><stop offset="0%" stop-color="#FFF6CF"/><stop offset="55%" stop-color="#FFE48F"/><stop offset="100%" stop-color="#F6C555"/></linearGradient>
+<linearGradient id="peynir-tane-1-serit2" x1="14%" y1="0%" x2="78%" y2="100%"><stop offset="0%" stop-color="#FFF0B8"/><stop offset="55%" stop-color="#FFD976"/><stop offset="100%" stop-color="#EFB644"/></linearGradient>
+<linearGradient id="peynir-tane-1-serit3" x1="14%" y1="0%" x2="78%" y2="100%"><stop offset="0%" stop-color="#FFFAE0"/><stop offset="60%" stop-color="#FFEDB0"/><stop offset="100%" stop-color="#F8D070"/></linearGradient>
+</defs>
+<path d="M10.6 23.9Q25.4 42.8 49 45.4L45.4 52Q19.1 54.2 6.8 31Z" transform="translate(3 5)" fill="#9C4A17" opacity=".3"/><path d="M10.6 23.9Q25.4 42.8 49 45.4L45.4 52Q19.1 54.2 6.8 31Z" fill="url(#peynir-tane-1-serit1)" stroke="#DDA23F" stroke-width="2.6"/><path d="M13.6 31.2Q23.6 46.1 32.1 44.2" fill="none" stroke="#FFFDEB" stroke-width="3" opacity=".85"/>
+<path d="M43.8 47.9Q47.1 23.7 70.3 15.3L76.1 20Q57.3 31.8 50.1 53Z" transform="translate(3 5)" fill="#9C4A17" opacity=".3"/><path d="M43.8 47.9Q47.1 23.7 70.3 15.3L76.1 20Q57.3 31.8 50.1 53Z" fill="url(#peynir-tane-1-serit2)" stroke="#DDA23F" stroke-width="2.6"/><path d="M47.2 43.1Q50 26.1 58.8 25" fill="none" stroke="#FFFDEB" stroke-width="3" opacity=".85"/>
+<path d="M21.5 15.7Q45.6 5.6 67.2 20.7L66.5 28.2Q44.3 18.5 20.7 23.7Z" transform="translate(3 5)" fill="#9C4A17" opacity=".3"/><path d="M21.5 15.7Q45.6 5.6 67.2 20.7L66.5 28.2Q44.3 18.5 20.7 23.7Z" fill="url(#peynir-tane-1-serit3)" stroke="#DDA23F" stroke-width="2.6"/><path d="M28 16Q45.3 9.3 51.5 16.2" fill="none" stroke="#FFFDEB" stroke-width="3" opacity=".85"/>
+</svg>

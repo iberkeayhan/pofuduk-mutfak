@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="360" viewBox="0 0 360 360" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<radialGradient id="kofte-cig-temas"><stop offset="0%" stop-color="#653719" stop-opacity="0.5"/><stop offset="73%" stop-color="#774929" stop-opacity="0.265"/><stop offset="100%" stop-color="#754728" stop-opacity="0"/></radialGradient>
+<radialGradient id="kofte-cig-et" cx="39%" cy="32%" r="73%" fx="27%" fy="21%"><stop offset="0%" stop-color="#FFC9B4"/><stop offset="40%" stop-color="#EB9A85"/><stop offset="78%" stop-color="#CC6C5A"/><stop offset="100%" stop-color="#9C473D"/></radialGradient>
+<radialGradient id="kofte-cig-ic" cx="39%" cy="32%" r="73%" fx="27%" fy="21%"><stop offset="0%" stop-color="#FFD3C1"/><stop offset="60%" stop-color="#EFA491"/><stop offset="100%" stop-color="#DB8371"/></radialGradient>
+</defs>
+<ellipse cx="187" cy="192" rx="172" ry="164" fill="url(#kofte-cig-temas)"/>
+<path d="M340.9 176C341.1 204.5 332.2 235.5 316.1 259.5C299.9 283.5 273 305.1 246 317.4C219 329.7 186.5 335.7 157.2 331.8C128 327.8 96.4 313.2 74 294.2C51.6 275.3 33.3 247.7 25.3 220.1C17.3 192.6 18.5 159.9 27.1 132.1C35.6 104.3 53.4 75.8 75.6 56.8C97.7 37.7 128.4 24.2 157.4 20.2C186.4 16.2 219.3 21.2 246.1 33.4C272.9 45.5 298.7 67.6 314.8 91.9C330.9 116.1 340.7 147.5 340.9 176Z" fill="url(#kofte-cig-et)" stroke="#8E4038" stroke-width="4"/>
+<path d="M307.9 172C307.5 193.4 302.8 215.3 291.6 233.7C280.4 252.1 261.6 269.2 242.3 280.5C223 291.8 200.3 300.5 178 300.3C155.7 300.1 130.4 290.5 110.9 279.3C91.5 268.1 74 252.4 63.4 234.2C52.8 215.9 48.2 193.6 48.6 172C49 150.4 55.1 126.3 65.6 107.4C76.2 88.5 91.6 70.9 110.7 60.9C129.8 50.8 155.5 48.1 178 48.3C200.5 48.5 223.5 52 243.2 62C263 72.1 282.9 89 293.9 107.7C304.9 126.4 308.3 150.6 307.9 172Z" fill="url(#kofte-cig-ic)" opacity="0.85"/>
+<path d="M96 150Q130 176 168 158M196 226Q232 244 264 218M214 112Q242 126 268 118" fill="none" stroke="#A24A40" stroke-width="5" opacity="0.45"/>
+<path d="M98 157Q132 184 166 166M198 233Q232 251 262 227" fill="none" stroke="#FFE0D2" stroke-width="3.5" opacity="0.6"/>
+<path d="M86.8 199.3q5 -6 12 -2q1 6 -6 7q-6 0 -6 -5Z" fill="#FFE6CF" opacity="0.8"/>
+<path d="M244.3 138.1q6 -7 13 -3q-3 7 -13 3Z" fill="#5E9A45" opacity="0.9"/>
+<ellipse cx="86.7" cy="169.8" rx="4" ry="3.4" fill="#7E3029" opacity="0.55"/>
+<path d="M206.1 248.7q5 -6 12 -2q1 6 -6 7q-6 0 -6 -5Z" fill="#FFE6CF" opacity="0.8"/>
+<path d="M98.3 99.4q6 -7 13 -3q-3 7 -13 3Z" fill="#5E9A45" opacity="0.9"/>
+<ellipse cx="233.8" cy="209.8" rx="4" ry="3.4" fill="#7E3029" opacity="0.55"/>
+<path d="M263.4 230q5 -6 12 -2q1 6 -6 7q-6 0 -6 -5Z" fill="#FFE6CF" opacity="0.8"/>
+<path d="M157.7 137.4q6 -7 13 -3q-3 7 -13 3Z" fill="#5E9A45" opacity="0.9"/>
+<ellipse cx="297.1" cy="160.9" rx="4" ry="3.4" fill="#7E3029" opacity="0.55"/>
+<path d="M118.7 100.4q5 -6 12 -2q1 6 -6 7q-6 0 -6 -5Z" fill="#FFE6CF" opacity="0.8"/>
+<path d="M192.8 204.2q6 -7 13 -3q-3 7 -13 3Z" fill="#5E9A45" opacity="0.9"/>
+<ellipse cx="135.8" cy="166.8" rx="4" ry="3.4" fill="#7E3029" opacity="0.55"/>
+<path d="M194.6 228.7q5 -6 12 -2q1 6 -6 7q-6 0 -6 -5Z" fill="#FFE6CF" opacity="0.8"/>
+<path d="M251.8 188.6q6 -7 13 -3q-3 7 -13 3Z" fill="#5E9A45" opacity="0.9"/>
+<ellipse cx="74.7" cy="212.9" rx="4" ry="3.4" fill="#7E3029" opacity="0.55"/>
+<path d="M77 163.2q5 -6 12 -2q1 6 -6 7q-6 0 -6 -5Z" fill="#FFE6CF" opacity="0.8"/>
+<path d="M74.6 174.3q6 -7 13 -3q-3 7 -13 3Z" fill="#5E9A45" opacity="0.9"/>
+<ellipse cx="115.4" cy="190.5" rx="4" ry="3.4" fill="#7E3029" opacity="0.55"/>
+<path d="M294 171.9q5 -6 12 -2q1 6 -6 7q-6 0 -6 -5Z" fill="#FFE6CF" opacity="0.8"/>
+<path d="M225.9 92.5q6 -7 13 -3q-3 7 -13 3Z" fill="#5E9A45" opacity="0.9"/>
+<ellipse cx="154" cy="226.9" rx="4" ry="3.4" fill="#7E3029" opacity="0.55"/>
+<path d="M161.3 214.9q5 -6 12 -2q1 6 -6 7q-6 0 -6 -5Z" fill="#FFE6CF" opacity="0.8"/>
+<path d="M179.6 101.9q6 -7 13 -3q-3 7 -13 3Z" fill="#5E9A45" opacity="0.9"/>
+<ellipse cx="220.4" cy="115.3" rx="4" ry="3.4" fill="#7E3029" opacity="0.55"/>
+<path d="M42 146C54 98 90 56 142 40M164 34q12 -3 24 -3" fill="none" stroke="#FFF1E8" stroke-width="10" opacity="0.75"/>
+</svg>

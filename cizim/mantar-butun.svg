@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="240" viewBox="0 0 420 240" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<radialGradient id="mantar-butun-temas"><stop offset="0%" stop-color="#653719" stop-opacity="0.4"/><stop offset="73%" stop-color="#774929" stop-opacity="0.212"/><stop offset="100%" stop-color="#754728" stop-opacity="0"/></radialGradient>
+<linearGradient id="mantar-butun-sap" x1="14%" y1="0%" x2="78%" y2="100%"><stop offset="0%" stop-color="#FFFDF3"/><stop offset="50%" stop-color="#FBEBD0"/><stop offset="100%" stop-color="#D9B485"/></linearGradient>
+<linearGradient id="mantar-butun-solungac" gradientUnits="userSpaceOnUse" x1="190" y1="0" x2="256" y2="0"><stop offset="0%" stop-color="#8A5533"/><stop offset="100%" stop-color="#C99A6B"/></linearGradient>
+<radialGradient id="mantar-butun-kabuk" cx="39%" cy="32%" r="73%" fx="27%" fy="21%"><stop offset="0%" stop-color="#EBC297"/><stop offset="32%" stop-color="#D09A68"/><stop offset="70%" stop-color="#AE764A"/><stop offset="100%" stop-color="#7F4D2E"/></radialGradient>
+</defs>
+<ellipse cx="214" cy="206" rx="186" ry="26" fill="url(#mantar-butun-temas)"/>
+<path d="M196 78C250 90 300 88 344 74C386 62 404 90 402 122C402 156 384 180 344 168C300 156 250 154 196 166Z" fill="url(#mantar-butun-sap)" stroke="#A97A4E" stroke-width="3.5"/>
+<path d="M250 100Q300 104 346 94M262 140Q310 142 352 148" fill="none" stroke="#DDB98C" stroke-width="4" opacity="0.8"/>
+<path d="M262 92Q310 94 350 82" fill="none" stroke="#FFFFFF" stroke-width="7" opacity="0.9"/>
+<path d="M384 84Q394 122 382 160" fill="none" stroke="#D9B485" stroke-width="4" opacity="0.7"/>
+<path d="M196 78Q250 90 262 90Q250 122 262 156Q230 156 196 166Z" fill="#9A6A3E" opacity="0.28"/>
+<path d="M206 26C240 34 256 70 256 120C256 170 238 208 204 214C190 200 186 40 206 26Z" fill="url(#mantar-butun-solungac)" stroke="#855433" stroke-width="3.5"/>
+<path d="M206 48Q226 53 237 61" fill="none" stroke="#6E4227" stroke-width="2.5" opacity="0.55"/>
+<path d="M206 68Q226 71.6 240.6 77.4" fill="none" stroke="#6E4227" stroke-width="2.5" opacity="0.55"/>
+<path d="M206 88Q226 90.2 244.2 93.8" fill="none" stroke="#6E4227" stroke-width="2.5" opacity="0.55"/>
+<path d="M206 108Q226 108.8 247.8 110.2" fill="none" stroke="#6E4227" stroke-width="2.5" opacity="0.55"/>
+<path d="M206 132Q226 131.2 247.8 129.8" fill="none" stroke="#6E4227" stroke-width="2.5" opacity="0.55"/>
+<path d="M206 154Q226 151.6 243.9 147.9" fill="none" stroke="#6E4227" stroke-width="2.5" opacity="0.55"/>
+<path d="M206 174Q226 170.2 240.3 164.3" fill="none" stroke="#6E4227" stroke-width="2.5" opacity="0.55"/>
+<path d="M206 194Q226 188.8 236.7 180.7" fill="none" stroke="#6E4227" stroke-width="2.5" opacity="0.55"/>
+<path d="M212 24C120 6 24 52 22 122C22 190 116 232 208 216C222 212 218 190 214 170Q206 122 216 70C220 46 224 28 212 24Z" fill="url(#mantar-butun-kabuk)" stroke="#855433" stroke-width="4"/>
+<path d="M46 98C62 58 110 34 160 34" fill="none" stroke="#FFF2DC" stroke-width="11" opacity="0.85"/>
+<path d="M40 126v-6" fill="none" stroke="#FFF2DC" stroke-width="9" opacity="0.8"/>
+<path d="M60 168C92 200 150 212 200 204" fill="none" stroke="#6E4227" stroke-width="7" opacity="0.28"/>
+<ellipse cx="112" cy="104" rx="17" ry="12" fill="#E9C79E" opacity="0.55"/>
+<ellipse cx="158" cy="78" rx="10" ry="8" fill="#E9C79E" opacity="0.55"/>
+<ellipse cx="92" cy="146" rx="10" ry="8" fill="#E9C79E" opacity="0.55"/>
+<ellipse cx="156" cy="148" rx="14" ry="11" fill="#E9C79E" opacity="0.55"/>
+</svg>

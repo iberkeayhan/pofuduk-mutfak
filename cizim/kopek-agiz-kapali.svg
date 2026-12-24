@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="620" viewBox="0 0 560 620" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<radialGradient id="kopek-agiz-kapali-dil" cx="39%" cy="32%" r="73%" fx="27%" fy="21%"><stop offset="0%" stop-color="#FFC6B6"/><stop offset="60%" stop-color="#F39C90"/><stop offset="100%" stop-color="#D9786E"/></radialGradient>
+</defs>
+<path d="M263 362C262 386 268 402 281 402C294 402 299 386 298 362Q280 358 263 362Z" fill="url(#kopek-agiz-kapali-dil)" stroke="#B9584F" stroke-width="3"/><path d="M280 370V386" fill="none" stroke="#CF6F66" stroke-width="3"/><path d="M280 322V346" fill="none" stroke="#6E4129" stroke-width="4.5"/><path d="M228 346Q246 376 280 348Q314 376 332 346" fill="none" stroke="#6E4129" stroke-width="5.5"/><path d="M222 342q3 6 8 7M338 342q-3 6 -8 7" fill="none" stroke="#6E4129" stroke-width="4"/>
+</svg>

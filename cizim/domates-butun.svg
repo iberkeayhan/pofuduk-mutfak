@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="240" viewBox="0 0 420 240" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<radialGradient id="domates-butun-temas"><stop offset="0%" stop-color="#653719" stop-opacity="0.4"/><stop offset="73%" stop-color="#774929" stop-opacity="0.212"/><stop offset="100%" stop-color="#754728" stop-opacity="0"/></radialGradient>
+<radialGradient id="domates-butun-kabuk" cx="39%" cy="32%" r="73%" fx="27%" fy="21%"><stop offset="0%" stop-color="#FFA88C"/><stop offset="28%" stop-color="#F7664B"/><stop offset="70%" stop-color="#DB3B2B"/><stop offset="100%" stop-color="#9A231B"/></radialGradient>
+<linearGradient id="domates-butun-sap" x1="14%" y1="0%" x2="78%" y2="100%"><stop offset="0%" stop-color="#C5E98A"/><stop offset="45%" stop-color="#6FB54B"/><stop offset="100%" stop-color="#357A34"/></linearGradient>
+</defs>
+<ellipse cx="204" cy="212" rx="160" ry="22" fill="url(#domates-butun-temas)"/>
+<path d="M322 92C312 44 262 16 198 16C112 14 46 58 46 120C46 184 112 224 200 222C268 222 316 192 324 146C330 128 328 108 322 92Z" fill="url(#domates-butun-kabuk)" stroke="#A32C20" stroke-width="4"/>
+<path d="M324 118C280 70 200 50 110 60M324 122C282 172 206 192 120 182" fill="none" stroke="#A9281D" stroke-width="6" opacity="0.3"/>
+<path d="M318 118C240 108 160 108 70 118" fill="none" stroke="#A9281D" stroke-width="6" opacity="0.2"/>
+<path d="M76 104C90 66 130 42 178 38M200 36q12 -1 22 1" fill="none" stroke="#FFF0E8" stroke-width="12" opacity="0.88"/>
+<path d="M96 180C140 210 230 212 284 182" fill="none" stroke="#8E1F17" stroke-width="9" opacity="0.28"/>
+<path d="M300 82C322 78 336 100 334 122C332 146 316 160 298 154C306 130 306 106 300 82Z" fill="#7E1A14" opacity="0.4"/>
+<path d="M324 108C306 92 290 78 262 76C280 88 290 98 298 110C280 112 262 120 246 134C268 132 286 132 300 128C294 144 284 158 276 172C298 162 314 146 324 130L330 124C346 128 364 126 380 118C386 106 378 98 368 100C354 106 340 108 330 106C334 90 332 74 322 58C316 74 316 92 324 108Z" fill="url(#domates-butun-sap)" stroke="#33702F" stroke-width="3.5"/>
+<path d="M334 114Q354 118 374 108M286 86Q302 96 314 110" fill="none" stroke="#EFFBC8" stroke-width="4.5" opacity="0.85"/>
+</svg>

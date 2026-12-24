@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="200" viewBox="0 0 260 200" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<linearGradient id="peynir-kalip-gov" x1="14%" y1="0%" x2="78%" y2="100%"><stop offset="0%" stop-color="#FFE07A"/><stop offset="100%" stop-color="#E9A22C"/></linearGradient>
+<linearGradient id="peynir-kalip-ust" x1="14%" y1="0%" x2="78%" y2="100%"><stop offset="0%" stop-color="#FFFBE0"/><stop offset="55%" stop-color="#FFEFA6"/><stop offset="100%" stop-color="#FFDC70"/></linearGradient>
+<linearGradient id="peynir-kalip-on" x1="14%" y1="0%" x2="78%" y2="100%"><stop offset="0%" stop-color="#FFE68C"/><stop offset="45%" stop-color="#FFD04E"/><stop offset="100%" stop-color="#F2B034"/></linearGradient>
+<linearGradient id="peynir-kalip-yan" x1="14%" y1="0%" x2="78%" y2="100%"><stop offset="0%" stop-color="#F3B53C"/><stop offset="100%" stop-color="#D08A22"/></linearGradient>
+<linearGradient id="peynir-kalip-delik" x1="14%" y1="0%" x2="78%" y2="100%"><stop offset="0%" stop-color="#C27C1C"/><stop offset="70%" stop-color="#E9A834"/><stop offset="100%" stop-color="#F6C757"/></linearGradient>
+</defs>
+<path d="M22 74Q20 62 32 56L78 24Q86 18 98 19L226 27Q242 29 242 43L238 128Q237 138 228 146L190 176Q182 183 170 182L36 172Q24 170 24 158Z" fill="url(#peynir-kalip-gov)" stroke="#C98A22" stroke-width="4"/>
+<path d="M26 76Q24 66 34 60L80 28Q88 22 98 23L224 31Q238 32 230 42L192 74Q184 82 172 81Z" fill="url(#peynir-kalip-ust)"/>
+<path d="M24 78L174 84Q182 86 182 96L178 180L36 171Q26 169 26 158Z" fill="url(#peynir-kalip-on)"/>
+<path d="M184 88L238 42L235 128Q234 137 226 144L188 174Q181 180 178 178Z" fill="url(#peynir-kalip-yan)"/>
+<path d="M30 78L172 84Q182 84 190 77L234 38" fill="none" stroke="#FFFCE4" stroke-width="5" opacity="0.9"/>
+<ellipse cx="66" cy="112" rx="17" ry="16" fill="url(#peynir-kalip-delik)" stroke="#C98A22" stroke-width="2.2"/>
+<path d="M55.8 124Q66 132 77.9 122.4" fill="none" stroke="#FFF3B8" stroke-width="3.5" opacity="0.9"/>
+<ellipse cx="128" cy="142" rx="20" ry="18" fill="url(#peynir-kalip-delik)" stroke="#C98A22" stroke-width="2.2"/>
+<path d="M116 155.5Q128 164.5 142 153.7" fill="none" stroke="#FFF3B8" stroke-width="3.5" opacity="0.9"/>
+<ellipse cx="144" cy="104" rx="9" ry="8" fill="url(#peynir-kalip-delik)" stroke="#C98A22" stroke-width="2.2"/>
+<path d="M138.6 110Q144 114 150.3 109.2" fill="none" stroke="#FFF3B8" stroke-width="3.5" opacity="0.9"/>
+<ellipse cx="58" cy="152" rx="8" ry="7" fill="url(#peynir-kalip-delik)" stroke="#C98A22" stroke-width="2.2"/>
+<path d="M53.2 157.2Q58 160.8 63.6 156.6" fill="none" stroke="#FFF3B8" stroke-width="3.5" opacity="0.9"/>
+<ellipse cx="210" cy="112" rx="10" ry="17" fill="url(#peynir-kalip-delik)" stroke="#C98A22" stroke-width="2.2"/>
+<path d="M204 124.8Q210 133.2 217 123" fill="none" stroke="#FFF3B8" stroke-width="3.5" opacity="0.9"/>
+<ellipse cx="110" cy="46" rx="20" ry="7" fill="#E2AC40" opacity="0.75"/>
+<ellipse cx="166" cy="56" rx="12" ry="5" fill="#E2AC40" opacity="0.75"/>
+<path d="M96 52Q110 57 126 51" fill="none" stroke="#FFFDEB" stroke-width="3"/>
+<path d="M38 94Q36 120 38 138" fill="none" stroke="#FFF9D8" stroke-width="6" opacity="0.85"/>
+</svg>

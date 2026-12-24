@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="140" viewBox="522 97 140 140" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<radialGradient id="musluk-vana-dugme" cx="39%" cy="32%" r="73%" fx="27%" fy="21%"><stop offset="0%" stop-color="#FFC9BB"/><stop offset="35%" stop-color="#F98A7B"/><stop offset="75%" stop-color="#E0605A"/><stop offset="100%" stop-color="#B0413F"/></radialGradient>
+<radialGradient id="musluk-vana-gobek" cx="39%" cy="32%" r="73%" fx="27%" fy="21%"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="60%" stop-color="#FFE7D6"/><stop offset="100%" stop-color="#E9B8A2"/></radialGradient>
+</defs>
+<path d="M592 118C601.4 118 604.5 132.9 615.5 140.1C626.5 147.3 644.3 145.7 647.2 153.9C650.1 162.2 634.3 169.8 630 181.4C625.8 193.1 633.7 207 626.1 212.1C618.5 217.2 605.6 207 592 207C578.4 207 565.5 217.2 557.9 212.1C550.3 207 558.2 193.1 554 181.4C549.7 169.8 533.9 162.2 536.8 153.9C539.7 145.7 557.5 147.3 568.5 140.1C579.5 132.9 582.6 118 592 118Z" fill="url(#musluk-vana-dugme)" stroke="#A9423C" stroke-width="3.5"/>
+<ellipse cx="592" cy="170" rx="19" ry="17" fill="url(#musluk-vana-gobek)" stroke="#C4605B" stroke-width="2.5"/>
+<path d="M556 156Q564 134 584 130" fill="none" stroke="#FFF0EA" stroke-width="7" opacity="0.9"/>
+</svg>

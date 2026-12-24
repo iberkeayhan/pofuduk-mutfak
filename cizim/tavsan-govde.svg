@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="620" viewBox="0 0 560 620" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<radialGradient id="tavsan-govde-temas"><stop offset="0%" stop-color="#653719" stop-opacity="0.4"/><stop offset="73%" stop-color="#774929" stop-opacity="0.21200000000000002"/><stop offset="100%" stop-color="#754728" stop-opacity="0"/></radialGradient>
+<radialGradient id="tavsan-govde-kurk" cx="39%" cy="32%" r="73%" fx="27%" fy="21%"><stop offset="0%" stop-color="#FFFAF1"/><stop offset="45%" stop-color="#F1E7DB"/><stop offset="80%" stop-color="#DACCBF"/><stop offset="100%" stop-color="#BBA899"/></radialGradient>
+<radialGradient id="tavsan-govde-govde" cx="39%" cy="32%" r="73%" fx="27%" fy="21%"><stop offset="0%" stop-color="#F6EDE2"/><stop offset="55%" stop-color="#E3D6C9"/><stop offset="100%" stop-color="#B5A192"/></radialGradient>
+<radialGradient id="tavsan-govde-kol" cx="39%" cy="32%" r="73%" fx="27%" fy="21%"><stop offset="0%" stop-color="#FFF9EF"/><stop offset="55%" stop-color="#EADFD2"/><stop offset="100%" stop-color="#BEAC9E"/></radialGradient>
+<linearGradient id="tavsan-govde-ickulak" x1="14%" y1="0%" x2="78%" y2="100%"><stop offset="0%" stop-color="#F0B3A4"/><stop offset="60%" stop-color="#F9CDBE"/><stop offset="100%" stop-color="#FFE0D3"/></linearGradient>
+<radialGradient id="tavsan-govde-maske" cx="39%" cy="32%" r="73%" fx="27%" fy="21%"><stop offset="0%" stop-color="#FFFFFB"/><stop offset="60%" stop-color="#FFFAF1"/><stop offset="100%" stop-color="#F3E8DB"/></radialGradient>
+<radialGradient id="tavsan-govde-karin"><stop offset="0%" stop-color="#FFFBF3"/><stop offset="70%" stop-color="#FAF1E5" stop-opacity="0.85"/><stop offset="100%" stop-color="#EFE3D5" stop-opacity="0"/></radialGradient>
+<radialGradient id="tavsan-govde-burun" cx="39%" cy="32%" r="73%" fx="27%" fy="21%"><stop offset="0%" stop-color="#FFC2B6"/><stop offset="45%" stop-color="#EF8D84"/><stop offset="100%" stop-color="#C4605B"/></radialGradient>
+<radialGradient id="tavsan-govde-allik"><stop offset="0%" stop-color="#F48F82" stop-opacity="0.75"/><stop offset="60%" stop-color="#F5A595" stop-opacity="0.35"/><stop offset="100%" stop-color="#F7B8A6" stop-opacity="0"/></radialGradient>
+<linearGradient id="tavsan-govde-fular" x1="14%" y1="0%" x2="78%" y2="100%"><stop offset="0%" stop-color="#FFAE9C"/><stop offset="35%" stop-color="#F47C6E"/><stop offset="75%" stop-color="#DE5B53"/><stop offset="100%" stop-color="#B5433F"/></linearGradient>
+</defs>
+<ellipse cx="280" cy="596" rx="232" ry="20" fill="url(#tavsan-govde-temas)" />
+<path d="M196 200C158 140 132 62 162 28C186 4 220 24 234 68C246 106 250 146 246 182Z" fill="url(#tavsan-govde-kurk)" stroke="#99847A" stroke-width="3.5"/>
+<path d="M204 184C178 132 160 76 176 50C190 34 208 52 216 84C224 116 228 146 226 172Z" fill="url(#tavsan-govde-ickulak)" />
+<path d="M314 182C308 128 318 72 350 40C378 54 396 78 398 104C400 138 386 172 366 200Z" fill="url(#tavsan-govde-kurk)" stroke="#99847A" stroke-width="3.5"/>
+<path d="M332 176C326 132 334 90 354 66C374 78 382 94 382 112C382 138 372 162 356 184Z" fill="url(#tavsan-govde-ickulak)" />
+<path d="M352 56C370 88 410 122 440 138L398 128C384 112 360 84 352 56Z" fill="#9A7F74" opacity=".4"/>
+<path d="M348 41C372 6 424 14 452 58C472 92 476 126 460 142C430 138 398 114 380 88C368 72 358 56 348 41Z" fill="url(#tavsan-govde-kurk)" stroke="#99847A" stroke-width="3.5"/>
+<path d="M372 32C396 24 420 38 436 62" fill="none" stroke="#FFFFFF" stroke-width="6" opacity=".85"/>
+<path d="M176 408C132 446 120 520 128 590Q280 604 432 590C440 520 428 446 384 408Z" fill="url(#tavsan-govde-govde)" stroke="#99847A" stroke-width="3.5"/>
+<ellipse cx="280" cy="512" rx="90" ry="74" fill="url(#tavsan-govde-karin)" />
+<path d="M132 584Q280 600 428 584L430 591Q280 604 130 591Z" fill="#8E776A" opacity=".5"/>
+<path d="M158 448C116 478 90 530 98 566C104 598 142 606 182 603C222 605 256 600 256 575C256 552 230 545 204 548C188 550 182 542 184 526C188 502 192 474 186 452Z" fill="url(#tavsan-govde-kol)" /><path d="M150 456C114 482 90 530 98 566C104 598 142 606 182 603C222 605 256 600 256 575C256 552 230 545 204 548C188 550 182 542 184 526C188 502 192 474 186 440" fill="none" stroke="#99847A" stroke-width="3.5" /><path d="M100 566C106 596 142 603 182 600C222 602 254 598 254 577C240 594 206 590 176 590C136 592 112 584 100 566Z" fill="#A08B7D" opacity=".38"/><path d="M232 556Q225 562 226 570M246 566Q238 570 238 578" fill="none" stroke="#99847A" stroke-width="4" /><path d="M112 548C112 522 126 494 146 474" fill="none" stroke="#FFFFFF" stroke-width="7" opacity=".7"/><g transform="translate(560 0) scale(-1 1)"><path d="M158 448C116 478 90 530 98 566C104 598 142 606 182 603C222 605 256 600 256 575C256 552 230 545 204 548C188 550 182 542 184 526C188 502 192 474 186 452Z" fill="url(#tavsan-govde-kol)" /><path d="M150 456C114 482 90 530 98 566C104 598 142 606 182 603C222 605 256 600 256 575C256 552 230 545 204 548C188 550 182 542 184 526C188 502 192 474 186 440" fill="none" stroke="#99847A" stroke-width="3.5" /><path d="M100 566C106 596 142 603 182 600C222 602 254 598 254 577C240 594 206 590 176 590C136 592 112 584 100 566Z" fill="#A08B7D" opacity=".38"/><path d="M232 556Q225 562 226 570M246 566Q238 570 238 578" fill="none" stroke="#99847A" stroke-width="4" /><path d="M112 548C112 522 126 494 146 474" fill="none" stroke="#FFFFFF" stroke-width="7" opacity=".7"/></g>
+<path d="M170 398Q280 470 390 398L402 432Q388 452 352 462Q280 482 208 462Q172 452 158 432Z" fill="#6B4A3E" opacity=".22" transform="translate(0 9)"/>
+<path d="M318 456C338 470 356 496 358 520C344 520 332 516 324 510C316 518 304 524 292 524C290 500 298 474 306 458Z" fill="url(#tavsan-govde-fular)" stroke="#A9423C" stroke-width="3.5"/>
+<path d="M320 466Q328 488 325 508" fill="none" stroke="#A9423C" stroke-width="3" />
+<path d="M170 398Q280 470 390 398L402 432Q388 452 352 462Q280 482 208 462Q172 452 158 432Z" fill="url(#tavsan-govde-fular)" stroke="#A9423C" stroke-width="3.5"/>
+<path d="M186 440Q220 456 262 460" fill="none" stroke="#FFD9CD" stroke-width="6" opacity=".85"/><path d="M376 424Q362 438 340 444M196 424Q206 434 222 440" fill="none" stroke="#B5433F" stroke-width="4" opacity=".6"/>
+<path d="M298 440Q316 434 332 442Q340 456 330 470Q314 476 300 468Q292 454 298 440Z" fill="url(#tavsan-govde-fular)" stroke="#A9423C" stroke-width="3.5"/><path d="M304 450Q312 444 320 446" fill="none" stroke="#FFD9CD" stroke-width="5" opacity=".85"/>
+<path d="M280 150C352 142 408 178 428 240C434 258 438 276 438 294L452 292Q447 306 440 318L452 324Q443 334 434 340L441 349Q430 354 422 360C402 402 340 424 280 424C220 424 158 402 138 360Q130 354 119 349L126 340Q117 334 108 324L120 318Q113 306 108 292L122 294C122 276 126 258 132 240C152 178 208 142 280 150Z" fill="url(#tavsan-govde-kurk)" stroke="#99847A" stroke-width="3.5"/>
+<path d="M126 344C156 398 220 412 280 412C340 412 404 398 434 344C420 402 340 422 280 422C220 422 140 402 126 344Z" fill="#9A8577" opacity=".42"/>
+<path d="M280 176C292 200 296 226 304 246C326 268 384 284 388 330C390 380 330 404 280 404C230 404 170 380 172 330C176 284 234 268 256 246C264 226 268 200 280 176Z" fill="url(#tavsan-govde-maske)" />
+<path d="M160 236C174 204 200 184 228 176" fill="none" stroke="#FFFFFF" stroke-width="9" opacity=".9"/>
+<path d="M258 156Q262 134 276 126Q274 138 280 144Q288 128 304 126Q296 138 300 154Q280 160 258 156Z" fill="url(#tavsan-govde-kurk)" stroke="#99847A" stroke-width="3"/><path d="M256 160Q280 152 304 160L300 168Q280 160 260 168Z" fill="#F6EDE2" />
+<ellipse cx="166" cy="330" rx="34" ry="22" fill="url(#tavsan-govde-allik)" /><ellipse cx="394" cy="330" rx="34" ry="22" fill="url(#tavsan-govde-allik)" />
+<path d="M172 356Q146 356 122 364M176 368Q154 374 136 384M388 356Q414 356 438 364M384 368Q406 374 424 384" fill="none" stroke="#99847A" stroke-width="3" opacity=".75"/>
+<path d="M258 286C258 277 270 274 280 274C290 274 302 277 302 286C302 296 290 306 280 306C270 306 258 296 258 286Z" fill="url(#tavsan-govde-burun)" stroke="#B25A56" stroke-width="3"/><path d="M266 283q6 -4 14 -3" fill="none" stroke="#FFF0EA" stroke-width="4" />
+</svg>

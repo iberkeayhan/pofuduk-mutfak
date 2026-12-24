@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="122" viewBox="0 0 120 122" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<radialGradient id="krema-tepe-nane-g" cx="44%" cy="38%" r="66%" fx="34%" fy="18%"><stop offset="0%" stop-color="#F2FFF9"/><stop offset="34%" stop-color="#C4F0DE"/><stop offset="70%" stop-color="#93DAC0"/><stop offset="100%" stop-color="#65BB9F"/></radialGradient>
+</defs>
+<path d="M58 6C60 30 74 44 90 62C106 80 104 112 60 116C18 114 14 82 30 62C44 44 56 32 58 6Z" fill="url(#krema-tepe-nane-g)" stroke="#4A9A82" stroke-width="2.4" stroke-opacity=".5"/><path d="M62 24C68 46 92 60 94 84C94 102 80 112 62 112C78 100 80 82 72 66C66 52 60 42 62 24Z" fill="#4A9A82" opacity=".24"/><path d="M36 74C40 64 48 56 53 47" fill="none" stroke="#FFFFFF" stroke-width="7" opacity=".7"/>
+</svg>

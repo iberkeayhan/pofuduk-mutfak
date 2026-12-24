@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="420" viewBox="0 0 460 420" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<radialGradient id="kofte-top-temas"><stop offset="0%" stop-color="#653719" stop-opacity="0.45"/><stop offset="73%" stop-color="#774929" stop-opacity="0.239"/><stop offset="100%" stop-color="#754728" stop-opacity="0"/></radialGradient>
+<radialGradient id="kofte-top-et" cx="39%" cy="32%" r="73%" fx="27%" fy="21%"><stop offset="0%" stop-color="#FFCDB8"/><stop offset="34%" stop-color="#EC9C86"/><stop offset="72%" stop-color="#CB6A58"/><stop offset="100%" stop-color="#934038"/></radialGradient>
+<clipPath id="kofte-top-kirp"><path d="M409.5 206C409.2 237.8 395.2 273.4 373.9 299.4C352.7 325.4 318 348.7 284.2 358.9C250.4 369 208.7 369.2 175 359.3C141.4 349.4 107.2 326.8 86.5 300.8C65.8 274.7 53.4 238.1 53.1 206C52.9 173.9 64.4 138.2 85.1 112.2C105.8 86.2 141 63 174.9 53.1C208.8 43.1 250.5 43.5 284.5 53.6C318.6 63.7 354 86.7 375.2 112.6C396.5 138.5 409.7 174.2 409.5 206Z"/></clipPath>
+</defs>
+<ellipse cx="236" cy="366" rx="170" ry="34" fill="url(#kofte-top-temas)"/>
+<path d="M409.5 206C409.2 237.8 395.2 273.4 373.9 299.4C352.7 325.4 318 348.7 284.2 358.9C250.4 369 208.7 369.2 175 359.3C141.4 349.4 107.2 326.8 86.5 300.8C65.8 274.7 53.4 238.1 53.1 206C52.9 173.9 64.4 138.2 85.1 112.2C105.8 86.2 141 63 174.9 53.1C208.8 43.1 250.5 43.5 284.5 53.6C318.6 63.7 354 86.7 375.2 112.6C396.5 138.5 409.7 174.2 409.5 206Z" fill="url(#kofte-top-et)" stroke="#8E4038" stroke-width="4"/>
+<g clip-path="url(#kofte-top-kirp)">
+<path d="M30 236C110 352 320 356 430 220V400H30Z" fill="#7E2F2A" opacity="0.24"/>
+</g>
+<path d="M106 230C150 262 190 236 232 254C278 274 318 250 360 226M150 126C190 146 232 128 262 144" fill="none" stroke="#A24A40" stroke-width="6" opacity="0.5"/>
+<path d="M110 238C152 272 192 246 230 264M154 134C192 154 230 138 258 152" fill="none" stroke="#FFD6C4" stroke-width="4" opacity="0.6"/>
+<path d="M96 176C108 122 146 86 198 70M222 65q12 -2 22 -1" fill="none" stroke="#FFF1E8" stroke-width="12" opacity="0.75"/>
+<path d="M300 110Q340 130 356 170" fill="none" stroke="#FFD6C4" stroke-width="6" opacity="0.4"/>
+<path d="M144.1 141q5 -6 12 -2q1 6 -6 7q-6 0 -6 -5Z" fill="#FFE6CF" opacity="0.8"/>
+<path d="M262.2 100q6 -7 13 -3q-3 7 -13 3Z" fill="#5E9A45" opacity="0.9"/>
+<ellipse cx="223.5" cy="97.1" rx="4" ry="3.4" fill="#7E3029" opacity="0.55"/>
+<path d="M314.3 226.5q5 -6 12 -2q1 6 -6 7q-6 0 -6 -5Z" fill="#FFE6CF" opacity="0.8"/>
+<path d="M325.5 178.7q6 -7 13 -3q-3 7 -13 3Z" fill="#5E9A45" opacity="0.9"/>
+<ellipse cx="275.5" cy="183.9" rx="4" ry="3.4" fill="#7E3029" opacity="0.55"/>
+<path d="M159 223.9q5 -6 12 -2q1 6 -6 7q-6 0 -6 -5Z" fill="#FFE6CF" opacity="0.8"/>
+<path d="M130 188q6 -7 13 -3q-3 7 -13 3Z" fill="#5E9A45" opacity="0.9"/>
+<ellipse cx="296.9" cy="216.8" rx="4" ry="3.4" fill="#7E3029" opacity="0.55"/>
+<path d="M202.5 324.7q5 -6 12 -2q1 6 -6 7q-6 0 -6 -5Z" fill="#FFE6CF" opacity="0.8"/>
+<path d="M231.7 159.6q6 -7 13 -3q-3 7 -13 3Z" fill="#5E9A45" opacity="0.9"/>
+<ellipse cx="248.4" cy="163.6" rx="4" ry="3.4" fill="#7E3029" opacity="0.55"/>
+<path d="M185.1 178.9q5 -6 12 -2q1 6 -6 7q-6 0 -6 -5Z" fill="#FFE6CF" opacity="0.8"/>
+<path d="M350.8 213.2q6 -7 13 -3q-3 7 -13 3Z" fill="#5E9A45" opacity="0.9"/>
+<ellipse cx="248.4" cy="268.2" rx="4" ry="3.4" fill="#7E3029" opacity="0.55"/>
+<path d="M350 199.4q5 -6 12 -2q1 6 -6 7q-6 0 -6 -5Z" fill="#FFE6CF" opacity="0.8"/>
+<path d="M193.9 326.3q6 -7 13 -3q-3 7 -13 3Z" fill="#5E9A45" opacity="0.9"/>
+<ellipse cx="126.5" cy="188.5" rx="4" ry="3.4" fill="#7E3029" opacity="0.55"/>
+<path d="M262.6 323.7q5 -6 12 -2q1 6 -6 7q-6 0 -6 -5Z" fill="#FFE6CF" opacity="0.8"/>
+<path d="M177.5 102q6 -7 13 -3q-3 7 -13 3Z" fill="#5E9A45" opacity="0.9"/>
+<ellipse cx="289.7" cy="171.1" rx="4" ry="3.4" fill="#7E3029" opacity="0.55"/>
+<path d="M187.7 252.8q5 -6 12 -2q1 6 -6 7q-6 0 -6 -5Z" fill="#FFE6CF" opacity="0.8"/>
+<path d="M255.3 246q6 -7 13 -3q-3 7 -13 3Z" fill="#5E9A45" opacity="0.9"/>
+<ellipse cx="199.7" cy="298.6" rx="4" ry="3.4" fill="#7E3029" opacity="0.55"/>
+<path d="M334.7 214.1q5 -6 12 -2q1 6 -6 7q-6 0 -6 -5Z" fill="#FFE6CF" opacity="0.8"/>
+<path d="M186.8 268.9q6 -7 13 -3q-3 7 -13 3Z" fill="#5E9A45" opacity="0.9"/>
+</svg>

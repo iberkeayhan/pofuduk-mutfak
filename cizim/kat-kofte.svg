@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="130" viewBox="0 0 460 130" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<linearGradient id="kat-kofte-yan" x1="14%" y1="0%" x2="78%" y2="100%"><stop offset="0%" stop-color="#A8673F"/><stop offset="45%" stop-color="#7C4629"/><stop offset="100%" stop-color="#48230F"/></linearGradient>
+<radialGradient id="kat-kofte-ust" cx="39%" cy="32%" r="73%" fx="27%" fy="21%"><stop offset="0%" stop-color="#BF8152"/><stop offset="55%" stop-color="#8E5030"/><stop offset="100%" stop-color="#6A3820"/></radialGradient>
+</defs>
+<path d="M24 30C14 44 14 66 26 82C40 94 66 92 92 99C150 108 200 104 250 106C310 106 360 102 402 92C432 88 448 70 444 50C442 40 438 34 434 28Z" fill="url(#kat-kofte-yan)" stroke="#432114" stroke-width="3.5"/>
+<ellipse cx="230" cy="28" rx="206" ry="20" fill="url(#kat-kofte-ust)" stroke="#432114" stroke-width="3.2"/>
+<path d="M74 22L190 44M150 12L300 45M250 9L386 38" fill="none" stroke="#34180D" stroke-width="8" opacity="0.7"/>
+<path d="M36 56Q44 72 66 76M120 82q14 5 28 3M210 88q16 4 32 0M310 82q14 2 24 -3M392 68q12 -4 18 -14" fill="none" stroke="#D79A66" stroke-width="5.5" opacity="0.7"/>
+<path d="M60 24Q100 14 150 11" fill="none" stroke="#FFDDB4" stroke-width="5" opacity="0.75"/>
+<ellipse cx="96" cy="62" rx="6" ry="4.5" fill="#34180D" opacity="0.5"/>
+<ellipse cx="180" cy="70" rx="6" ry="4.5" fill="#34180D" opacity="0.5"/>
+<ellipse cx="270" cy="66" rx="6" ry="4.5" fill="#34180D" opacity="0.5"/>
+<ellipse cx="356" cy="60" rx="6" ry="4.5" fill="#34180D" opacity="0.5"/>
+<path d="M286 72q8 -7 16 -2q-4 7 -16 2Z" fill="#6E8A3C"/>
+<path d="M150 60q8 -7 15 -2q-4 7 -15 2Z" fill="#6E8A3C"/>
+</svg>

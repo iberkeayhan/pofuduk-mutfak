@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="700" viewBox="0 0 820 700" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+  <radialGradient id="tahta-temas" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#653719" stop-opacity=".32"/>
+    <stop offset="73%" stop-color="#774929" stop-opacity=".17"/>
+    <stop offset="100%" stop-color="#754728" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="tahta-pah" x1="14%" y1="0%" x2="78%" y2="100%">
+    <stop offset="0%" stop-color="#FFE1A5"/>
+    <stop offset="18%" stop-color="#F6CF8C"/>
+    <stop offset="54%" stop-color="#E1B073"/>
+    <stop offset="82%" stop-color="#C48A51"/>
+    <stop offset="100%" stop-color="#A86A3C"/>
+  </linearGradient>
+  <linearGradient id="tahta-akcaagac" x1="14%" y1="0%" x2="78%" y2="100%">
+    <stop offset="0%" stop-color="#FFDE9F"/>
+    <stop offset="39%" stop-color="#F6CD8E"/>
+    <stop offset="73%" stop-color="#EBC084"/>
+    <stop offset="100%" stop-color="#DFAC70"/>
+  </linearGradient>
+</defs>
+<ellipse cx="409" cy="648" rx="385" ry="46" fill="url(#tahta-temas)"/>
+<path d="M122 30 Q322 18 600 29 C669 31 693 56 698 127 L704 220 C707 253 721 266 749 276 C787 289 809 304 809 345 C811 386 787 410 748 419 C716 426 704 445 702 477 L697 575 Q697 658 619 668 Q367 684 102 671 Q23 670 18 589 Q8 360 18 124 Q19 35 122 30Z M739 344a22 24 0 1 0 44 0a22 24 0 1 0 -44 0Z" fill-rule="evenodd" fill="url(#tahta-pah)" stroke="#9C653B" stroke-width="3.5"/>
+<path d="M103 43 Q318 29 602 42 Q675 43 682 118 Q689 237 693 245 Q700 275 743 290 Q796 308 795 343 Q795 377 748 390 Q694 402 689 459 L681 566 Q680 642 611 648 Q364 662 105 650 Q36 650 32 579 Q23 366 32 128 Q34 51 103 43Z M739 344a22 24 0 1 0 44 0a22 24 0 1 0 -44 0Z" fill-rule="evenodd" fill="url(#tahta-akcaagac)"/>
+<path d="M47 164 Q44 74 91 66 Q159 56 252 58" fill="none" stroke="#FFE3B2" stroke-width="3.5"/>
+<ellipse cx="761" cy="344" rx="22" ry="24" fill="none" stroke="#9C653B" stroke-width="3.5"/>
+<path d="M57 532 Q52 410 61 321 M81 602 Q93 625 137 625 M644 121 Q651 165 648 193" fill="none" stroke="#DFAD6B" stroke-width="5"/>
+<path d="M630 585 q8 -19 6 -42 m-14 42 2 -17" fill="none" stroke="#DFAD6B" stroke-width="4"/>
+<path d="M55 473C47 411 62 332 59 261Q58 191 67 151Q62 200 64 253C69 356 52 400 55 473Z M79 459Q62 349 80 279Q93 227 80 169Q100 222 87 276Q68 350 79 459Z M622 72C657 99 659 149 661 201Q663 253 692 276Q659 256 656 205C651 143 652 105 622 72Z M677 427Q660 488 667 547Q672 591 645 611Q667 581 662 544Q654 483 677 427Z" fill="#C39158" opacity=".58"/>
+</svg>

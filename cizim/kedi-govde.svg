@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="620" viewBox="0 0 560 620" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<radialGradient id="kedi-govde-temas"><stop offset="0%" stop-color="#653719" stop-opacity="0.4"/><stop offset="73%" stop-color="#774929" stop-opacity="0.212"/><stop offset="100%" stop-color="#754728" stop-opacity="0"/></radialGradient>
+<radialGradient id="kedi-govde-kurk" cx="39%" cy="32%" r="73%" fx="27%" fy="21%"><stop offset="0%" stop-color="#FFE2B0"/><stop offset="42%" stop-color="#F9B865"/><stop offset="78%" stop-color="#E58F3E"/><stop offset="100%" stop-color="#B9632A"/></radialGradient>
+<radialGradient id="kedi-govde-govde" cx="39%" cy="32%" r="73%" fx="27%" fy="21%"><stop offset="0%" stop-color="#FFD79C"/><stop offset="55%" stop-color="#EFA250"/><stop offset="100%" stop-color="#B55F29"/></radialGradient>
+<radialGradient id="kedi-govde-kol" cx="39%" cy="32%" r="73%" fx="27%" fy="21%"><stop offset="0%" stop-color="#FFE0AC"/><stop offset="55%" stop-color="#F4AE5B"/><stop offset="100%" stop-color="#C06B2E"/></radialGradient>
+<radialGradient id="kedi-govde-krem" cx="39%" cy="32%" r="73%" fx="27%" fy="21%"><stop offset="0%" stop-color="#FFFFFB"/><stop offset="60%" stop-color="#FFF8EA"/><stop offset="100%" stop-color="#F3DFC4"/></radialGradient>
+<clipPath id="kedi-govde-kkirp"><path d="M404 560C470 566 508 520 500 462C496 428 470 420 472 392C476 362 516 352 536 384C556 420 552 500 520 546C492 588 446 602 404 598Z"/></clipPath>
+<linearGradient id="kedi-govde-ickulak" x1="14%" y1="0%" x2="78%" y2="100%"><stop offset="0%" stop-color="#EE9E90"/><stop offset="60%" stop-color="#F9C6B6"/><stop offset="100%" stop-color="#FFDCCD"/></linearGradient>
+<radialGradient id="kedi-govde-karin"><stop offset="0%" stop-color="#FFFDF5"/><stop offset="70%" stop-color="#FFF3DE" stop-opacity=".9"/><stop offset="100%" stop-color="#F9DDB4" stop-opacity="0"/></radialGradient>
+<linearGradient id="kedi-govde-fular" x1="14%" y1="0%" x2="78%" y2="100%"><stop offset="0%" stop-color="#BDF0E2"/><stop offset="35%" stop-color="#63C9B4"/><stop offset="75%" stop-color="#35A392"/><stop offset="100%" stop-color="#1F7A6E"/></linearGradient>
+<radialGradient id="kedi-govde-allik"><stop offset="0%" stop-color="#F47E66" stop-opacity=".7"/><stop offset="60%" stop-color="#F5987C" stop-opacity=".32"/><stop offset="100%" stop-color="#F7A985" stop-opacity="0"/></radialGradient>
+<radialGradient id="kedi-govde-burun" cx="39%" cy="32%" r="73%" fx="27%" fy="21%"><stop offset="0%" stop-color="#FFC2B6"/><stop offset="45%" stop-color="#EF8D84"/><stop offset="100%" stop-color="#C4605B"/></radialGradient>
+</defs>
+<ellipse cx="280" cy="596" rx="232" ry="20" fill="url(#kedi-govde-temas)"/>
+<path d="M404 560C470 566 508 520 500 462C496 428 470 420 472 392C476 362 516 352 536 384C556 420 552 500 520 546C492 588 446 602 404 598Z" fill="url(#kedi-govde-govde)" stroke="#A35A28" stroke-width="3.5"/>
+<path d="M470 398C474 366 512 356 533 384C540 396 545 410 546 424C526 414 500 414 482 424C474 416 470 408 470 398Z" fill="url(#kedi-govde-krem)"/>
+<g clip-path="url(#kedi-govde-kkirp)">
+<path d="M500 470Q524 456 549 464M492 512Q516 512 536 520M462 548Q474 562 480 582" fill="none" stroke="#C46A2A" stroke-width="11" opacity="0.75"/>
+</g>
+<path d="M404 560C470 566 508 520 500 462C496 428 470 420 472 392C476 362 516 352 536 384C556 420 552 500 520 546C492 588 446 602 404 598Z" fill="none" stroke="#A35A28" stroke-width="3.5"/>
+<path d="M484 390Q490 374 506 372" fill="none" stroke="#FFFFFF" stroke-width="5" opacity="0.9"/>
+<g>
+<path d="M134 262C112 180 112 108 132 74C140 62 154 62 168 72C206 98 238 134 256 170Z" fill="url(#kedi-govde-kurk)" stroke="#A35A28" stroke-width="3.5"/>
+<path d="M152 214C138 164 138 122 148 100C176 116 204 142 222 170Z" fill="url(#kedi-govde-ickulak)"/>
+<path d="M158 196L152 150M176 184L166 136M194 176L188 148" fill="none" stroke="#FFF4E4" stroke-width="5" opacity="0.85"/>
+<path d="M126 150Q122 110 134 86" fill="none" stroke="#FFF3D8" stroke-width="6" opacity="0.8"/>
+</g>
+<g transform="translate(560 0) scale(-1 1)">
+<path d="M134 262C112 180 112 108 132 74C140 62 154 62 168 72C206 98 238 134 256 170Z" fill="url(#kedi-govde-kurk)" stroke="#A35A28" stroke-width="3.5"/>
+<path d="M152 214C138 164 138 122 148 100C176 116 204 142 222 170Z" fill="url(#kedi-govde-ickulak)"/>
+<path d="M158 196L152 150M176 184L166 136M194 176L188 148" fill="none" stroke="#FFF4E4" stroke-width="5" opacity="0.85"/>
+<path d="M126 150Q122 110 134 86" fill="none" stroke="#FFF3D8" stroke-width="6" opacity="0.8"/>
+</g>
+<path d="M176 408C132 446 120 520 128 590Q280 604 432 590C440 520 428 446 384 408Z" fill="url(#kedi-govde-govde)" stroke="#A35A28" stroke-width="3.5"/>
+<ellipse cx="280" cy="512" rx="84" ry="78" fill="url(#kedi-govde-karin)"/>
+<path d="M132 584Q280 600 428 584L430 591Q280 604 130 591Z" fill="#7E4520" opacity="0.45"/>
+<g>
+<path d="M158 448C116 478 90 530 98 566C104 598 142 606 182 603C222 605 256 600 256 575C256 552 230 545 204 548C188 550 182 542 184 526C188 502 192 474 186 452Z" fill="url(#kedi-govde-kol)"/>
+<path d="M206 548C232 545 256 553 256 575C256 598 226 604 196 603C190 584 192 562 206 548Z" fill="url(#kedi-govde-krem)"/>
+<path d="M118 500Q136 502 150 514M102 536Q122 534 138 544" fill="none" stroke="#C46A2A" stroke-width="10" opacity="0.7"/>
+<path d="M150 456C114 482 90 530 98 566C104 598 142 606 182 603C222 605 256 600 256 575C256 552 230 545 204 548C188 550 182 542 184 526C188 502 192 474 186 440" fill="none" stroke="#A35A28" stroke-width="3.5"/>
+<path d="M100 566C106 596 142 603 182 600C222 602 254 598 254 577C240 594 206 590 176 590C136 592 112 584 100 566Z" fill="#94562C" opacity="0.3"/>
+<path d="M226 566Q220 574 222 584M242 568Q236 576 238 586" fill="none" stroke="#A35A28" stroke-width="4"/>
+<path d="M112 548C112 522 126 494 146 474" fill="none" stroke="#FFF6E0" stroke-width="7" opacity="0.7"/>
+</g>
+<g transform="translate(560 0) scale(-1 1)">
+<path d="M158 448C116 478 90 530 98 566C104 598 142 606 182 603C222 605 256 600 256 575C256 552 230 545 204 548C188 550 182 542 184 526C188 502 192 474 186 452Z" fill="url(#kedi-govde-kol)"/>
+<path d="M206 548C232 545 256 553 256 575C256 598 226 604 196 603C190 584 192 562 206 548Z" fill="url(#kedi-govde-krem)"/>
+<path d="M118 500Q136 502 150 514M102 536Q122 534 138 544" fill="none" stroke="#C46A2A" stroke-width="10" opacity="0.7"/>
+<path d="M150 456C114 482 90 530 98 566C104 598 142 606 182 603C222 605 256 600 256 575C256 552 230 545 204 548C188 550 182 542 184 526C188 502 192 474 186 440" fill="none" stroke="#A35A28" stroke-width="3.5"/>
+<path d="M100 566C106 596 142 603 182 600C222 602 254 598 254 577C240 594 206 590 176 590C136 592 112 584 100 566Z" fill="#94562C" opacity="0.3"/>
+<path d="M226 566Q220 574 222 584M242 568Q236 576 238 586" fill="none" stroke="#A35A28" stroke-width="4"/>
+<path d="M112 548C112 522 126 494 146 474" fill="none" stroke="#FFF6E0" stroke-width="7" opacity="0.7"/>
+</g>
+<path d="M196 452Q280 474 364 452C346 490 312 524 280 534C248 524 214 490 196 452Z" fill="#4A2A16" opacity="0.2" transform="translate(3 8)"/>
+<path d="M196 448Q280 472 364 448C346 488 312 520 280 528C248 520 214 488 196 448Z" fill="url(#kedi-govde-fular)" stroke="#23756A" stroke-width="3.5"/>
+<ellipse cx="244" cy="480" rx="5.5" ry="5" fill="#FFF8E2"/>
+<ellipse cx="280" cy="498" rx="5.5" ry="5" fill="#FFF8E2"/>
+<ellipse cx="316" cy="480" rx="5.5" ry="5" fill="#FFF8E2"/>
+<ellipse cx="280" cy="476" rx="5.5" ry="5" fill="#FFF8E2"/>
+<path d="M224 482Q240 502 262 512" fill="none" stroke="#D9F7EE" stroke-width="4" opacity="0.8"/>
+<path d="M170 398Q280 470 390 398L402 432Q388 452 352 462Q280 482 208 462Q172 452 158 432Z" fill="#4A2A16" opacity="0.22" transform="translate(0 8)"/>
+<path d="M170 398Q280 470 390 398L402 432Q388 452 352 462Q280 482 208 462Q172 452 158 432Z" fill="url(#kedi-govde-fular)" stroke="#23756A" stroke-width="3.5"/>
+<path d="M186 440Q220 456 262 460" fill="none" stroke="#E2FAF3" stroke-width="6" opacity="0.85"/>
+<path d="M376 424Q362 438 340 444M196 424Q206 434 222 440" fill="none" stroke="#1F7A6E" stroke-width="4" opacity="0.6"/>
+<path d="M280 146C360 140 418 178 436 240C443 260 446 278 446 294L464 294Q457 308 449 319L463 327Q452 337 442 342L450 352Q437 358 428 363C406 404 342 422 280 422C218 422 154 404 132 363Q123 358 110 352L118 342Q108 337 97 327L111 319Q103 308 96 294L114 294C114 278 117 260 124 240C142 178 200 140 280 146Z" fill="url(#kedi-govde-kurk)" stroke="#A35A28" stroke-width="3.5"/>
+<path d="M126 344C156 398 220 412 280 412C340 412 404 398 434 344C420 402 340 422 280 422C220 422 140 402 126 344Z" fill="#94562C" opacity="0.36"/>
+<path d="M280 150Q290 180 280 212Q270 180 280 150ZM244 154Q258 178 254 202Q238 180 244 154ZM316 154Q302 178 306 202Q322 180 316 154Z" fill="#C46A2A" stroke="#C46A2A" stroke-width="7" opacity="0.8"/>
+<g>
+<path d="M118 262Q140 262 154 272M112 292Q132 292 146 298" fill="none" stroke="#C46A2A" stroke-width="10" opacity="0.72"/>
+</g>
+<g transform="translate(560 0) scale(-1 1)">
+<path d="M118 262Q140 262 154 272M112 292Q132 292 146 298" fill="none" stroke="#C46A2A" stroke-width="10" opacity="0.72"/>
+</g>
+<path d="M280 268C304 268 312 292 330 304C366 312 378 336 370 362C358 392 318 408 280 408C242 408 202 392 190 362C182 336 194 312 230 304C248 292 256 268 280 268Z" fill="url(#kedi-govde-krem)"/>
+<path d="M160 226C174 200 196 182 222 172" fill="none" stroke="#FFFAEA" stroke-width="9" opacity="0.9"/>
+<ellipse cx="164" cy="336" rx="34" ry="22" fill="url(#kedi-govde-allik)"/>
+<ellipse cx="396" cy="336" rx="34" ry="22" fill="url(#kedi-govde-allik)"/>
+<path d="M196 340Q150 334 104 344M198 356Q152 360 112 378M364 340Q410 334 456 344M362 356Q408 360 448 378" fill="none" stroke="#FFFDF4" stroke-width="4.2" opacity="0.95"/>
+<path d="M196 342Q150 336 104 346M198 358Q152 362 112 380M364 342Q410 336 456 346M362 358Q408 362 448 380" fill="none" stroke="#8A4A20" stroke-width="2" opacity="0.55"/>
+<ellipse cx="226" cy="336" rx="3" ry="3" fill="#C79468" opacity="0.8"/>
+<ellipse cx="214" cy="350" rx="3" ry="3" fill="#C79468" opacity="0.8"/>
+<ellipse cx="334" cy="336" rx="3" ry="3" fill="#C79468" opacity="0.8"/>
+<ellipse cx="346" cy="350" rx="3" ry="3" fill="#C79468" opacity="0.8"/>
+<path d="M256 284C258 275 270 273 280 273C290 273 302 275 304 284C304 294 290 306 280 307C270 306 256 294 256 284Z" fill="url(#kedi-govde-burun)" stroke="#B25A56" stroke-width="3"/>
+<path d="M265 282q6 -4 14 -3" fill="none" stroke="#FFF0EA" stroke-width="4"/>
+</svg>

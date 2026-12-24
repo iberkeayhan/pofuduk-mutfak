@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="380" viewBox="0 0 180 380" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<linearGradient id="sos-ketcap-uc" gradientUnits="userSpaceOnUse" x1="66" y1="0" x2="114" y2="0"><stop offset="0%" stop-color="#C93C2E"/><stop offset="22%" stop-color="#FF7F68"/><stop offset="50%" stop-color="#EC4C38"/><stop offset="100%" stop-color="#9E241B"/></linearGradient>
+<linearGradient id="sos-ketcap-halka" gradientUnits="userSpaceOnUse" x1="48" y1="0" x2="132" y2="0"><stop offset="0%" stop-color="#F3E6CF"/><stop offset="25%" stop-color="#FFFFFA"/><stop offset="60%" stop-color="#F3DFC0"/><stop offset="100%" stop-color="#C2A27A"/></linearGradient>
+<linearGradient id="sos-ketcap-gov" gradientUnits="userSpaceOnUse" x1="28" y1="0" x2="152" y2="0"><stop offset="0%" stop-color="#C93C2E"/><stop offset="22%" stop-color="#FF7F68"/><stop offset="50%" stop-color="#EC4C38"/><stop offset="100%" stop-color="#9E241B"/></linearGradient>
+<radialGradient id="sos-ketcap-etiket" cx="39%" cy="32%" r="73%" fx="27%" fy="21%"><stop offset="0%" stop-color="#FFFFFA"/><stop offset="70%" stop-color="#FFF6E2"/><stop offset="100%" stop-color="#EAD6B4"/></radialGradient>
+<radialGradient id="sos-ketcap-dom" cx="39%" cy="32%" r="73%" fx="27%" fy="21%"><stop offset="0%" stop-color="#FFA88C"/><stop offset="35%" stop-color="#F0553D"/><stop offset="100%" stop-color="#B02C20"/></radialGradient>
+<linearGradient id="sos-ketcap-yap" x1="14%" y1="0%" x2="78%" y2="100%"><stop offset="0%" stop-color="#A6DB72"/><stop offset="100%" stop-color="#3E8B3B"/></linearGradient>
+</defs>
+<path d="M66 298H114L99 360Q90 372 81 360Z" fill="url(#sos-ketcap-uc)" stroke="#9A271E" stroke-width="3.5"/>
+<path d="M76 306L86 350" fill="none" stroke="#FFFFFF" stroke-width="5" opacity="0.75"/>
+<path d="M54 270H126Q132 270 132 278V296Q132 304 124 304H56Q48 304 48 296V278Q48 270 54 270Z" fill="url(#sos-ketcap-halka)" stroke="#A98A65" stroke-width="3.5"/>
+<path d="M66 276V298M82 276V298M98 276V298M114 276V298" fill="none" stroke="#C2A27A" stroke-width="3" opacity="0.7"/>
+<path d="M28 48C28 24 44 12 68 10Q90 7 112 10C136 12 152 24 152 48L150 232C150 258 136 272 114 274Q90 277 66 274C44 272 30 258 30 232Z" fill="url(#sos-ketcap-gov)" stroke="#9A271E" stroke-width="4"/>
+<path d="M30 226Q90 246 150 226V240C148 260 134 270 114 272Q90 275 66 272C46 270 32 260 30 240Z" fill="#3E1208" opacity="0.16"/>
+<ellipse cx="90" cy="140" rx="47" ry="55" fill="url(#sos-ketcap-etiket)" stroke="#9A271E" stroke-width="3"/>
+<path d="M42 212V60Q44 34 66 26" fill="none" stroke="#FFFFFF" stroke-width="10" opacity="0.75"/>
+<path d="M138 70V200" fill="none" stroke="#FFFFFF" stroke-width="4" opacity="0.3"/>
+<path d="M90 116C114 108 128 124 126 144C124 168 106 178 90 176C74 178 56 168 54 144C52 124 66 108 90 116Z" fill="url(#sos-ketcap-dom)" stroke="#A32C20" stroke-width="3"/>
+<path d="M90 120C80 122 72 118 68 110C76 108 82 108 86 110L88 98L95 98L95 110C100 106 106 107 112 110C108 118 100 122 90 120Z" fill="url(#sos-ketcap-yap)" stroke="#33702F" stroke-width="2.5"/>
+<path d="M64 142Q66 130 76 126" fill="none" stroke="#FFF0E8" stroke-width="5" opacity="0.9"/>
+</svg>

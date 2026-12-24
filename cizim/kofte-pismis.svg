@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="360" viewBox="0 0 360 360" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<radialGradient id="kofte-pismis-temas"><stop offset="0%" stop-color="#653719" stop-opacity="0.5"/><stop offset="73%" stop-color="#774929" stop-opacity="0.265"/><stop offset="100%" stop-color="#754728" stop-opacity="0"/></radialGradient>
+<radialGradient id="kofte-pismis-et" cx="39%" cy="32%" r="73%" fx="27%" fy="21%"><stop offset="0%" stop-color="#C98A58"/><stop offset="38%" stop-color="#9A5B34"/><stop offset="76%" stop-color="#6E3B22"/><stop offset="100%" stop-color="#452314"/></radialGradient>
+<radialGradient id="kofte-pismis-ic" cx="39%" cy="32%" r="73%" fx="27%" fy="21%"><stop offset="0%" stop-color="#C2814F"/><stop offset="60%" stop-color="#935330"/><stop offset="100%" stop-color="#743F25"/></radialGradient>
+<clipPath id="kofte-pismis-kirp"><path d="M340.9 176C341.1 204.5 332.2 235.5 316.1 259.5C299.9 283.5 273 305.1 246 317.4C219 329.7 186.5 335.7 157.2 331.8C128 327.8 96.4 313.2 74 294.2C51.6 275.3 33.3 247.7 25.3 220.1C17.3 192.6 18.5 159.9 27.1 132.1C35.6 104.3 53.4 75.8 75.6 56.8C97.7 37.7 128.4 24.2 157.4 20.2C186.4 16.2 219.3 21.2 246.1 33.4C272.9 45.5 298.7 67.6 314.8 91.9C330.9 116.1 340.7 147.5 340.9 176Z"/></clipPath>
+</defs>
+<ellipse cx="187" cy="192" rx="172" ry="164" fill="url(#kofte-pismis-temas)"/>
+<path d="M340.9 176C341.1 204.5 332.2 235.5 316.1 259.5C299.9 283.5 273 305.1 246 317.4C219 329.7 186.5 335.7 157.2 331.8C128 327.8 96.4 313.2 74 294.2C51.6 275.3 33.3 247.7 25.3 220.1C17.3 192.6 18.5 159.9 27.1 132.1C35.6 104.3 53.4 75.8 75.6 56.8C97.7 37.7 128.4 24.2 157.4 20.2C186.4 16.2 219.3 21.2 246.1 33.4C272.9 45.5 298.7 67.6 314.8 91.9C330.9 116.1 340.7 147.5 340.9 176Z" fill="url(#kofte-pismis-et)" stroke="#432114" stroke-width="4"/>
+<path d="M309.9 172C309.5 193.8 304.6 215.9 293.3 234.7C282 253.4 262.9 270.7 243.3 282.2C223.7 293.7 200.7 302.5 178 302.3C155.3 302.1 129.7 292.4 109.9 281C90.2 269.6 72.5 253.7 61.7 235.1C50.9 216.6 46.3 193.9 46.6 172C47 150.1 53.2 125.5 63.9 106.4C74.7 87.2 90.3 69.3 109.7 59.1C129.1 48.9 155.1 46.2 178 46.4C200.9 46.6 224.2 50.1 244.2 60.3C264.2 70.6 284.5 87.6 295.7 106.6C306.8 125.6 310.3 150.2 309.9 172Z" fill="url(#kofte-pismis-ic)" opacity="0.75"/>
+<g clip-path="url(#kofte-pismis-kirp)">
+<g transform="rotate(-32 180 176)">
+<path d="M10 66Q180 59 350 66V83Q180 77 10 83Z" fill="#34180D" opacity="0.82"/>
+<path d="M20 86Q180 80 340 86" fill="none" stroke="#D79A66" stroke-width="3.5" opacity="0.5"/>
+<path d="M10 121Q180 114 350 121V138Q180 132 10 138Z" fill="#34180D" opacity="0.82"/>
+<path d="M20 141Q180 135 340 141" fill="none" stroke="#D79A66" stroke-width="3.5" opacity="0.5"/>
+<path d="M10 176Q180 169 350 176V193Q180 187 10 193Z" fill="#34180D" opacity="0.82"/>
+<path d="M20 196Q180 190 340 196" fill="none" stroke="#D79A66" stroke-width="3.5" opacity="0.5"/>
+<path d="M10 231Q180 224 350 231V248Q180 242 10 248Z" fill="#34180D" opacity="0.82"/>
+<path d="M20 251Q180 245 340 251" fill="none" stroke="#D79A66" stroke-width="3.5" opacity="0.5"/>
+<path d="M10 286Q180 279 350 286V303Q180 297 10 303Z" fill="#34180D" opacity="0.82"/>
+<path d="M20 306Q180 300 340 306" fill="none" stroke="#D79A66" stroke-width="3.5" opacity="0.5"/>
+</g>
+</g>
+<path d="M86.8 199.3q5 -6 12 -2q1 6 -6 7q-6 0 -6 -5Z" fill="#D9A878" opacity="0.8"/>
+<path d="M244.3 138.1q6 -7 13 -3q-3 7 -13 3Z" fill="#5F7A34" opacity="0.9"/>
+<ellipse cx="86.7" cy="169.8" rx="4" ry="3.4" fill="#3D1F13" opacity="0.55"/>
+<path d="M206.1 248.7q5 -6 12 -2q1 6 -6 7q-6 0 -6 -5Z" fill="#D9A878" opacity="0.8"/>
+<path d="M98.3 99.4q6 -7 13 -3q-3 7 -13 3Z" fill="#5F7A34" opacity="0.9"/>
+<ellipse cx="233.8" cy="209.8" rx="4" ry="3.4" fill="#3D1F13" opacity="0.55"/>
+<path d="M263.4 230q5 -6 12 -2q1 6 -6 7q-6 0 -6 -5Z" fill="#D9A878" opacity="0.8"/>
+<path d="M157.7 137.4q6 -7 13 -3q-3 7 -13 3Z" fill="#5F7A34" opacity="0.9"/>
+<ellipse cx="297.1" cy="160.9" rx="4" ry="3.4" fill="#3D1F13" opacity="0.55"/>
+<path d="M118.7 100.4q5 -6 12 -2q1 6 -6 7q-6 0 -6 -5Z" fill="#D9A878" opacity="0.8"/>
+<path d="M192.8 204.2q6 -7 13 -3q-3 7 -13 3Z" fill="#5F7A34" opacity="0.9"/>
+<ellipse cx="135.8" cy="166.8" rx="4" ry="3.4" fill="#3D1F13" opacity="0.55"/>
+<path d="M194.6 228.7q5 -6 12 -2q1 6 -6 7q-6 0 -6 -5Z" fill="#D9A878" opacity="0.8"/>
+<path d="M251.8 188.6q6 -7 13 -3q-3 7 -13 3Z" fill="#5F7A34" opacity="0.9"/>
+<ellipse cx="74.7" cy="212.9" rx="4" ry="3.4" fill="#3D1F13" opacity="0.55"/>
+<path d="M77 163.2q5 -6 12 -2q1 6 -6 7q-6 0 -6 -5Z" fill="#D9A878" opacity="0.8"/>
+<path d="M74.6 174.3q6 -7 13 -3q-3 7 -13 3Z" fill="#5F7A34" opacity="0.9"/>
+<ellipse cx="115.4" cy="190.5" rx="4" ry="3.4" fill="#3D1F13" opacity="0.55"/>
+<path d="M42 146C54 98 90 56 142 40M164 34q12 -3 24 -3" fill="none" stroke="#FFDDB4" stroke-width="10" opacity="0.7"/>
+<path d="M206 88Q236 92 254 112M108 214q8 16 24 22" fill="none" stroke="#FFE6C4" stroke-width="8" opacity="0.55"/>
+</svg>

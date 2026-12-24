@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+  <radialGradient id="kepce-temas" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#653719" stop-opacity=".32"/>
+    <stop offset="73%" stop-color="#774929" stop-opacity=".17"/>
+    <stop offset="100%" stop-color="#754728" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="kepce-ceviz" x1="0%" y1="25%" x2="98%" y2="82%">
+    <stop offset="0%" stop-color="#FFE0A4"/>
+    <stop offset="33%" stop-color="#EAB777"/>
+    <stop offset="57%" stop-color="#CE8D4F"/>
+    <stop offset="85%" stop-color="#AB693C"/>
+    <stop offset="100%" stop-color="#955532"/>
+  </linearGradient>
+  <radialGradient id="kepce-sos" cx="39%" cy="32%" r="73%" fx="27%" fy="21%">
+    <stop offset="0%" stop-color="#FF8750"/>
+    <stop offset="54%" stop-color="#F45B32"/>
+    <stop offset="100%" stop-color="#C23524"/>
+  </radialGradient>
+</defs>
+<ellipse cx="77" cy="254" rx="66" ry="37" fill="url(#kepce-temas)"/>
+<path d="M67 185 C88 178 102 180 119 171 Q176 116 223 47 C236 25 247 10 263 12 C283 14 290 35 276 53 C233 102 187 139 146 186 Q132 202 132 222 C130 258 101 280 66 281 C33 282 15 262 18 235 C21 212 41 193 67 185Z" fill="url(#kepce-ceviz)" stroke="#925834" stroke-width="3.5"/>
+<path d="M141 166 Q200 107 243 48 Q251 36 258 32" fill="none" stroke="#F8CD8D" stroke-width="3.5"/>
+<path d="M22 243 Q38 271 75 259 Q116 245 126 215 Q128 244 102 262 Q72 284 39 271 Q24 263 22 243Z" fill="#AE683B"/>
+<path d="M32 229 C40 206 71 188 99 191 C121 193 126 212 112 231 C97 251 67 264 45 259 Q22 254 32 229Z" fill="url(#kepce-sos)"/>
+<path d="M43 227 Q57 204 82 202" fill="none" stroke="#FF9961" stroke-width="3.5"/>
+<ellipse cx="87" cy="229" rx="6" ry="3" fill="#669255"/>
+<path d="M150 157q43 -43 68 -80q-21 36 -57 74z M240 60q19 -30 31 -36q-15 17 -31 36z" fill="#AF7649" opacity=".7"/>
+</svg>

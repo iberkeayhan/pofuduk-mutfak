@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="110" viewBox="0 0 460 110" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<linearGradient id="kat-peynir-py" gradientUnits="userSpaceOnUse" x1="60" y1="0" x2="300" y2="95"><stop offset="0%" stop-color="#FFF3B4"/><stop offset="45%" stop-color="#FFD75E"/><stop offset="100%" stop-color="#F0A931"/></linearGradient>
+</defs>
+<path d="M10 26Q12 18 26 17L200 3Q230 1 260 3L434 17Q448 18 450 26C450 34 430 36 414 39C402 42 402 66 388 67C374 67 376 45 362 45C346 45 328 44 314 47C300 50 302 92 284 92C266 92 270 52 254 51C240 50 222 52 208 51C194 50 196 72 182 72C168 72 170 49 156 47C140 45 128 46 116 45C100 44 104 82 88 82C72 82 76 42 60 39C40 36 10 36 10 26Z" fill="#7A3A12" opacity="0.28" transform="translate(2 6)"/>
+<path d="M10 26Q12 18 26 17L200 3Q230 1 260 3L434 17Q448 18 450 26C450 34 430 36 414 39C402 42 402 66 388 67C374 67 376 45 362 45C346 45 328 44 314 47C300 50 302 92 284 92C266 92 270 52 254 51C240 50 222 52 208 51C194 50 196 72 182 72C168 72 170 49 156 47C140 45 128 46 116 45C100 44 104 82 88 82C72 82 76 42 60 39C40 36 10 36 10 26Z" fill="url(#kat-peynir-py)" stroke="#C98A22" stroke-width="3.5"/>
+<path d="M36 24L206 10Q230 8 256 10" fill="none" stroke="#FFFDE8" stroke-width="5" opacity="0.9"/>
+<path d="M86 52V70M282 58V78M180 56V62" fill="none" stroke="#FFF9D8" stroke-width="5.5"/>
+<path d="M120 40Q180 46 250 45M320 41Q360 40 400 34" fill="none" stroke="#FFF3B4" stroke-width="4" opacity="0.7"/>
+</svg>

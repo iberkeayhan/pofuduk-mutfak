@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="140" viewBox="0 0 360 140" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<radialGradient id="blender-kapak-kap" cx="39%" cy="32%" r="73%" fx="27%" fy="21%"><stop offset="0%" stop-color="#FFD9CC"/><stop offset="32%" stop-color="#FA9485"/><stop offset="66%" stop-color="#EA665B"/><stop offset="100%" stop-color="#BF4743"/></radialGradient>
+<linearGradient id="blender-kapak-lastik" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#FFF6E0"/><stop offset="100%" stop-color="#DCC39A"/></linearGradient>
+</defs>
+<path d="M118 46C118 10 146 4 180 4C214 4 242 10 242 46L234 62H126Z" fill="url(#blender-kapak-kap)" stroke="#A23A37" stroke-width="3.5" /><path d="M132 38C132 22 146 16 160 15" fill="none" stroke="#FFFFFF" stroke-width="7" opacity="0.85" /><path d="M22 78C40 50 104 44 180 44C256 44 320 50 338 78L340 104Q338 118 180 122Q22 118 20 104Z" fill="url(#blender-kapak-kap)" stroke="#A23A37" stroke-width="3.5" /><path d="M20 100Q22 118 180 122Q338 118 340 104L339 86Q330 106 180 108Q60 106 20 94Z" fill="#8C2F2D" opacity=".28"/><path d="M40 112Q180 126 320 112L316 128Q300 136 180 137Q60 136 44 128Z" fill="url(#blender-kapak-lastik)" stroke="#B08A55" stroke-width="3" /><path d="M40 78C64 64 110 58 160 57" fill="none" stroke="#FFFFFF" stroke-width="7" opacity="0.85" /><path d="M176 57h10" fill="none" stroke="#FFFFFF" stroke-width="7" opacity="0.8" />
+</svg>

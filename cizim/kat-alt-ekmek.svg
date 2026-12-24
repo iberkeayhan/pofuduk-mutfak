@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="130" viewBox="0 0 460 130" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<radialGradient id="kat-alt-ekmek-temas"><stop offset="0%" stop-color="#653719" stop-opacity="0.4"/><stop offset="73%" stop-color="#774929" stop-opacity="0.212"/><stop offset="100%" stop-color="#754728" stop-opacity="0"/></radialGradient>
+<linearGradient id="kat-alt-ekmek-ek" x1="14%" y1="0%" x2="78%" y2="100%"><stop offset="0%" stop-color="#FBD592"/><stop offset="45%" stop-color="#E8A655"/><stop offset="100%" stop-color="#A9622A"/></linearGradient>
+<radialGradient id="kat-alt-ekmek-ic" cx="39%" cy="32%" r="73%" fx="27%" fy="21%"><stop offset="0%" stop-color="#FFF9E4"/><stop offset="60%" stop-color="#FCE7BC"/><stop offset="100%" stop-color="#EFC98A"/></radialGradient>
+</defs>
+<ellipse cx="234" cy="106" rx="212" ry="20" fill="url(#kat-alt-ekmek-temas)"/>
+<path d="M22 28C16 62 24 92 62 98C120 112 340 112 398 98C436 92 444 62 438 28Z" fill="url(#kat-alt-ekmek-ek)" stroke="#9C5A28" stroke-width="3.5"/>
+<path d="M34 76C44 94 90 100 130 103M426 72Q418 92 396 96" fill="none" stroke="#8E4C1C" stroke-width="5" opacity="0.25"/>
+<path d="M36 56Q42 76 70 84" fill="none" stroke="#FFF0CC" stroke-width="7" opacity="0.8"/>
+<ellipse cx="230" cy="28" rx="208" ry="20" fill="url(#kat-alt-ekmek-ic)" stroke="#B8763A" stroke-width="3.2"/>
+<ellipse cx="120" cy="24" rx="8" ry="3.2" fill="#D9A862" opacity="0.6"/>
+<ellipse cx="180" cy="33" rx="6" ry="2.4" fill="#D9A862" opacity="0.6"/>
+<ellipse cx="260" cy="22" rx="9" ry="3.6" fill="#D9A862" opacity="0.6"/>
+<ellipse cx="320" cy="32" rx="7" ry="2.8" fill="#D9A862" opacity="0.6"/>
+<ellipse cx="220" cy="38" rx="5" ry="2" fill="#D9A862" opacity="0.6"/>
+<ellipse cx="364" cy="25" rx="5" ry="2" fill="#D9A862" opacity="0.6"/>
+<ellipse cx="80" cy="30" rx="5" ry="2" fill="#D9A862" opacity="0.6"/>
+</svg>

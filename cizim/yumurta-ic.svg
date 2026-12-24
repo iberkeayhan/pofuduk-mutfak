@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="190" height="120" viewBox="0 0 190 120" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<radialGradient id="yumurta-ic-s" cx="39%" cy="32%" r="73%" fx="27%" fy="21%"><stop offset="0%" stop-color="#FFC84A"/><stop offset="42%" stop-color="#FFB01E"/><stop offset="80%" stop-color="#F28C14"/><stop offset="100%" stop-color="#CF6A0C"/></radialGradient><radialGradient id="yumurta-ic-a" ><stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/><stop offset="62%" stop-color="#FFFDF2" stop-opacity="0.82"/><stop offset="90%" stop-color="#F6E9CC" stop-opacity="0.7"/><stop offset="100%" stop-color="#EAD6AE" stop-opacity="0.55"/></radialGradient>
+</defs>
+<path d="M18 66C10 40 44 34 62 24C88 6 122 10 138 26C158 30 184 44 178 68C174 92 146 92 128 102C104 114 74 112 58 100C38 100 22 88 18 66Z" fill="url(#yumurta-ic-a)" stroke="#D9BE8C" stroke-width="2.5" stroke-opacity=".8"/><path d="M34 60Q44 44 64 38M140 88Q158 84 164 72" fill="none" stroke="#FFFFFF" stroke-width="6" opacity=".95"/><ellipse cx="99" cy="66" rx="42" ry="33" fill="#C9850F" opacity=".25"/><ellipse cx="97" cy="59" rx="41" ry="33" fill="url(#yumurta-ic-s)" stroke="#C8690E" stroke-width="3"/><path d="M68 54Q74 38 92 35" fill="none" stroke="#FFFFFF" stroke-width="8" opacity=".95"/><circle cx="68" cy="65" r="4" fill="#fff" opacity=".85"/>
+</svg>

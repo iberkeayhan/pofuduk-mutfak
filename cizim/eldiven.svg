@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="230" height="270" viewBox="0 0 230 270" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<linearGradient id="eldiven-kumas" x1="14%" y1="0%" x2="78%" y2="100%"><stop offset="0%" stop-color="#FFB3A3"/><stop offset="35%" stop-color="#F4806F"/><stop offset="75%" stop-color="#DF5F57"/><stop offset="100%" stop-color="#B34340"/></linearGradient>
+<linearGradient id="eldiven-manset" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#FFFDEE"/><stop offset="60%" stop-color="#FFF0D2"/><stop offset="100%" stop-color="#E2C498"/></linearGradient>
+</defs>
+<path d="M62 206C52 172 46 146 48 106C50 54 78 22 116 22C152 22 176 52 178 96C180 118 178 134 174 150C182 134 192 122 204 126C218 131 214 152 204 170C194 188 182 200 172 210Z" fill="url(#eldiven-kumas)" stroke="#A23C39" stroke-width="4"/>
+<path d="M174 150C168 166 164 176 162 188" fill="none" stroke="#A23C39" stroke-width="4" opacity=".6"/>
+<path d="M66 118C66 74 84 44 110 38" fill="none" stroke="#FFE3DA" stroke-width="8" opacity=".85"/>
+<g fill="none" stroke="#C4524C" stroke-width="3" stroke-dasharray="7 9" opacity=".7"><path d="M70 170Q116 180 160 168M66 134Q116 146 172 130M68 98Q116 110 172 96"/></g>
+<path d="M118 92C108 78 88 88 98 106C103 114 112 119 118 124C124 119 133 114 138 106C148 88 128 78 118 92Z" fill="#FFF4DC" stroke="#C9584E" stroke-width="3"/>
+<path d="M54 202Q118 216 180 202Q190 202 190 214L186 244Q184 254 174 254Q118 262 64 254Q54 254 52 244L46 214Q46 202 54 202Z" fill="url(#eldiven-manset)" stroke="#BF9763" stroke-width="3.5"/>
+<path d="M62 218Q118 230 176 218" fill="none" stroke="#FFFFFF" stroke-width="5" opacity=".9"/>
+</svg>

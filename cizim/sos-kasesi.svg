@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="300" viewBox="0 0 340 300" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+  <radialGradient id="sos-kasesi-temas" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#653719" stop-opacity=".32"/>
+    <stop offset="73%" stop-color="#774929" stop-opacity=".17"/>
+    <stop offset="100%" stop-color="#754728" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="sos-kasesi-sir" cx="39%" cy="32%" r="73%" fx="27%" fy="21%">
+    <stop offset="0%" stop-color="#D0F7DE"/>
+    <stop offset="24%" stop-color="#82DDC6"/>
+    <stop offset="53%" stop-color="#43BEAD"/>
+    <stop offset="81%" stop-color="#299D92"/>
+    <stop offset="100%" stop-color="#177D78"/>
+  </radialGradient>
+  <linearGradient id="sos-kasesi-yansima" x1="14%" y1="0%" x2="78%" y2="100%">
+    <stop offset="0%" stop-color="#C3F1D8" stop-opacity=".14"/>
+    <stop offset="53%" stop-color="#137A79" stop-opacity=".32"/>
+    <stop offset="100%" stop-color="#2B9D97" stop-opacity=".85"/>
+  </linearGradient>
+  <linearGradient id="sos-kasesi-agiz" x1="14%" y1="0%" x2="78%" y2="100%">
+    <stop offset="0%" stop-color="#FFFFEA"/>
+    <stop offset="38%" stop-color="#FFF3D7"/>
+    <stop offset="73%" stop-color="#E7CA9D"/>
+    <stop offset="100%" stop-color="#FFEFCC"/>
+  </linearGradient>
+  <linearGradient id="sos-kasesi-ic" x1="14%" y1="0%" x2="78%" y2="100%">
+    <stop offset="0%" stop-color="#993827"/>
+    <stop offset="100%" stop-color="#F76C39"/>
+  </linearGradient>
+  <radialGradient id="sos-kasesi-domates" cx="39%" cy="32%" r="73%" fx="27%" fy="21%">
+    <stop offset="0%" stop-color="#FF8C50"/>
+    <stop offset="62%" stop-color="#F25F37"/>
+    <stop offset="100%" stop-color="#D7402B"/>
+  </radialGradient>
+</defs>
+<ellipse cx="173" cy="269" rx="131" ry="23" fill="url(#sos-kasesi-temas)"/>
+
+<path d="M18 101 C22 171 42 220 95 248 Q99 266 128 271 Q188 282 229 267 Q241 262 244 249 C288 232 314 177 322 108Z" fill="url(#sos-kasesi-sir)" stroke="#287E74" stroke-width="3.5"/>
+<path d="M33 151 Q63 191 87 204 C138 246 244 244 291 181 Q309 156 316 134 Q302 216 243 243 Q229 250 226 261 Q173 280 111 261 Q101 257 97 243 Q50 222 33 151Z" fill="url(#sos-kasesi-yansima)"/>
+<path d="M51 166 Q58 182 73 195" fill="none" stroke="#A5E8D7" stroke-width="3.5"/>
+<path d="M17 100 C16 62 80 36 159 34 C247 30 319 54 323 95 C329 137 267 166 179 169 C92 172 20 151 17 100Z" fill="url(#sos-kasesi-agiz)" stroke="#287E74" stroke-width="3.5"/>
+<path d="M31 98 C31 67 89 47 159 46 C236 41 304 61 309 94 C314 128 252 151 177 155 C98 158 34 137 31 98Z" fill="url(#sos-kasesi-ic)"/>
+<path d="M33 107 C44 77 112 60 181 62 Q285 63 306 106 Q289 145 183 154 Q68 156 33 107Z" fill="url(#sos-kasesi-domates)"/>
+<path d="M65 100 Q108 71 166 78 M228 90 Q263 96 256 109 Q241 125 184 127" fill="none" stroke="#FF8552" stroke-width="3.5"/>
+<path d="M148 104 q6 -21 30 -19 q-3 22 -30 19Z M142 105 q-24 2 -27 -12 q22 -6 27 12Z" fill="#5C894A"/>
+<path d="M81 86q24 -13 55 -13q-27 3 -47 15q-12 6 -8 -2z M106 254q28 11 58 11q-29 4 -53 -5z" fill="#FFF0CD" opacity=".85"/>
+</svg>

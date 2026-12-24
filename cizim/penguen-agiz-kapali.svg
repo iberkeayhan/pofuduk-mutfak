@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="620" viewBox="0 0 560 620" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<radialGradient id="penguen-agiz-kapali-gaga" cx="39%" cy="32%" r="73%" fx="27%" fy="21%"><stop offset="0%" stop-color="#FFE09A"/><stop offset="38%" stop-color="#FFB43E"/><stop offset="72%" stop-color="#F2901E"/><stop offset="100%" stop-color="#C4660F"/></radialGradient>
+</defs>
+<path d="M232 346C234 328 256 314 280 314C304 314 326 328 328 346C328 366 304 388 280 390C256 388 232 366 232 346Z" fill="url(#penguen-agiz-kapali-gaga)" stroke="#B25E10" stroke-width="3.5" /><path d="M236 350Q258 364 280 357Q302 364 324 350C322 368 302 386 280 387C258 386 238 368 236 350Z" fill="#B25E10" opacity=".28"/><path d="M234 346Q258 364 280 356Q302 364 326 346" fill="none" stroke="#8E4608" stroke-width="4.5" /><path d="M228 341q1 5 6 7M332 341q-1 5 -6 7" fill="none" stroke="#8E4608" stroke-width="4" /><path d="M250 334Q258 324 272 322" fill="none" stroke="#FFFFFF" stroke-width="6" opacity="0.85" /><ellipse cx="271" cy="332" rx="2.6" ry="3.6" fill="#B25E10" /><ellipse cx="289" cy="332" rx="2.6" ry="3.6" fill="#B25E10" />
+</svg>

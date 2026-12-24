@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="250" height="220" viewBox="0 0 250 220" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+
+<radialGradient id="kase-patates-bos-temas"><stop offset="0%" stop-color="#653719" stop-opacity="0.32"/><stop offset="73%" stop-color="#774929" stop-opacity="0.17"/><stop offset="100%" stop-color="#754728" stop-opacity="0"/></radialGradient>
+<radialGradient id="kase-patates-bos-sir" cx="39%" cy="32%" r="73%" fx="27%" fy="21%"><stop offset="0%" stop-color="#E6FBF3"/><stop offset="24%" stop-color="#B5EBD9"/><stop offset="53%" stop-color="#7FD3BC"/><stop offset="81%" stop-color="#55B59E"/><stop offset="100%" stop-color="#3C8F7C"/></radialGradient>
+<linearGradient id="kase-patates-bos-yansima" x1="14%" y1="0%" x2="78%" y2="100%"><stop offset="0%" stop-color="#E6FBF3" stop-opacity=".14"/><stop offset="53%" stop-color="#2F7565" stop-opacity=".3"/><stop offset="100%" stop-color="#55B59E" stop-opacity=".85"/></linearGradient>
+<linearGradient id="kase-patates-bos-agiz" gradientUnits="userSpaceOnUse" x1="60" y1="34" x2="256" y2="170"><stop offset="0%" stop-color="#FFFFEA"/><stop offset="38%" stop-color="#FFF3D7"/><stop offset="73%" stop-color="#E7CA9D"/><stop offset="100%" stop-color="#FFEFCC"/></linearGradient>
+<linearGradient id="kase-patates-bos-ic" x1="14%" y1="0%" x2="78%" y2="100%"><stop offset="0%" stop-color="#2F7565"/><stop offset="100%" stop-color="#55B59E"/></linearGradient>
+
+</defs>
+
+<g transform="translate(2 44) scale(.725 .61)">
+<ellipse cx="173" cy="269" rx="131" ry="23" fill="url(#kase-patates-bos-temas)"/>
+<path d="M18 101 C22 171 42 220 95 248 Q99 266 128 271 Q188 282 229 267 Q241 262 244 249 C288 232 314 177 322 108Z" fill="url(#kase-patates-bos-sir)" stroke="#3C8F7C" stroke-width="3.5"/>
+<path d="M33 151 Q63 191 87 204 C138 246 244 244 291 181 Q309 156 316 134 Q302 216 243 243 Q229 250 226 261 Q173 280 111 261 Q101 257 97 243 Q50 222 33 151Z" fill="url(#kase-patates-bos-yansima)"/>
+<path d="M51 166 Q58 182 73 195" fill="none" stroke="#D8F8EC" stroke-width="3.5"/>
+<path d="M106 254q28 11 58 11q-29 4 -53 -5z" fill="#FFF0CD" opacity="0.85"/>
+<path d="M17 100 C16 62 80 36 159 34 C247 30 319 54 323 95 C329 137 267 166 179 169 C92 172 20 151 17 100Z" fill="url(#kase-patates-bos-agiz)" stroke="#3C8F7C" stroke-width="3.5"/>
+<path d="M31 98 C31 67 89 47 159 46 C236 41 304 61 309 94 C314 128 252 151 177 155 C98 158 34 137 31 98Z" fill="url(#kase-patates-bos-ic)"/>
+</g><g transform="translate(2 44) scale(.725 .61)">
+<path d="M31 98C34 137 98 158 177 155C252 151 314 128 309 94L323 95C329 137 267 166 179 169C92 172 20 151 17 100Z" fill="url(#kase-patates-bos-agiz)"/>
+<path d="M17 100C20 151 92 172 179 169C267 166 329 137 323 95" fill="none" stroke="#3C8F7C" stroke-width="3.5"/>
+<path d="M31 98C34 137 98 158 177 155C252 151 314 128 309 94" fill="none" stroke="#CFA874" stroke-width="2.5" opacity="0.7"/>
+<path d="M70 144Q100 156 136 159" fill="none" stroke="#FFFFF4" stroke-width="4" opacity="0.9"/>
+</g>
+
+</svg>

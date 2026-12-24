@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="620" viewBox="0 0 560 620" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<linearGradient id="fil-goz-mutlu-kirpik" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#4C3630"/><stop offset="100%" stop-color="#7A5F54"/></linearGradient>
+</defs>
+<path d="M174 248Q204 208 234 248M326 248Q356 208 386 248" fill="none" stroke="url(#fil-goz-mutlu-kirpik)" stroke-width="6" /><path d="M178 238q-9 0 -14 -6M186 229q-6 -4 -8 -11M382 238q9 0 14 -6M374 229q6 -4 8 -11" fill="none" stroke="#5A4038" stroke-width="4.6" /><path d="M178 174Q196 162 216 170M344 170Q364 162 382 174" fill="none" stroke="#7D97AA" stroke-width="4.5" />
+</svg>

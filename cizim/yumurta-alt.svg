@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="130" height="176" viewBox="0 0 130 176" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<radialGradient id="yumurta-alt-k" cx="39%" cy="32%" r="73%" fx="27%" fy="21%"><stop offset="0%" stop-color="#FFF7EA"/><stop offset="38%" stop-color="#FBE0C2"/><stop offset="74%" stop-color="#ECBD93"/><stop offset="100%" stop-color="#C98F64"/></radialGradient><linearGradient id="yumurta-alt-i" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#D9B594"/><stop offset="60%" stop-color="#F8E6D2"/><stop offset="100%" stop-color="#FFFBF2"/></linearGradient>
+</defs>
+<path d="M9 92L22 76L36 86L52 72L68 84L84 72L98 84L110 74L121 92Q112 116 65 118Q18 116 9 92Z" fill="url(#yumurta-alt-i)" stroke="#B07A50" stroke-width="3"/><path d="M9 90L26 102L40 96L54 112L70 100L84 112L98 98L108 104L121 92C124 134 98 158 65 158C32 158 6 134 9 90Z" fill="url(#yumurta-alt-k)" stroke="#B07A50" stroke-width="3.5"/><path d="M12 96L26 107L40 101L54 117L70 105L84 117L98 103L108 109L118 99" fill="none" stroke="#FFFFFF" stroke-width="3" opacity=".9"/><path d="M116 104C114 134 94 152 65 153C48 153 34 146 24 134C44 146 92 142 116 104Z" fill="#A86C42" opacity=".22"/><path d="M24 118Q28 132 38 141" fill="none" stroke="#FFFFFF" stroke-width="7" opacity=".7"/>
+</svg>

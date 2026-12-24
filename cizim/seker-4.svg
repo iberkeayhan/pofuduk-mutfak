@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 60 60" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<radialGradient id="seker-4-y1" cx="39%" cy="32%" r="73%" fx="27%" fy="21%"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="30%" stop-color="#FFE896"/><stop offset="80%" stop-color="#FFC93C"/><stop offset="100%" stop-color="#B9821C"/></radialGradient>
+</defs>
+<g transform="translate(30 30) rotate(8) scale(1.15)"><path d="M0 -21Q3 -21 6 -8Q20 -9 21 -5Q21 -2 10 5Q15 18 12 20Q9 21 0 13Q-9 21 -12 20Q-15 18 -10 5Q-21 -2 -21 -5Q-20 -9 -6 -8Q-3 -21 0 -21Z" fill="url(#seker-4-y1)" stroke="#B9821C" stroke-width="2.8" /><path d="M-9 -3L-2 -4" fill="none" stroke="#FFFFFF" stroke-width="3.6" opacity="0.9" /></g>
+</svg>

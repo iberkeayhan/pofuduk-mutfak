@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="560" viewBox="0 0 420 560" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+  <linearGradient id="sef-goz-kapali-kirpik" x1="14%" y1="0%" x2="78%" y2="100%">
+    <stop offset="0%" stop-color="#805745"/>
+    <stop offset="55%" stop-color="#59392F"/>
+    <stop offset="100%" stop-color="#94694B"/>
+  </linearGradient>
+</defs>
+<path d="M137 236 Q154 209 175 233 M233 230 Q249 205 272 227" fill="none" stroke="url(#sef-goz-kapali-kirpik)" stroke-width="3.5"/>
+<path d="M134 180 Q146 171 159 175 M243 171 Q256 165 268 172" fill="none" stroke="#72432E" stroke-width="3.5"/>
+<path d="M140 231 q-9 1 -14 -4 M147 223 q-7 -4 -9 -11 M269 224 q9 0 13 -6 M261 217 q6 -5 7 -12" fill="none" stroke="#5A3A2D" stroke-width="4.5"/>
+</svg>

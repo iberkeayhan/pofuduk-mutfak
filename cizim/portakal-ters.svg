@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<radialGradient id="portakal-ters-temas"><stop offset="0%" stop-color="#653719" stop-opacity="0.4"/><stop offset="73%" stop-color="#774929" stop-opacity="0.21"/><stop offset="100%" stop-color="#754728" stop-opacity="0"/></radialGradient>
+<radialGradient id="portakal-ters-kabuk" cx="40%" cy="30%" r="74%" fx="31%" fy="20%"><stop offset="0%" stop-color="#FFD27C"/><stop offset="34%" stop-color="#FFB13F"/><stop offset="72%" stop-color="#F28A1A"/><stop offset="100%" stop-color="#CF650C"/></radialGradient>
+</defs>
+<ellipse cx="124" cy="176" rx="116" ry="56" fill="url(#portakal-ters-temas)"/>
+<path d="M13 150C13 202 62 230 120 230C178 230 227 202 227 150Z" fill="#FFF3CC" stroke="#C4660F" stroke-width="3.5"/>
+<path d="M13 144C13 62 58 14 120 14C182 14 227 62 227 144C227 194 178 221 120 221C62 221 13 194 13 144Z" fill="url(#portakal-ters-kabuk)" stroke="#C4660F" stroke-width="3.5"/>
+<path d="M28 168C48 200 84 211 122 211C166 211 200 194 214 160C206 202 166 218 120 218C76 218 40 202 28 168Z" fill="#B9540A" opacity="0.28"/>
+<path d="M44 92C54 58 76 38 104 32" fill="none" stroke="#FFF1C4" stroke-width="11" opacity="0.75"/>
+</svg>

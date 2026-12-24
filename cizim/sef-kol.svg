@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="560" viewBox="0 0 420 560" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+  <linearGradient id="sef-kol-kurk" x1="8%" y1="70%" x2="84%" y2="98%">
+    <stop offset="0%" stop-color="#BD8156"/>
+    <stop offset="29%" stop-color="#C28A61"/>
+    <stop offset="54%" stop-color="#CA9065"/>
+    <stop offset="78%" stop-color="#B67C51"/>
+    <stop offset="100%" stop-color="#98613F"/>
+  </linearGradient>
+  <linearGradient id="sef-kol-omuz" gradientUnits="userSpaceOnUse" x1="283" y1="380" x2="343" y2="380">
+    <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+    <stop offset="20%" stop-color="#FFFFFF" stop-opacity=".38"/>
+    <stop offset="44%" stop-color="#FFFFFF" stop-opacity="1"/>
+    <stop offset="100%" stop-color="#FFFFFF" stop-opacity="1"/>
+  </linearGradient>
+  <mask id="sef-kol-birlesim" maskUnits="userSpaceOnUse" x="270" y="289" width="135" height="128"><rect x="270" y="289" width="135" height="128" fill="url(#sef-kol-omuz)"/></mask>
+</defs>
+<g mask="url(#sef-kol-birlesim)">
+<path d="M289 364 C304 351 323 354 333 336 L341 316 C345 303 355 296 367 300 C378 303 390 310 393 324 Q395 338 386 350 C372 371 349 397 318 401 Q295 405 285 391 Q278 376 289 364Z" fill="url(#sef-kol-kurk)" stroke="none"/>
+<path d="M289 385 Q309 400 342 379 Q371 360 387 334 Q377 360 353 379 Q315 408 295 395Z" fill="#9D6240" opacity=".46"/>
+<path d="M349 322 Q352 306 363 307 Q373 308 373 316 Q356 310 349 322Z" fill="#DDA37A"/>
+<path d="M375 304 q4 8 -2 17 M386 312 q2 8 -4 14" fill="none" stroke="#774830" stroke-width="4"/>
+<path d="M317 357q12 -7 18 -24l7 -18q6 -15 20 -16q-13 5 -17 18l-8 22q-7 15 -20 18z" fill="#DCA57B"/>
+</g>
+</svg>

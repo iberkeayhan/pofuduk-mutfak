@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="124" height="124" viewBox="0 0 124 124" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<radialGradient id="firin-isi-dugme" cx="39%" cy="32%" r="73%" fx="27%" fy="21%"><stop offset="0%" stop-color="#FFC9BA"/><stop offset="35%" stop-color="#F98D7C"/><stop offset="75%" stop-color="#E4635A"/><stop offset="100%" stop-color="#B94640"/></radialGradient>
+</defs>
+<circle cx="62" cy="62" r="57" fill="url(#firin-isi-dugme)" stroke="#A9423C" stroke-width="3.5"/>
+<circle cx="62" cy="62" r="42" fill="none" stroke="#B94640" stroke-width="3" opacity=".45"/>
+<path d="M50 18Q62 9 74 18L72 98Q62 107 52 98Z" fill="#FFF4DC" stroke="#C9584E" stroke-width="3"/>
+<circle cx="62" cy="27" r="5.5" fill="#E4635A"/>
+</svg>
