@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="250" height="220" viewBox="0 0 250 220" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+
+
+<radialGradient id="muhallebi-sec-sade-dis" cx="35%" cy="30%" r="75%"><stop offset="0%" stop-color="#FFF4D4"/><stop offset="55%" stop-color="#F4D894"/><stop offset="100%" stop-color="#D4A858"/></radialGradient>
+<linearGradient id="muhallebi-sec-sade-ic" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#B5A598"/><stop offset="100%" stop-color="#E0D6CC"/></linearGradient>
+
+<radialGradient id="muhallebi-sec-sade-pud" cx="38%" cy="32%" r="72%"><stop offset="0%" stop-color="#FFFFFA"/><stop offset="62%" stop-color="#FFF4DC"/><stop offset="100%" stop-color="#EAD6B2"/></radialGradient>
+
+</defs>
+
+<ellipse cx="125" cy="196" rx="88" ry="16" fill="#653719" opacity="0.24"/>
+<path d="M24 106C24 166 64 198 125 198C186 198 226 166 226 106Z" fill="url(#muhallebi-sec-sade-dis)" stroke="#A87D34" stroke-width="4"/>
+<ellipse cx="125" cy="106" rx="101" ry="34" fill="url(#muhallebi-sec-sade-ic)" stroke="#A87D34" stroke-width="4"/>
+
+<ellipse cx="125" cy="108" rx="90" ry="28" fill="url(#muhallebi-sec-sade-pud)"/>
+<path d="M68 102Q100 90 134 94" fill="none" stroke="#FFFFFF" stroke-width="6" opacity="0.55"/>
+
+<path d="M98 102C110 88 134 86 154 96C140 106 116 108 98 102Z" fill="#FFFDF4" opacity="0.8"/>
+<path d="M108 78C122 66 138 66 150 78C142 86 118 86 108 78Z" fill="#FFF4B8" stroke="#D4AA4A" stroke-width="2.5"/>
+<circle cx="129" cy="76" r="5" fill="#F2B83C"/>
+
+
+<path d="M36 124C44 156 68 178 102 184" fill="none" stroke="#FFFFFF" stroke-width="7" opacity="0.45"/>
+
+</svg>

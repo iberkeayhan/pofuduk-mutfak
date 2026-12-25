@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="420" viewBox="0 0 420 420" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+
+<radialGradient id="mmt-tabak" cx="38%" cy="32%" r="74%"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="65%" stop-color="#FAF4EA"/><stop offset="100%" stop-color="#DECBB4"/></radialGradient>
+<radialGradient id="mmt-m" cx="38%" cy="30%" r="74%"><stop offset="0%" stop-color="#FFFFF4"/><stop offset="56%" stop-color="#FCEBC4"/><stop offset="100%" stop-color="#DFBE7C"/></radialGradient>
+
+</defs>
+
+<ellipse cx="210" cy="340" rx="166" ry="44" fill="#653719" opacity="0.24"/>
+<ellipse cx="210" cy="242" rx="180" ry="126" fill="url(#mmt-tabak)" stroke="#AE8E6C" stroke-width="4.5"/>
+<ellipse cx="210" cy="242" rx="146" ry="98" fill="none" stroke="#E4C8A4" stroke-width="4"/>
+<!-- Mantı taneleri -->
+
+<g transform="translate(142 226) scale(0.58)">
+  <path d="M-46 16C-54 -12 -34 -44 0 -48C34 -44 54 -12 46 16C38 38 20 44 0 44C-20 44 -38 38 -46 16Z" fill="url(#mmt-m)" stroke="#A68246" stroke-width="5"/>
+  <path d="M-34 -20Q-10 -8 0 -16Q10 -8 34 -20M-32 24Q-10 4 0 -4Q10 4 32 24" fill="none" stroke="#BA9658" stroke-width="4.5"/>
+</g>
+<g transform="translate(208 210) scale(0.58)">
+  <path d="M-46 16C-54 -12 -34 -44 0 -48C34 -44 54 -12 46 16C38 38 20 44 0 44C-20 44 -38 38 -46 16Z" fill="url(#mmt-m)" stroke="#A68246" stroke-width="5"/>
+  <path d="M-34 -20Q-10 -8 0 -16Q10 -8 34 -20M-32 24Q-10 4 0 -4Q10 4 32 24" fill="none" stroke="#BA9658" stroke-width="4.5"/>
+</g>
+<g transform="translate(276 228) scale(0.58)">
+  <path d="M-46 16C-54 -12 -34 -44 0 -48C34 -44 54 -12 46 16C38 38 20 44 0 44C-20 44 -38 38 -46 16Z" fill="url(#mmt-m)" stroke="#A68246" stroke-width="5"/>
+  <path d="M-34 -20Q-10 -8 0 -16Q10 -8 34 -20M-32 24Q-10 4 0 -4Q10 4 32 24" fill="none" stroke="#BA9658" stroke-width="4.5"/>
+</g>
+<g transform="translate(124 274) scale(0.58)">
+  <path d="M-46 16C-54 -12 -34 -44 0 -48C34 -44 54 -12 46 16C38 38 20 44 0 44C-20 44 -38 38 -46 16Z" fill="url(#mmt-m)" stroke="#A68246" stroke-width="5"/>
+  <path d="M-34 -20Q-10 -8 0 -16Q10 -8 34 -20M-32 24Q-10 4 0 -4Q10 4 32 24" fill="none" stroke="#BA9658" stroke-width="4.5"/>
+</g>
+<g transform="translate(182 276) scale(0.58)">
+  <path d="M-46 16C-54 -12 -34 -44 0 -48C34 -44 54 -12 46 16C38 38 20 44 0 44C-20 44 -38 38 -46 16Z" fill="url(#mmt-m)" stroke="#A68246" stroke-width="5"/>
+  <path d="M-34 -20Q-10 -8 0 -16Q10 -8 34 -20M-32 24Q-10 4 0 -4Q10 4 32 24" fill="none" stroke="#BA9658" stroke-width="4.5"/>
+</g>
+<g transform="translate(244 278) scale(0.58)">
+  <path d="M-46 16C-54 -12 -34 -44 0 -48C34 -44 54 -12 46 16C38 38 20 44 0 44C-20 44 -38 38 -46 16Z" fill="url(#mmt-m)" stroke="#A68246" stroke-width="5"/>
+  <path d="M-34 -20Q-10 -8 0 -16Q10 -8 34 -20M-32 24Q-10 4 0 -4Q10 4 32 24" fill="none" stroke="#BA9658" stroke-width="4.5"/>
+</g>
+<g transform="translate(296 268) scale(0.58)">
+  <path d="M-46 16C-54 -12 -34 -44 0 -48C34 -44 54 -12 46 16C38 38 20 44 0 44C-20 44 -38 38 -46 16Z" fill="url(#mmt-m)" stroke="#A68246" stroke-width="5"/>
+  <path d="M-34 -20Q-10 -8 0 -16Q10 -8 34 -20M-32 24Q-10 4 0 -4Q10 4 32 24" fill="none" stroke="#BA9658" stroke-width="4.5"/>
+</g>
+<g transform="translate(212 248) scale(0.58)">
+  <path d="M-46 16C-54 -12 -34 -44 0 -48C34 -44 54 -12 46 16C38 38 20 44 0 44C-20 44 -38 38 -46 16Z" fill="url(#mmt-m)" stroke="#A68246" stroke-width="5"/>
+  <path d="M-34 -20Q-10 -8 0 -16Q10 -8 34 -20M-32 24Q-10 4 0 -4Q10 4 32 24" fill="none" stroke="#BA9658" stroke-width="4.5"/>
+</g>
+<!-- Yoğurt -->
+<path d="M126 238C124 202 164 176 212 178C262 178 302 204 294 242C286 278 248 294 208 292C162 292 128 272 126 238Z" fill="#FFFDF8" stroke="#E8DEC8" stroke-width="3.5" opacity="0.94"/>
+<!-- Kırmızı salça sosu -->
+<path d="M148 222Q182 198 214 218T272 224M154 252Q194 234 228 256T268 254" fill="none" stroke="#B62E18" stroke-width="14" opacity="0.32"/>
+<path d="M148 220Q182 196 214 216T272 222M154 250Q194 232 228 254T268 252" fill="none" stroke="#E2462B" stroke-width="11"/>
+<path d="M150 218Q182 194 214 214T270 220" fill="none" stroke="#FF9B7A" stroke-width="3.5" opacity="0.7"/>
+<!-- Nane serpintisi -->
+<g fill="#449246">
+  <circle cx="176" cy="212" r="4"/><circle cx="216" cy="228" r="4.5"/><circle cx="246" cy="214" r="3.8"/>
+  <circle cx="188" cy="248" r="4"/><circle cx="232" cy="260" r="4"/><circle cx="204" cy="204" r="3.5"/>
+</g>
+
+</svg>

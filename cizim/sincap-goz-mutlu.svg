@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="620" viewBox="0 0 560 620" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<linearGradient id="sincap-goz-mutlu-k" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#4A2415"/><stop offset="100%" stop-color="#7E4427"/></linearGradient>
+</defs>
+<path d="M184 266Q214 226 244 266M316 266Q346 226 376 266" fill="none" stroke="url(#sincap-goz-mutlu-k)" stroke-width="6.5"/><path d="M188 256q-9 0 -14 -6M196 247q-6 -4 -8 -11" fill="none" stroke="#5A2E1A" stroke-width="4.6"/><g transform="translate(560 0) scale(-1 1)"><path d="M188 256q-9 0 -14 -6M196 247q-6 -4 -8 -11" fill="none" stroke="#5A2E1A" stroke-width="4.6"/></g><path d="M184 192Q202 176 222 184M338 184Q358 176 376 192" fill="none" stroke="#8E4219" stroke-width="6.5"/>
+</svg>

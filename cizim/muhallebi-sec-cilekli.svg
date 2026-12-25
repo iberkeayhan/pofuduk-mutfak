@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="250" height="220" viewBox="0 0 250 220" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+
+
+<radialGradient id="muhallebi-sec-cilekli-dis" cx="35%" cy="30%" r="75%"><stop offset="0%" stop-color="#FFD6E2"/><stop offset="55%" stop-color="#F79CB8"/><stop offset="100%" stop-color="#D6698B"/></radialGradient>
+<linearGradient id="muhallebi-sec-cilekli-ic" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#B5A598"/><stop offset="100%" stop-color="#E0D6CC"/></linearGradient>
+
+<radialGradient id="muhallebi-sec-cilekli-pud" cx="38%" cy="32%" r="72%"><stop offset="0%" stop-color="#FFC6D8"/><stop offset="62%" stop-color="#F48AA8"/><stop offset="100%" stop-color="#D16284"/></radialGradient>
+
+</defs>
+
+<ellipse cx="125" cy="196" rx="88" ry="16" fill="#653719" opacity="0.24"/>
+<path d="M24 106C24 166 64 198 125 198C186 198 226 166 226 106Z" fill="url(#muhallebi-sec-cilekli-dis)" stroke="#A84868" stroke-width="4"/>
+<ellipse cx="125" cy="106" rx="101" ry="34" fill="url(#muhallebi-sec-cilekli-ic)" stroke="#A84868" stroke-width="4"/>
+
+<ellipse cx="125" cy="108" rx="90" ry="28" fill="url(#muhallebi-sec-cilekli-pud)"/>
+<path d="M68 102Q100 90 134 94" fill="none" stroke="#FFFFFF" stroke-width="6" opacity="0.55"/>
+
+<path d="M125 60C142 60 152 76 144 92C138 104 125 110 125 110C125 110 112 104 106 92C98 76 108 60 125 60Z" fill="#EB4B5B" stroke="#A62A36" stroke-width="2.8"/>
+<path d="M114 60Q125 50 136 60Q125 68 114 60Z" fill="#5CB65C" stroke="#3A7F3A" stroke-width="2"/>
+<circle cx="118" cy="78" r="2" fill="#FFE6A8"/><circle cx="132" cy="80" r="2" fill="#FFE6A8"/><circle cx="125" cy="94" r="2" fill="#FFE6A8"/>
+
+
+<path d="M36 124C44 156 68 178 102 184" fill="none" stroke="#FFFFFF" stroke-width="7" opacity="0.45"/>
+
+</svg>

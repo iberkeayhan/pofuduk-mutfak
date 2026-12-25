@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="620" viewBox="0 0 560 620" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+
+<radialGradient id="pnd-temas"><stop offset="0%" stop-color="#653719" stop-opacity="0.38"/><stop offset="73%" stop-color="#774929" stop-opacity="0.18"/><stop offset="100%" stop-color="#754728" stop-opacity="0"/></radialGradient>
+<radialGradient id="pnd-beyaz" cx="38%" cy="30%" r="74%"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="60%" stop-color="#FAF7F0"/><stop offset="100%" stop-color="#E4DDD2"/></radialGradient>
+<radialGradient id="pnd-siyah" cx="35%" cy="30%" r="74%"><stop offset="0%" stop-color="#585458"/><stop offset="52%" stop-color="#363236"/><stop offset="100%" stop-color="#201D20"/></radialGradient>
+<linearGradient id="pnd-fular" x1="15%" y1="0%" x2="85%" y2="100%"><stop offset="0%" stop-color="#A8E89E"/><stop offset="48%" stop-color="#66C26E"/><stop offset="100%" stop-color="#3B8E4A"/></linearGradient>
+<radialGradient id="pnd-allik"><stop offset="0%" stop-color="#F4787E" stop-opacity="0.62"/><stop offset="62%" stop-color="#F7A0A6" stop-opacity="0.28"/><stop offset="100%" stop-color="#FAC4C8" stop-opacity="0"/></radialGradient>
+
+</defs>
+
+<ellipse cx="280" cy="596" rx="234" ry="20" fill="url(#pnd-temas)"/>
+<!-- Gövde -->
+<path d="M174 406C128 446 118 522 126 592Q280 606 434 592C442 522 432 446 386 406Z" fill="url(#pnd-beyaz)" stroke="#4A4548" stroke-width="3.5"/>
+<path d="M168 416Q280 462 392 416L408 468Q280 510 152 468Z" fill="url(#pnd-siyah)"/>
+<!-- Kollar -->
+<path d="M156 446C116 476 92 528 100 564C106 596 144 604 184 601C222 603 254 598 254 574C254 552 228 545 202 548C186 550 180 542 182 526C186 502 190 474 184 450Z" fill="url(#pnd-siyah)" stroke="#242024" stroke-width="3.5"/>
+<path d="M114 544C116 520 130 494 148 476" fill="none" stroke="#8C868E" stroke-width="7" opacity="0.5"/>
+<g transform="translate(560 0) scale(-1 1)">
+  <path d="M156 446C116 476 92 528 100 564C106 596 144 604 184 601C222 603 254 598 254 574C254 552 228 545 202 548C186 550 180 542 182 526C186 502 190 474 184 450Z" fill="url(#pnd-siyah)" stroke="#242024" stroke-width="3.5"/>
+  <path d="M114 544C116 520 130 494 148 476" fill="none" stroke="#8C868E" stroke-width="7" opacity="0.5"/>
+</g>
+<!-- Yuvarlak siyah kulaklar -->
+<circle cx="144" cy="144" r="58" fill="url(#pnd-siyah)" stroke="#242024" stroke-width="3.5"/>
+<path d="M116 122C124 106 142 100 158 104" fill="none" stroke="#8A848C" stroke-width="6" opacity="0.5"/>
+<circle cx="416" cy="144" r="58" fill="url(#pnd-siyah)" stroke="#242024" stroke-width="3.5"/>
+<path d="M388 122C396 106 414 100 430 104" fill="none" stroke="#8A848C" stroke-width="6" opacity="0.5"/>
+<!-- Baş -->
+<path d="M280 112C362 112 430 158 446 232C454 270 456 306 448 342C434 402 368 430 280 430C192 430 126 402 112 342C104 306 106 270 114 232C130 158 198 112 280 112Z" fill="url(#pnd-beyaz)" stroke="#4A4548" stroke-width="3.5"/>
+<path d="M160 170C186 140 226 128 268 128" fill="none" stroke="#FFFFFF" stroke-width="9" opacity="0.9"/>
+<!-- Siyah göz lekeleri -->
+<ellipse cx="206" cy="264" rx="56" ry="48" transform="rotate(-18 206 264)" fill="url(#pnd-siyah)"/>
+<ellipse cx="354" cy="264" rx="56" ry="48" transform="rotate(18 354 264)" fill="url(#pnd-siyah)"/>
+<!-- Allık -->
+<ellipse cx="164" cy="334" rx="30" ry="20" fill="url(#pnd-allik)"/>
+<ellipse cx="396" cy="334" rx="30" ry="20" fill="url(#pnd-allik)"/>
+<!-- Burun -->
+<path d="M254 298C254 286 266 282 280 282C294 282 306 286 306 298C306 310 292 320 280 320C268 320 254 310 254 298Z" fill="url(#pnd-siyah)" stroke="#201D20" stroke-width="3"/>
+<path d="M264 292q6 -4 14 -3" fill="none" stroke="#B6B0B8" stroke-width="4.5" opacity="0.8"/>
+<!-- Yeşil fular -->
+<path d="M170 404Q280 472 390 404L400 438Q382 458 346 468Q280 486 214 468Q178 458 160 438Z" fill="url(#pnd-fular)" stroke="#2E743C" stroke-width="3.5"/>
+<path d="M198 452Q280 478 362 452C344 494 312 526 280 534C248 526 216 494 198 452Z" fill="url(#pnd-fular)" stroke="#2E743C" stroke-width="3.5"/>
+<path d="M188 438Q224 454 264 458" fill="none" stroke="#E4FFE0" stroke-width="5.5" opacity="0.85"/>
+
+</svg>

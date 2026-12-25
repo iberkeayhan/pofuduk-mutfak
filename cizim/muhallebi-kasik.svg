@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="130" height="380" viewBox="0 0 130 380" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+
+<linearGradient id="ksk-m" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#F7FAFC"/><stop offset="40%" stop-color="#DCE6EE"/><stop offset="85%" stop-color="#A5B8C6"/><stop offset="100%" stop-color="#7B91A2"/></linearGradient>
+<radialGradient id="ksk-ic" cx="35%" cy="32%" r="72%"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="55%" stop-color="#C8D7E2"/><stop offset="100%" stop-color="#8EA4B4"/></radialGradient>
+<linearGradient id="ksk-sap" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#FFB4C6"/><stop offset="48%" stop-color="#F27E9E"/><stop offset="100%" stop-color="#C65274"/></linearGradient>
+
+</defs>
+
+<path d="M58 136H72L76 232H54Z" fill="url(#ksk-m)" stroke="#62788A" stroke-width="3.5"/>
+<rect x="48" y="220" width="34" height="142" rx="17" fill="url(#ksk-sap)" stroke="#9A3A58" stroke-width="3.5"/>
+<path d="M58 236V344" fill="none" stroke="#FFE2EA" stroke-width="5" opacity="0.75"/>
+<ellipse cx="65" cy="76" rx="44" ry="62" fill="url(#ksk-m)" stroke="#62788A" stroke-width="4"/>
+<ellipse cx="65" cy="74" rx="34" ry="48" fill="url(#ksk-ic)"/>
+<path d="M44 50C48 34 58 28 70 30" fill="none" stroke="#FFFFFF" stroke-width="6" opacity="0.9"/>
+
+</svg>

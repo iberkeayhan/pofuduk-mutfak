@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="420" viewBox="0 0 420 420" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+
+<radialGradient id="mkr-tabak" cx="38%" cy="32%" r="74%"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="65%" stop-color="#FAF4EA"/><stop offset="100%" stop-color="#DECBB4"/></radialGradient>
+<radialGradient id="mkr-k" cx="38%" cy="30%" r="74%"><stop offset="0%" stop-color="#FFEBB0"/><stop offset="56%" stop-color="#E8B560"/><stop offset="100%" stop-color="#BA7A2A"/></radialGradient>
+
+</defs>
+
+<ellipse cx="210" cy="342" rx="166" ry="42" fill="#653719" opacity="0.24"/>
+<ellipse cx="210" cy="246" rx="180" ry="122" fill="url(#mkr-tabak)" stroke="#AE8E6C" stroke-width="4.5"/>
+<ellipse cx="210" cy="246" rx="146" ry="96" fill="none" stroke="#E4C8A4" stroke-width="4"/>
+<!-- Katlı krep -->
+<path d="M78 272C102 184 156 124 210 116C264 124 318 184 342 272C294 304 126 304 78 272Z" fill="url(#mkr-k)" stroke="#9A601E" stroke-width="4.5"/>
+<!-- Çikolata sos çizgisi -->
+<path d="M126 226Q166 196 210 218T292 224M116 258Q168 234 214 256T304 256" fill="none" stroke="#6B3A22" stroke-width="11"/>
+<path d="M128 224Q166 194 210 216T290 222" fill="none" stroke="#B67C5A" stroke-width="3.5" opacity="0.72"/>
+<!-- Muz dilimi -->
+<g transform="translate(158 214)">
+  <ellipse rx="28" ry="18" fill="#FFF3B8" stroke="#D2AE52" stroke-width="3.2"/>
+  <ellipse rx="18" ry="11" fill="#FFF9DC"/>
+</g>
+<!-- Çilek -->
+<g transform="translate(234 196)">
+  <path d="M0 -30C20 -30 30 -12 22 8C14 22 0 28 0 28C0 28 -14 22 -22 8C-30 -12 -20 -30 0 -30Z" fill="#EB4B5B" stroke="#A62A36" stroke-width="3.2"/>
+  <path d="M-14 -30Q0 -40 14 -30Q0 -22 -14 -30Z" fill="#5CB65C" stroke="#3A7F3A" stroke-width="2.2"/>
+  <circle cx="-8" cy="-10" r="2.2" fill="#FFE6A8"/><circle cx="8" cy="-8" r="2.2" fill="#FFE6A8"/><circle cx="0" cy="8" r="2.2" fill="#FFE6A8"/>
+</g>
+<!-- Yaban mersini -->
+<circle cx="282" cy="242" r="13" fill="#54569A" stroke="#323368" stroke-width="2.8"/>
+<circle cx="278" cy="238" r="3.5" fill="#A6A8E4" opacity="0.8"/>
+
+</svg>

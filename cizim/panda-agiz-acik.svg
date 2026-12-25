@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="620" viewBox="0 0 560 620" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+
+<clipPath id="pnd-agiz-kirp"><path d="M224 336Q280 348 336 336C344 374 320 406 280 406C240 406 216 374 224 336Z"/></clipPath>
+<linearGradient id="pnd-damak" x1="14%" y1="0%" x2="78%" y2="100%"><stop offset="0%" stop-color="#4A2428"/><stop offset="60%" stop-color="#76383E"/><stop offset="100%" stop-color="#A0545C"/></linearGradient>
+<radialGradient id="pnd-dil" cx="39%" cy="32%" r="73%"><stop offset="0%" stop-color="#FFC4BC"/><stop offset="60%" stop-color="#F2948E"/><stop offset="100%" stop-color="#CF6C68"/></radialGradient>
+
+</defs>
+
+<path d="M280 320V338" fill="none" stroke="#3E383C" stroke-width="4.5"/>
+<path d="M224 336Q280 348 336 336C344 374 320 406 280 406C240 406 216 374 224 336Z" fill="url(#pnd-damak)"/>
+<g clip-path="url(#pnd-agiz-kirp)">
+  <path d="M232 404C236 376 260 368 280 376C300 368 324 376 328 404C310 418 250 418 232 404Z" fill="url(#pnd-dil)"/>
+</g>
+<path d="M224 336Q280 348 336 336C344 374 320 406 280 406C240 406 216 374 224 336Z" fill="none" stroke="#3E383C" stroke-width="4.5"/>
+
+</svg>

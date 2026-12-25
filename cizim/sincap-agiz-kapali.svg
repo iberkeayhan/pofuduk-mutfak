@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="620" viewBox="0 0 560 620" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<linearGradient id="sincap-agiz-kapali-dis" x1="14%" y1="0%" x2="78%" y2="100%"><stop offset="0%" stop-color="#FFFFFB"/><stop offset="100%" stop-color="#F1E3C8"/></linearGradient>
+</defs>
+<path d="M264 352L265 370Q266 376 272 376Q279 376 280 371Q281 376 288 376Q294 376 295 370L296 352Q280 344 264 352Z" fill="url(#sincap-agiz-kapali-dis)" stroke="#B98F66" stroke-width="2.600"/><path d="M280 350V371" fill="none" stroke="#CDA77C" stroke-width="2.6"/><path d="M280 310V342" fill="none" stroke="#733A20" stroke-width="4.5"/><path d="M234 342Q250 370 280 344Q310 370 326 342" fill="none" stroke="#733A20" stroke-width="5.5"/><path d="M229 339q2 5 7 7M331 339q-2 5 -7 7" fill="none" stroke="#733A20" stroke-width="4"/><path d="M267 387Q280 393 293 387" fill="none" stroke="#D9AE80" stroke-width="4"/>
+</svg>

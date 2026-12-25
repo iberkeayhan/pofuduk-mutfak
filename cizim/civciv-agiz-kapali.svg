@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="620" viewBox="0 0 560 620" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+
+<linearGradient id="cv-gaga" x1="20%" y1="0%" x2="80%" y2="100%"><stop offset="0%" stop-color="#FFB84C"/><stop offset="55%" stop-color="#F08222"/><stop offset="100%" stop-color="#C45610"/></linearGradient>
+
+</defs>
+
+<path d="M236 322Q280 296 324 322Q314 360 280 368Q246 360 236 322Z" fill="url(#cv-gaga)" stroke="#8E3B0C" stroke-width="4"/>
+<path d="M242 328Q280 348 318 328" fill="none" stroke="#8E3B0C" stroke-width="4"/>
+<path d="M256 314Q274 308 292 312" fill="none" stroke="#FFE8B0" stroke-width="5" opacity="0.85"/>
+
+</svg>

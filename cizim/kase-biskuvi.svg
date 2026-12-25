@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="250" height="220" viewBox="0 0 250 220" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+
+<radialGradient id="kbsk-dis" cx="35%" cy="30%" r="75%"><stop offset="0%" stop-color="#FFE5B4"/><stop offset="55%" stop-color="#F0BA68"/><stop offset="100%" stop-color="#C68938"/></radialGradient>
+<linearGradient id="kbsk-ic" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#B87E32"/><stop offset="100%" stop-color="#F8D494"/></linearGradient>
+
+<radialGradient id="kbsk-b" cx="36%" cy="30%" r="74%"><stop offset="0%" stop-color="#FFE6B4"/><stop offset="55%" stop-color="#E5B268"/><stop offset="100%" stop-color="#B97F38"/></radialGradient>
+
+</defs>
+
+<ellipse cx="125" cy="196" rx="88" ry="16" fill="#653719" opacity="0.24"/>
+<path d="M24 106C24 166 64 198 125 198C186 198 226 166 226 106Z" fill="url(#kbsk-dis)" stroke="#946224" stroke-width="4"/>
+<ellipse cx="125" cy="106" rx="101" ry="34" fill="url(#kbsk-ic)" stroke="#946224" stroke-width="4"/>
+
+<g transform="translate(56 54) rotate(-14)"><rect width="68" height="48" rx="8" fill="url(#kbsk-b)" stroke="#8E5B22" stroke-width="3"/><circle cx="20" cy="18" r="2.5" fill="#8E5B22"/><circle cx="48" cy="18" r="2.5" fill="#8E5B22"/><circle cx="20" cy="32" r="2.5" fill="#8E5B22"/><circle cx="48" cy="32" r="2.5" fill="#8E5B22"/></g>
+<g transform="translate(116 48) rotate(12)"><rect width="68" height="48" rx="8" fill="url(#kbsk-b)" stroke="#8E5B22" stroke-width="3"/><circle cx="20" cy="18" r="2.5" fill="#8E5B22"/><circle cx="48" cy="18" r="2.5" fill="#8E5B22"/><circle cx="20" cy="32" r="2.5" fill="#8E5B22"/><circle cx="48" cy="32" r="2.5" fill="#8E5B22"/></g>
+<g transform="translate(88 74) rotate(-3)"><rect width="70" height="48" rx="8" fill="url(#kbsk-b)" stroke="#8E5B22" stroke-width="3"/><circle cx="22" cy="18" r="2.5" fill="#8E5B22"/><circle cx="48" cy="18" r="2.5" fill="#8E5B22"/><circle cx="22" cy="32" r="2.5" fill="#8E5B22"/><circle cx="48" cy="32" r="2.5" fill="#8E5B22"/></g>
+
+<path d="M36 124C44 156 68 178 102 184" fill="none" stroke="#FFFFFF" stroke-width="7" opacity="0.45"/>
+
+</svg>

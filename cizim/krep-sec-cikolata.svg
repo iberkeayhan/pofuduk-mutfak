@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="250" height="220" viewBox="0 0 250 220" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+
+<radialGradient id="ksc-dis" cx="35%" cy="30%" r="75%"><stop offset="0%" stop-color="#E8C9B0"/><stop offset="55%" stop-color="#C49572"/><stop offset="100%" stop-color="#946646"/></radialGradient>
+<linearGradient id="ksc-ic" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#6A3C24"/><stop offset="100%" stop-color="#8E5638"/></linearGradient>
+
+</defs>
+
+<ellipse cx="125" cy="196" rx="88" ry="16" fill="#653719" opacity="0.24"/>
+<path d="M24 106C24 166 64 198 125 198C186 198 226 166 226 106Z" fill="url(#ksc-dis)" stroke="#6E462C" stroke-width="4"/>
+<ellipse cx="125" cy="106" rx="101" ry="34" fill="url(#ksc-ic)" stroke="#6E462C" stroke-width="4"/>
+
+<ellipse cx="125" cy="108" rx="90" ry="28" fill="#6B3A22"/>
+<path d="M74 102Q106 90 144 96" fill="none" stroke="#B67C5A" stroke-width="7" opacity="0.72"/>
+
+<path d="M36 124C44 156 68 178 102 184" fill="none" stroke="#FFFFFF" stroke-width="7" opacity="0.45"/>
+
+</svg>

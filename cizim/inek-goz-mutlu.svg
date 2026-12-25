@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="620" viewBox="0 0 560 620" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+
+<linearGradient id="inek-mutlu-k" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#3E2216"/><stop offset="100%" stop-color="#6E422B"/></linearGradient>
+
+</defs>
+
+<path d="M182 254Q212 214 242 254M318 254Q348 214 378 254" fill="none" stroke="url(#inek-mutlu-k)" stroke-width="6.5"/>
+<path d="M186 244q-9 0 -14 -6M194 235q-6 -4 -8 -11" fill="none" stroke="#422618" stroke-width="4.6"/>
+<g transform="translate(560 0) scale(-1 1)"><path d="M186 244q-9 0 -14 -6M194 235q-6 -4 -8 -11" fill="none" stroke="#422618" stroke-width="4.6"/></g>
+<path d="M182 182Q200 168 220 174M340 174Q360 168 378 182" fill="none" stroke="#5A3D2E" stroke-width="6.5"/>
+
+</svg>

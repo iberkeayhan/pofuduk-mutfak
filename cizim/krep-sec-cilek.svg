@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="250" height="220" viewBox="0 0 250 220" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+
+<radialGradient id="kscl-dis" cx="35%" cy="30%" r="75%"><stop offset="0%" stop-color="#FFD4E0"/><stop offset="55%" stop-color="#F492AE"/><stop offset="100%" stop-color="#CC5C7E"/></radialGradient>
+<linearGradient id="kscl-ic" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#B64C6C"/><stop offset="100%" stop-color="#F8B0C4"/></linearGradient>
+
+</defs>
+
+<ellipse cx="125" cy="196" rx="88" ry="16" fill="#653719" opacity="0.24"/>
+<path d="M24 106C24 166 64 198 125 198C186 198 226 166 226 106Z" fill="url(#kscl-dis)" stroke="#963A56" stroke-width="4"/>
+<ellipse cx="125" cy="106" rx="101" ry="34" fill="url(#kscl-ic)" stroke="#963A56" stroke-width="4"/>
+
+<ellipse cx="125" cy="108" rx="90" ry="28" fill="#DE3E54"/>
+<path d="M76 102Q110 92 146 98" fill="none" stroke="#FFB8C4" stroke-width="7" opacity="0.78"/>
+<circle cx="104" cy="110" r="3" fill="#FFE6A8"/><circle cx="144" cy="108" r="3" fill="#FFE6A8"/><circle cx="124" cy="116" r="2.8" fill="#FFE6A8"/>
+
+<path d="M36 124C44 156 68 178 102 184" fill="none" stroke="#FFFFFF" stroke-width="7" opacity="0.45"/>
+
+</svg>

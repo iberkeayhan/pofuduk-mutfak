@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="620" viewBox="0 0 560 620" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+
+<radialGradient id="cv-goz-ak" cx="39%" cy="32%" r="73%"><stop offset="0%" stop-color="#FFFFFB"/><stop offset="78%" stop-color="#FFF9EE"/><stop offset="100%" stop-color="#E4D2BA"/></radialGradient>
+<radialGradient id="cv-goz-iris" cx="39%" cy="32%" r="73%"><stop offset="0%" stop-color="#8C5830"/><stop offset="55%" stop-color="#583216"/><stop offset="100%" stop-color="#341B0A"/></radialGradient>
+
+</defs>
+
+<g transform="translate(206 266) scale(1.32)">
+  <ellipse rx="21" ry="25" fill="url(#cv-goz-ak)" stroke="#683D18" stroke-width="2.8"/>
+  <path d="M-18 -14q-8 -2 -12 -8M-13 -22q-6 -5 -7 -10" fill="none" stroke="#5A3014" stroke-width="3.4"/>
+  <ellipse cx="3" cy="0" rx="16.5" ry="20.5" fill="url(#cv-goz-iris)"/>
+  <ellipse cx="3" cy="1" rx="10" ry="13.5" fill="#24120A"/>
+  <ellipse cx="-2" cy="-8" rx="6.6" ry="7" fill="#FFFFFF"/>
+  <ellipse cx="8" cy="9" rx="3.2" ry="3.4" fill="#FFECC8"/>
+</g>
+<g transform="translate(354 266) scale(1.32)">
+  <g transform="scale(-1 1)">
+    <ellipse rx="21" ry="25" fill="url(#cv-goz-ak)" stroke="#683D18" stroke-width="2.8"/>
+    <path d="M-18 -14q-8 -2 -12 -8M-13 -22q-6 -5 -7 -10" fill="none" stroke="#5A3014" stroke-width="3.4"/>
+  </g>
+  <ellipse cx="-3" cy="0" rx="16.5" ry="20.5" fill="url(#cv-goz-iris)"/>
+  <ellipse cx="-3" cy="1" rx="10" ry="13.5" fill="#24120A"/>
+  <ellipse cx="-8" cy="-8" rx="6.6" ry="7" fill="#FFFFFF"/>
+  <ellipse cx="2" cy="9" rx="3.2" ry="3.4" fill="#FFECC8"/>
+</g>
+
+</svg>

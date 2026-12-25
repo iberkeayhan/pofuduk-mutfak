@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="420" viewBox="0 0 420 420" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+
+<radialGradient id="mm-temas"><stop offset="0%" stop-color="#653719" stop-opacity="0.34"/><stop offset="75%" stop-color="#774929" stop-opacity="0.14"/><stop offset="100%" stop-color="#754728" stop-opacity="0"/></radialGradient>
+<radialGradient id="mm-kase" cx="35%" cy="28%" r="75%"><stop offset="0%" stop-color="#FFFDF8"/><stop offset="55%" stop-color="#FDEEE0"/><stop offset="100%" stop-color="#DFC1A2"/></radialGradient>
+<radialGradient id="mm-pud" cx="38%" cy="32%" r="72%"><stop offset="0%" stop-color="#FFFFFA"/><stop offset="60%" stop-color="#FFF3D8"/><stop offset="100%" stop-color="#E6CEA4"/></radialGradient>
+<radialGradient id="mm-bsk" cx="36%" cy="30%" r="74%"><stop offset="0%" stop-color="#FFE6B4"/><stop offset="55%" stop-color="#E5B268"/><stop offset="100%" stop-color="#B97F38"/></radialGradient>
+
+</defs>
+
+<ellipse cx="210" cy="364" rx="138" ry="22" fill="url(#mm-temas)"/>
+<!-- Kâse -->
+<path d="M150 330L140 356Q210 370 280 356L270 330Z" fill="url(#mm-kase)" stroke="#A68260" stroke-width="4"/>
+<path d="M48 188C48 286 112 346 210 346C308 346 372 286 372 188Z" fill="url(#mm-kase)" stroke="#A68260" stroke-width="4.5"/>
+<path d="M62 232Q210 280 358 232" fill="none" stroke="#F08A94" stroke-width="11"/>
+<!-- Muhallebi yüzeyi -->
+<ellipse cx="210" cy="188" rx="162" ry="64" fill="url(#mm-pud)" stroke="#C6AA82" stroke-width="4"/>
+<path d="M104 182Q164 156 238 164" fill="none" stroke="#FFFFFF" stroke-width="8" opacity="0.75"/>
+<!-- Tarçın serpintisi -->
+<g fill="#A65828" opacity="0.75">
+  <circle cx="152" cy="196" r="3.5"/><circle cx="176" cy="212" r="3"/><circle cx="204" cy="204" r="4"/>
+  <circle cx="236" cy="214" r="3.5"/><circle cx="262" cy="198" r="3"/><circle cx="192" cy="182" r="3"/>
+  <circle cx="222" cy="188" r="3.5"/><circle cx="168" cy="176" r="2.8"/><circle cx="246" cy="182" r="3"/>
+</g>
+<!-- Bisküvi -->
+<g transform="translate(224 94) rotate(24)">
+  <rect width="92" height="66" rx="10" fill="url(#mm-bsk)" stroke="#8E5B22" stroke-width="3.5"/>
+  <rect x="8" y="8" width="76" height="50" rx="6" fill="none" stroke="#C58E44" stroke-width="2" stroke-dasharray="5 4"/>
+  <circle cx="26" cy="24" r="3" fill="#8E5B22"/><circle cx="66" cy="24" r="3" fill="#8E5B22"/>
+  <circle cx="26" cy="44" r="3" fill="#8E5B22"/><circle cx="66" cy="44" r="3" fill="#8E5B22"/>
+</g>
+<!-- Muz dilimi -->
+<g transform="translate(128 160)">
+  <ellipse rx="32" ry="20" fill="#FFF3B8" stroke="#D2AE52" stroke-width="3.5"/>
+  <ellipse rx="22" ry="12" fill="#FFF9DC"/>
+  <circle cx="-6" cy="-2" r="2.2" fill="#C49D42"/><circle cx="6" cy="2" r="2.2" fill="#C49D42"/><circle cx="0" cy="-6" r="2" fill="#C49D42"/>
+</g>
+<!-- Çilek -->
+<g transform="translate(198 144)">
+  <path d="M0 -34C22 -34 34 -14 24 8C16 24 0 32 0 32C0 32 -16 24 -24 8C-34 -14 -22 -34 0 -34Z" fill="#EB4B5B" stroke="#A62A36" stroke-width="3.5"/>
+  <path d="M-16 -34Q0 -46 16 -34Q0 -24 -16 -34Z" fill="#5CB65C" stroke="#3A7F3A" stroke-width="2.5"/>
+  <circle cx="-9" cy="-12" r="2.5" fill="#FFE6A8"/><circle cx="9" cy="-10" r="2.5" fill="#FFE6A8"/>
+  <circle cx="-4" cy="6" r="2.5" fill="#FFE6A8"/><circle cx="8" cy="8" r="2.5" fill="#FFE6A8"/>
+</g>
+<!-- Yaban mersini -->
+<circle cx="264" cy="186" r="14" fill="#54569A" stroke="#323368" stroke-width="3"/>
+<circle cx="260" cy="181" r="4" fill="#A6A8E4" opacity="0.8"/>
+<circle cx="284" cy="196" r="13" fill="#4B4D8E" stroke="#323368" stroke-width="3"/>
+<circle cx="280" cy="192" r="3.5" fill="#A6A8E4" opacity="0.8"/>
+<path d="M80 248C98 296 136 326 184 334" fill="none" stroke="#FFFFFF" stroke-width="10" opacity="0.5"/>
+
+</svg>

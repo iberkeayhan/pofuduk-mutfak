@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="620" viewBox="0 0 560 620" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+
+<radialGradient id="pnd-cy"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="68%" stop-color="#FAF4EA" stop-opacity="0.95"/><stop offset="100%" stop-color="#E6DDD0" stop-opacity="0"/></radialGradient>
+
+</defs>
+
+<ellipse cx="202" cy="360" rx="44" ry="38" fill="url(#pnd-cy)"/>
+<ellipse cx="358" cy="360" rx="44" ry="38" fill="url(#pnd-cy)"/>
+<path d="M280 320V352" fill="none" stroke="#3E383C" stroke-width="4.5"/>
+<path d="M244 352Q262 374 280 358Q298 374 316 352" fill="none" stroke="#3E383C" stroke-width="5.5"/>
+<circle cx="232" cy="378" r="6" fill="#FFFFFF" stroke="#D8CEBE" stroke-width="2"/>
+<circle cx="328" cy="376" r="6" fill="#E05036" stroke="#A6321E" stroke-width="2"/>
+
+</svg>

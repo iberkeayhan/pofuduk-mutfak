@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="420" viewBox="0 0 560 420" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+
+<radialGradient id="mko-dis" cx="34%" cy="32%" r="76%"><stop offset="0%" stop-color="#FFFDF8"/><stop offset="48%" stop-color="#FDEEE0"/><stop offset="85%" stop-color="#E7CCB0"/><stop offset="100%" stop-color="#CFAF8E"/></radialGradient>
+<linearGradient id="mko-serit" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#E87C86"/><stop offset="50%" stop-color="#F7A8AE"/><stop offset="100%" stop-color="#E87C86"/></linearGradient>
+
+</defs>
+
+<path d="M46 154C46 202 150 240 280 240C410 240 514 202 514 154C514 286 430 374 280 374C130 374 46 286 46 154Z" fill="url(#mko-dis)" stroke="#B59370" stroke-width="4.5"/>
+<path d="M62 214Q280 278 498 214" fill="none" stroke="url(#mko-serit)" stroke-width="12" opacity="0.88"/>
+<g fill="#FFFDF8" opacity="0.9">
+  <circle cx="148" cy="264" r="9"/><circle cx="214" cy="284" r="9"/><circle cx="280" cy="292" r="9"/><circle cx="346" cy="284" r="9"/><circle cx="412" cy="264" r="9"/>
+</g>
+<path d="M46 154C46 202 150 240 280 240C410 240 514 202 514 154" fill="none" stroke="#FFFFFF" stroke-width="6" opacity="0.85"/>
+<path d="M84 228C104 294 152 338 214 352" fill="none" stroke="#FFFFFF" stroke-width="12" opacity="0.55"/>
+
+</svg>

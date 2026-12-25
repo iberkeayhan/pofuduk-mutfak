@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="360" viewBox="0 0 200 360" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+
+<linearGradient id="ez-sap" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#F6C892"/><stop offset="48%" stop-color="#DA9B5A"/><stop offset="100%" stop-color="#A66A30"/></linearGradient>
+<linearGradient id="ez-m" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#F6FAFC"/><stop offset="45%" stop-color="#C8D6E0"/><stop offset="100%" stop-color="#8A9EAC"/></linearGradient>
+
+</defs>
+
+<rect x="78" y="18" width="44" height="148" rx="22" fill="url(#ez-sap)" stroke="#7A481E" stroke-width="4"/>
+<path d="M90 36V148" fill="none" stroke="#FFF0D4" stroke-width="6" opacity="0.7"/>
+<path d="M92 164H108V244H92Z" fill="url(#ez-m)" stroke="#5E7282" stroke-width="3.5"/>
+<path d="M36 286C36 254 64 238 100 238C136 238 164 254 164 286L172 318C172 332 140 342 100 342C60 342 28 332 28 318Z" fill="url(#ez-m)" stroke="#5E7282" stroke-width="4.5"/>
+<path d="M46 312Q62 290 78 312T110 312T142 312T156 306" fill="none" stroke="#5E7282" stroke-width="5"/>
+<ellipse cx="100" cy="322" rx="68" ry="14" fill="none" stroke="#FFFFFF" stroke-width="4" opacity="0.65"/>
+
+</svg>

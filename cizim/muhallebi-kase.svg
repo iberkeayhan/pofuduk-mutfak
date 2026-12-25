@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="420" viewBox="0 0 560 420" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+
+<radialGradient id="mk-temas"><stop offset="0%" stop-color="#653719" stop-opacity="0.38"/><stop offset="75%" stop-color="#774929" stop-opacity="0.16"/><stop offset="100%" stop-color="#754728" stop-opacity="0"/></radialGradient>
+<linearGradient id="mk-ic" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#D8EBF2"/><stop offset="55%" stop-color="#EDF7FA"/><stop offset="100%" stop-color="#C6DFE8"/></linearGradient>
+<radialGradient id="mk-dis" cx="35%" cy="28%" r="75%"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="55%" stop-color="#FFF4E6"/><stop offset="100%" stop-color="#E5CEB2"/></radialGradient>
+
+</defs>
+
+<ellipse cx="280" cy="390" rx="205" ry="22" fill="url(#mk-temas)"/>
+<path d="M196 356L182 386Q280 404 378 386L364 356Z" fill="url(#mk-dis)" stroke="#B59370" stroke-width="4"/>
+<path d="M46 154C46 286 130 374 280 374C430 374 514 286 514 154Z" fill="url(#mk-dis)" stroke="#B59370" stroke-width="4.5"/>
+<ellipse cx="280" cy="154" rx="234" ry="86" fill="url(#mk-ic)" stroke="#B59370" stroke-width="4.5"/>
+<ellipse cx="280" cy="158" rx="216" ry="74" fill="#CBE2EC" opacity="0.5"/>
+
+</svg>

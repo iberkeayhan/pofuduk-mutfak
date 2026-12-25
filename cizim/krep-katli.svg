@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="320" viewBox="0 0 420 320" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+
+<radialGradient id="krk-g" cx="38%" cy="30%" r="74%"><stop offset="0%" stop-color="#FFEBB0"/><stop offset="56%" stop-color="#E8B560"/><stop offset="92%" stop-color="#C88834"/><stop offset="100%" stop-color="#A66A22"/></radialGradient>
+<linearGradient id="krk-alt" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#D89E4A"/><stop offset="100%" stop-color="#A86C24"/></linearGradient>
+
+</defs>
+
+<ellipse cx="210" cy="272" rx="170" ry="30" fill="#653719" opacity="0.22"/>
+<!-- Arka kat -->
+<path d="M54 248C56 144 134 52 210 44C286 52 364 144 366 248C310 278 110 278 54 248Z" fill="url(#krk-alt)" stroke="#8E581A" stroke-width="4.5"/>
+<!-- Ön kat (üçgen/yelpaze katlama) -->
+<path d="M44 236C74 134 146 66 210 56C274 66 346 134 376 236C320 274 100 274 44 236Z" fill="url(#krk-g)" stroke="#9A601E" stroke-width="4.5"/>
+<path d="M84 246Q210 204 336 246" fill="none" stroke="#B67628" stroke-width="4" opacity="0.5"/>
+<g fill="#B67428" opacity="0.32">
+  <ellipse cx="164" cy="148" rx="22" ry="14" transform="rotate(-18 164 148)"/>
+  <ellipse cx="256" cy="164" rx="24" ry="15" transform="rotate(14 256 164)"/>
+  <ellipse cx="206" cy="212" rx="26" ry="14"/>
+</g>
+<path d="M116 148C138 110 172 86 210 80" fill="none" stroke="#FFF6D6" stroke-width="9" opacity="0.62"/>
+
+</svg>

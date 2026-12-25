@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="620" viewBox="0 0 560 620" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+
+<radialGradient id="cv-temas"><stop offset="0%" stop-color="#653719" stop-opacity="0.36"/><stop offset="73%" stop-color="#774929" stop-opacity="0.18"/><stop offset="100%" stop-color="#754728" stop-opacity="0"/></radialGradient>
+<radialGradient id="cv-sari" cx="38%" cy="28%" r="74%"><stop offset="0%" stop-color="#FFF9B8"/><stop offset="45%" stop-color="#FFE15A"/><stop offset="84%" stop-color="#F2B82C"/><stop offset="100%" stop-color="#CC8E18"/></radialGradient>
+<radialGradient id="cv-karin" cx="42%" cy="32%" r="70%"><stop offset="0%" stop-color="#FFFFE4"/><stop offset="65%" stop-color="#FFF2A8"/><stop offset="100%" stop-color="#F2CC5C"/></radialGradient>
+<radialGradient id="cv-allik"><stop offset="0%" stop-color="#F47A68" stop-opacity="0.62"/><stop offset="62%" stop-color="#F8A28E" stop-opacity="0.28"/><stop offset="100%" stop-color="#FBC8B8" stop-opacity="0"/></radialGradient>
+<linearGradient id="cv-papyon" x1="10%" y1="0%" x2="90%" y2="100%"><stop offset="0%" stop-color="#9EE4FF"/><stop offset="50%" stop-color="#56B8E8"/><stop offset="100%" stop-color="#2E86B8"/></linearGradient>
+
+</defs>
+
+<ellipse cx="280" cy="596" rx="220" ry="20" fill="url(#cv-temas)"/>
+<!-- Gövde -->
+<path d="M168 398C124 442 118 522 132 590Q280 606 428 590C442 522 436 442 392 398Z" fill="url(#cv-sari)" stroke="#9A6814" stroke-width="3.5"/>
+<ellipse cx="280" cy="518" rx="92" ry="74" fill="url(#cv-karin)"/>
+<!-- Küçük kanatlar -->
+<path d="M158 438C104 454 78 504 94 552C106 584 148 592 184 574C198 566 196 544 188 518C182 496 186 466 178 442Z" fill="url(#cv-sari)" stroke="#9A6814" stroke-width="3.5"/>
+<path d="M110 526C114 498 130 474 150 460" fill="none" stroke="#FFFCE0" stroke-width="7" opacity="0.82"/>
+<g transform="translate(560 0) scale(-1 1)">
+  <path d="M158 438C104 454 78 504 94 552C106 584 148 592 184 574C198 566 196 544 188 518C182 496 186 466 178 442Z" fill="url(#cv-sari)" stroke="#9A6814" stroke-width="3.5"/>
+  <path d="M110 526C114 498 130 474 150 460" fill="none" stroke="#FFFCE0" stroke-width="7" opacity="0.82"/>
+</g>
+<!-- Tepe tüyü -->
+<path d="M254 120C244 88 256 60 274 52C272 72 280 82 286 88C294 68 310 58 326 62C316 82 316 98 314 116C298 128 266 130 254 120Z" fill="url(#cv-sari)" stroke="#9A6814" stroke-width="3.5"/>
+<path d="M268 78Q270 96 276 108" fill="none" stroke="#FFFCE0" stroke-width="4.5" opacity="0.8"/>
+<!-- Baş -->
+<path d="M280 110C362 110 434 162 446 244C454 294 446 346 416 382C382 418 334 432 280 432C226 432 178 418 144 382C114 346 106 294 114 244C126 162 198 110 280 110Z" fill="url(#cv-sari)" stroke="#9A6814" stroke-width="3.5"/>
+<path d="M158 182C182 146 224 128 268 128" fill="none" stroke="#FFFEE8" stroke-width="9" opacity="0.85"/>
+<!-- Allık -->
+<ellipse cx="164" cy="328" rx="34" ry="22" fill="url(#cv-allik)"/>
+<ellipse cx="396" cy="328" rx="34" ry="22" fill="url(#cv-allik)"/>
+<!-- Mavi papyon -->
+<path d="M280 434L224 406C212 426 212 454 226 472L280 448L334 472C348 454 348 426 336 406Z" fill="url(#cv-papyon)" stroke="#246A94" stroke-width="3.5"/>
+<circle cx="280" cy="442" r="18" fill="url(#cv-papyon)" stroke="#246A94" stroke-width="3.5"/>
+<path d="M234 422Q252 432 264 436" fill="none" stroke="#E4F8FF" stroke-width="4.5" opacity="0.8"/>
+
+</svg>

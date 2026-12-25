@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="250" height="220" viewBox="0 0 250 220" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+
+<radialGradient id="kpr-dis" cx="35%" cy="30%" r="75%"><stop offset="0%" stop-color="#FFF4C8"/><stop offset="55%" stop-color="#F2CE74"/><stop offset="100%" stop-color="#C99E42"/></radialGradient>
+<linearGradient id="kpr-ic" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#B58B34"/><stop offset="100%" stop-color="#F8DF9C"/></linearGradient>
+
+</defs>
+
+<ellipse cx="125" cy="196" rx="88" ry="16" fill="#653719" opacity="0.24"/>
+<path d="M24 106C24 166 64 198 125 198C186 198 226 166 226 106Z" fill="url(#kpr-dis)" stroke="#967024" stroke-width="4"/>
+<ellipse cx="125" cy="106" rx="101" ry="34" fill="url(#kpr-ic)" stroke="#967024" stroke-width="4"/>
+
+<path d="M38 112C50 76 84 48 125 48C166 48 200 76 212 112C196 132 164 138 125 138C86 138 54 132 38 112Z" fill="#FBE39E" stroke="#CFA856" stroke-width="3"/>
+<path d="M74 86Q108 66 146 72" fill="none" stroke="#FFFDF0" stroke-width="7" opacity="0.8"/>
+<path d="M92 106Q128 96 164 106" fill="none" stroke="#E0BE6C" stroke-width="4" opacity="0.6"/>
+<g fill="#5BA654" opacity="0.85"><circle cx="116" cy="82" r="3.5"/><circle cx="136" cy="92" r="3"/><circle cx="102" cy="96" r="3"/></g>
+
+<path d="M36 124C44 156 68 178 102 184" fill="none" stroke="#FFFFFF" stroke-width="7" opacity="0.45"/>
+
+</svg>

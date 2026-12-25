@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="620" viewBox="0 0 560 620" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+
+<clipPath id="inek-agiz-kirp"><path d="M222 346Q280 358 338 346C346 384 322 414 280 414C238 414 214 384 222 346Z"/></clipPath>
+<linearGradient id="inek-damak" x1="14%" y1="0%" x2="78%" y2="100%"><stop offset="0%" stop-color="#4E262A"/><stop offset="60%" stop-color="#763A40"/><stop offset="100%" stop-color="#A1565E"/></linearGradient>
+<radialGradient id="inek-dil" cx="39%" cy="32%" r="73%"><stop offset="0%" stop-color="#FFC6C0"/><stop offset="60%" stop-color="#F29894"/><stop offset="100%" stop-color="#D1706E"/></radialGradient>
+
+</defs>
+
+<path d="M222 346Q280 358 338 346C346 384 322 414 280 414C238 414 214 384 222 346Z" fill="url(#inek-damak)"/>
+<g clip-path="url(#inek-agiz-kirp)">
+  <path d="M232 412C236 382 260 374 280 383C300 374 324 382 328 412C310 426 250 426 232 412Z" fill="url(#inek-dil)"/>
+  <path d="M280 388V406" fill="none" stroke="#D1706E" stroke-width="3.5"/>
+</g>
+<path d="M222 346Q280 358 338 346C346 384 322 414 280 414C238 414 214 384 222 346Z" fill="none" stroke="#7A3642" stroke-width="4.5"/>
+
+</svg>

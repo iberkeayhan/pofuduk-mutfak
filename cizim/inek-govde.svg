@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="620" viewBox="0 0 560 620" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+
+<radialGradient id="inek-temas"><stop offset="0%" stop-color="#653719" stop-opacity="0.4"/><stop offset="73%" stop-color="#774929" stop-opacity="0.2"/><stop offset="100%" stop-color="#754728" stop-opacity="0"/></radialGradient>
+<radialGradient id="inek-krem" cx="38%" cy="30%" r="72%" fx="28%" fy="20%"><stop offset="0%" stop-color="#FFFFFB"/><stop offset="55%" stop-color="#FFF7EA"/><stop offset="88%" stop-color="#EFE0CA"/><stop offset="100%" stop-color="#D8C2A6"/></radialGradient>
+<radialGradient id="inek-leke" cx="35%" cy="30%" r="75%"><stop offset="0%" stop-color="#7B5B4A"/><stop offset="60%" stop-color="#583E32"/><stop offset="100%" stop-color="#3E2A21"/></radialGradient>
+<radialGradient id="inek-burun" cx="42%" cy="28%" r="72%"><stop offset="0%" stop-color="#FFD4D8"/><stop offset="52%" stop-color="#F7A7B2"/><stop offset="88%" stop-color="#E28392"/><stop offset="100%" stop-color="#C86878"/></radialGradient>
+<linearGradient id="inek-boynuz" x1="20%" y1="0%" x2="80%" y2="100%"><stop offset="0%" stop-color="#FFF3D2"/><stop offset="55%" stop-color="#E5C088"/><stop offset="100%" stop-color="#B88B52"/></linearGradient>
+<linearGradient id="inek-kulakic" x1="15%" y1="0%" x2="80%" y2="100%"><stop offset="0%" stop-color="#F4A5B0"/><stop offset="65%" stop-color="#FCC7CE"/><stop offset="100%" stop-color="#FFE4E7"/></linearGradient>
+<linearGradient id="inek-tasma" x1="15%" y1="0%" x2="85%" y2="100%"><stop offset="0%" stop-color="#FF8C82"/><stop offset="45%" stop-color="#E85A52"/><stop offset="100%" stop-color="#B63632"/></linearGradient>
+<radialGradient id="inek-can" cx="35%" cy="30%" r="72%"><stop offset="0%" stop-color="#FFF5B8"/><stop offset="45%" stop-color="#F6C84C"/><stop offset="85%" stop-color="#D49522"/><stop offset="100%" stop-color="#9E6814"/></radialGradient>
+<radialGradient id="inek-allik"><stop offset="0%" stop-color="#F0706E" stop-opacity="0.58"/><stop offset="62%" stop-color="#F69592" stop-opacity="0.28"/><stop offset="100%" stop-color="#F9B5B0" stop-opacity="0"/></radialGradient>
+<clipPath id="inek-bas-kirp"><path d="M280 108C354 106 416 144 434 206C446 242 454 276 448 318C440 384 374 426 280 426C186 426 120 384 112 318C106 276 114 242 126 206C144 144 206 106 280 108Z"/></clipPath>
+<clipPath id="inek-govde-kirp"><path d="M174 406C128 446 118 522 126 592Q280 606 434 592C442 522 432 446 386 406Z"/></clipPath>
+
+</defs>
+
+<ellipse cx="280" cy="596" rx="232" ry="20" fill="url(#inek-temas)"/>
+<!-- Gövde -->
+<path d="M174 406C128 446 118 522 126 592Q280 606 434 592C442 522 432 446 386 406Z" fill="url(#inek-krem)" stroke="#6B5040" stroke-width="3.5"/>
+<g clip-path="url(#inek-govde-kirp)">
+  <path d="M116 462C154 452 184 476 178 510C172 544 136 558 112 536Z" fill="url(#inek-leke)"/>
+  <path d="M368 482C402 470 444 494 446 534C448 566 412 586 382 568C354 550 344 496 368 482Z" fill="url(#inek-leke)"/>
+</g>
+<path d="M130 584Q280 600 430 584L432 592Q280 605 128 592Z" fill="#6E4E3A" opacity=".28"/>
+<!-- Kollar ve toynaklar -->
+<path d="M156 446C116 476 92 528 100 564C106 596 144 604 184 601C222 603 254 598 254 574C254 552 228 545 202 548C186 550 180 542 182 526C186 502 190 474 184 450Z" fill="url(#inek-krem)" stroke="#6B5040" stroke-width="3.5"/>
+<path d="M204 548C228 545 254 552 254 574C254 596 226 602 200 600C194 584 196 560 204 548Z" fill="url(#inek-leke)" stroke="#4C3528" stroke-width="3"/>
+<path d="M226 562V595" fill="none" stroke="#362219" stroke-width="3.5"/>
+<path d="M114 546C114 522 128 494 148 474" fill="none" stroke="#FFFFFF" stroke-width="7" opacity="0.85"/>
+<g transform="translate(560 0) scale(-1 1)">
+  <path d="M156 446C116 476 92 528 100 564C106 596 144 604 184 601C222 603 254 598 254 574C254 552 228 545 202 548C186 550 180 542 182 526C186 502 190 474 184 450Z" fill="url(#inek-krem)" stroke="#6B5040" stroke-width="3.5"/>
+  <path d="M204 548C228 545 254 552 254 574C254 596 226 602 200 600C194 584 196 560 204 548Z" fill="url(#inek-leke)" stroke="#4C3528" stroke-width="3"/>
+  <path d="M226 562V595" fill="none" stroke="#362219" stroke-width="3.5"/>
+  <path d="M114 546C114 522 128 494 148 474" fill="none" stroke="#FFFFFF" stroke-width="7" opacity="0.85"/>
+</g>
+<!-- Kulaklar -->
+<path d="M144 194C104 176 58 188 46 216C38 238 62 264 102 260C126 258 144 244 152 226Z" fill="url(#inek-krem)" stroke="#6B5040" stroke-width="3.5"/>
+<path d="M134 206C106 196 72 204 64 220C60 232 76 246 104 244C122 242 134 232 140 218Z" fill="url(#inek-kulakic)"/>
+<g transform="translate(560 0) scale(-1 1)">
+  <path d="M144 194C104 176 58 188 46 216C38 238 62 264 102 260C126 258 144 244 152 226Z" fill="url(#inek-leke)" stroke="#4C3528" stroke-width="3.5"/>
+  <path d="M134 206C106 196 72 204 64 220C60 232 76 246 104 244C122 242 134 232 140 218Z" fill="url(#inek-kulakic)"/>
+</g>
+<!-- Boynuzlar -->
+<path d="M174 148C154 114 156 76 178 58C188 74 194 94 208 118Z" fill="url(#inek-boynuz)" stroke="#855E34" stroke-width="3.5"/>
+<path d="M174 74C166 90 168 110 176 126" fill="none" stroke="#FFFDF2" stroke-width="5" opacity="0.85"/>
+<g transform="translate(560 0) scale(-1 1)">
+  <path d="M174 148C154 114 156 76 178 58C188 74 194 94 208 118Z" fill="url(#inek-boynuz)" stroke="#855E34" stroke-width="3.5"/>
+  <path d="M174 74C166 90 168 110 176 126" fill="none" stroke="#FFFDF2" stroke-width="5" opacity="0.85"/>
+</g>
+<!-- Baş -->
+<path d="M280 108C354 106 416 144 434 206C446 242 454 276 448 318C440 384 374 426 280 426C186 426 120 384 112 318C106 276 114 242 126 206C144 144 206 106 280 108Z" fill="url(#inek-krem)" stroke="#6B5040" stroke-width="3.5"/>
+<g clip-path="url(#inek-bas-kirp)">
+  <path d="M104 128C152 104 222 124 238 178C250 218 228 268 184 280C140 292 106 254 102 204Z" fill="url(#inek-leke)"/>
+  <path d="M372 110C418 116 456 164 452 214C448 242 420 250 398 232C374 212 356 154 372 110Z" fill="url(#inek-leke)"/>
+</g>
+<path d="M280 108C354 106 416 144 434 206C446 242 454 276 448 318C440 384 374 426 280 426C186 426 120 384 112 318C106 276 114 242 126 206C144 144 206 106 280 108Z" fill="none" stroke="#6B5040" stroke-width="3.5"/>
+<!-- Kakül -->
+<path d="M244 118C246 92 260 76 276 70C274 84 280 92 288 94C294 82 308 76 320 82C312 96 314 108 318 118C300 132 258 132 244 118Z" fill="url(#inek-leke)" stroke="#4C3528" stroke-width="3"/>
+<path d="M268 88Q270 102 278 110" fill="none" stroke="#A6826E" stroke-width="4" opacity="0.6"/>
+<!-- Parlama -->
+<path d="M164 172C182 146 212 132 246 128" fill="none" stroke="#FFFFFF" stroke-width="8" opacity="0.72"/>
+<!-- Pembe geniş inek burnu/ağzı bölgesi -->
+<path d="M280 282C354 282 406 310 406 356C406 402 352 430 280 430C208 430 154 402 154 356C154 310 206 282 280 282Z" fill="url(#inek-burun)" stroke="#A85262" stroke-width="3.5"/>
+<path d="M186 326C206 306 242 296 280 296" fill="none" stroke="#FFEFF1" stroke-width="7" opacity="0.75"/>
+<ellipse cx="164" cy="306" rx="28" ry="18" fill="url(#inek-allik)"/>
+<ellipse cx="396" cy="306" rx="28" ry="18" fill="url(#inek-allik)"/>
+<!-- Burun delikleri -->
+<ellipse cx="232" cy="322" rx="15" ry="11" transform="rotate(-14 232 322)" fill="#7A3642"/>
+<ellipse cx="328" cy="322" rx="15" ry="11" transform="rotate(14 328 322)" fill="#7A3642"/>
+<ellipse cx="228" cy="318" rx="4.5" ry="3" fill="#B56572" opacity="0.6"/>
+<ellipse cx="324" cy="318" rx="4.5" ry="3" fill="#B56572" opacity="0.6"/>
+<!-- Kırmızı tasma ve altın çan -->
+<path d="M170 404Q280 472 390 404L400 436Q384 456 348 466Q280 484 212 466Q176 456 160 436Z" fill="url(#inek-tasma)" stroke="#8E2824" stroke-width="3.5"/>
+<path d="M186 436Q222 452 262 456" fill="none" stroke="#FFCCC6" stroke-width="5.5" opacity="0.85"/>
+<circle cx="280" cy="488" r="30" fill="url(#inek-can)" stroke="#8B5A12" stroke-width="3.5"/>
+<path d="M256 488H304" fill="none" stroke="#9E6814" stroke-width="3"/>
+<circle cx="280" cy="498" r="6" fill="#6E440B"/>
+<path d="M264 474Q274 466 286 468" fill="none" stroke="#FFFCE0" stroke-width="5" opacity="0.9"/>
+
+</svg>

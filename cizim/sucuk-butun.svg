@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="240" viewBox="0 0 420 240" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<radialGradient id="sucuk-butun-temas"><stop offset="0%" stop-color="#653719" stop-opacity="0.4"/><stop offset="73%" stop-color="#774929" stop-opacity="0.212"/><stop offset="100%" stop-color="#754728" stop-opacity="0"/></radialGradient>
+<linearGradient id="sucuk-butun-et" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#EE7460"/><stop offset="34%" stop-color="#D24A3A"/><stop offset="76%" stop-color="#A9322A"/><stop offset="100%" stop-color="#7F231F"/></linearGradient>
+<linearGradient id="sucuk-butun-ip" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFF3D6"/><stop offset="100%" stop-color="#D9B27A"/></linearGradient>
+</defs>
+<ellipse cx="208" cy="188" rx="190" ry="26" fill="url(#sucuk-butun-temas)"/>
+<path d="M392 116C404 104 416 100 414 116C417 132 404 130 392 122Z" fill="#B9382E" stroke="#7C2822" stroke-width="3.5"/>
+<path d="M28 116C16 104 4 100 6 116C3 132 16 130 28 122Z" fill="#B9382E" stroke="#7C2822" stroke-width="3.5"/>
+<path d="M30 118C30 74 62 58 108 52C170 44 248 44 312 52C360 58 392 76 392 118C392 160 360 176 314 180C248 188 170 188 106 180C60 176 30 160 30 118Z" fill="url(#sucuk-butun-et)" stroke="#7C2822" stroke-width="4"/>
+<g fill="#FFD0B0" opacity="0.85"><ellipse cx="62" cy="96" rx="8.2" ry="5.4" transform="rotate(0 62 96)"/><ellipse cx="84" cy="138" rx="9.4" ry="5.3" transform="rotate(-48 84 138)"/><ellipse cx="104" cy="78" rx="9.0" ry="8.2" transform="rotate(47 104 78)"/><ellipse cx="122" cy="118" rx="7.3" ry="6.8" transform="rotate(-4 122 118)"/><ellipse cx="140" cy="156" rx="8.4" ry="5.6" transform="rotate(-37 140 156)"/><ellipse cx="158" cy="88" rx="8.3" ry="8.3" transform="rotate(-47 158 88)"/><ellipse cx="176" cy="128" rx="11.1" ry="7.8" transform="rotate(-16 176 128)"/><ellipse cx="198" cy="68" rx="8.0" ry="6.1" transform="rotate(30 198 68)"/><ellipse cx="206" cy="150" rx="11.3" ry="8.4" transform="rotate(-3 206 150)"/><ellipse cx="222" cy="104" rx="7.4" ry="7.1" transform="rotate(35 222 104)"/><ellipse cx="246" cy="82" rx="8.9" ry="5.9" transform="rotate(-19 246 82)"/><ellipse cx="252" cy="140" rx="9.4" ry="5.3" transform="rotate(20 252 140)"/><ellipse cx="276" cy="112" rx="11.2" ry="5.0" transform="rotate(-13 276 112)"/><ellipse cx="292" cy="76" rx="9.9" ry="8.1" transform="rotate(47 292 76)"/><ellipse cx="300" cy="150" rx="9.5" ry="6.4" transform="rotate(26 300 150)"/><ellipse cx="318" cy="120" rx="8.4" ry="6.6" transform="rotate(-21 318 120)"/><ellipse cx="338" cy="92" rx="8.5" ry="7.8" transform="rotate(-45 338 92)"/><ellipse cx="346" cy="134" rx="7.4" ry="6.6" transform="rotate(-15 346 134)"/></g>
+<path d="M44 140C70 172 130 178 210 178C290 178 352 172 378 140" fill="none" stroke="#5E1916" stroke-width="9" opacity="0.28"/>
+<path d="M58 88C76 70 112 64 170 60M196 58q14 0 24 1" fill="none" stroke="#FFE6D6" stroke-width="10" opacity="0.8"/>
+<path d="M34 98q-9 20 0 42M388 98q9 20 0 42" fill="none" stroke="url(#sucuk-butun-ip)" stroke-width="9"/>
+<path d="M36 100q-8 18 0 38M386 100q8 18 0 38" fill="none" stroke="#B98A4E" stroke-width="1.8" opacity="0.8"/>
+</svg>

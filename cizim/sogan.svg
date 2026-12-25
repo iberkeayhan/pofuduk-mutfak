@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="140" viewBox="0 0 140 140" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+
+</defs>
+
+<circle cx="70" cy="70" r="46" fill="#FFFDF6" stroke="#D2B68A" stroke-width="4"/>
+<circle cx="70" cy="70" r="34" fill="none" stroke="#E4CCA4" stroke-width="3.5"/>
+<circle cx="70" cy="70" r="22" fill="none" stroke="#E4CCA4" stroke-width="3"/>
+<circle cx="70" cy="70" r="10" fill="#F6E6C6"/>
+
+</svg>

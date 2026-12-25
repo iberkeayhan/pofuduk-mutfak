@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="260" viewBox="0 0 180 260" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+
+<linearGradient id="nn-cam" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#A8E29E"/><stop offset="35%" stop-color="#62B262"/><stop offset="75%" stop-color="#3E8842"/><stop offset="100%" stop-color="#28622C"/></linearGradient>
+<linearGradient id="nn-kapak" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#F6FAFC"/><stop offset="42%" stop-color="#D2E0E8"/><stop offset="100%" stop-color="#96ABB8"/></linearGradient>
+
+</defs>
+
+<ellipse cx="90" cy="244" rx="56" ry="11" fill="#653719" opacity="0.24"/>
+<path d="M46 84L34 218C34 234 56 244 90 244C124 244 146 234 146 218L134 84Z" fill="url(#nn-cam)" stroke="#245628" stroke-width="4"/>
+<rect x="42" y="138" width="96" height="58" rx="10" fill="#FFF8EA" stroke="#78A86C" stroke-width="3"/>
+<path d="M68 178C72 156 96 146 114 152C110 174 88 184 68 178Z" fill="#52A656" stroke="#28642C" stroke-width="2.5"/>
+<path d="M74 174L104 158" fill="none" stroke="#C8F2BE" stroke-width="2.5"/>
+<path d="M52 52C52 34 68 24 90 24C112 24 128 34 128 52L134 86H46Z" fill="url(#nn-kapak)" stroke="#627888" stroke-width="4"/>
+<g fill="#4A5C68"><circle cx="72" cy="44" r="3.5"/><circle cx="90" cy="40" r="3.5"/><circle cx="108" cy="44" r="3.5"/></g>
+<path d="M54 96L46 214" fill="none" stroke="#FFFFFF" stroke-width="7" opacity="0.38"/>
+
+</svg>

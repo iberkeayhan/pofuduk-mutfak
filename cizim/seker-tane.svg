@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+
+<radialGradient id="st-g" cx="38%" cy="30%" r="70%"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="65%" stop-color="#F4F8FF"/><stop offset="100%" stop-color="#D3DFEE"/></radialGradient>
+
+</defs>
+
+<path d="M18 82C26 48 48 26 60 26C72 26 94 48 102 82C90 96 76 100 60 100C44 100 30 96 18 82Z" fill="url(#st-g)" stroke="#B8C8DC" stroke-width="3"/>
+<polygon points="48,54 54,60 48,66 42,60" fill="#FFFFFF"/>
+<polygon points="72,62 78,68 72,74 66,68" fill="#FFFFFF"/>
+<polygon points="58,76 64,82 58,88 52,82" fill="#FFFFFF"/>
+
+</svg>

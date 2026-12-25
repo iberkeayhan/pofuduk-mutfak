@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="250" height="220" viewBox="0 0 250 220" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+
+<radialGradient id="ksek-dis" cx="35%" cy="30%" r="75%"><stop offset="0%" stop-color="#FFD4E2"/><stop offset="55%" stop-color="#F49BB8"/><stop offset="100%" stop-color="#D16A8C"/></radialGradient>
+<linearGradient id="ksek-ic" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#C46383"/><stop offset="100%" stop-color="#F9B8CE"/></linearGradient>
+
+<radialGradient id="ksek-s" cx="40%" cy="30%" r="70%"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="68%" stop-color="#F4F8FF"/><stop offset="100%" stop-color="#D8E2F0"/></radialGradient>
+
+</defs>
+
+<ellipse cx="125" cy="196" rx="88" ry="16" fill="#653719" opacity="0.24"/>
+<path d="M24 106C24 166 64 198 125 198C186 198 226 166 226 106Z" fill="url(#ksek-dis)" stroke="#A84E6D" stroke-width="4"/>
+<ellipse cx="125" cy="106" rx="101" ry="34" fill="url(#ksek-ic)" stroke="#A84E6D" stroke-width="4"/>
+
+<path d="M40 110C54 78 88 52 125 52C162 52 196 78 210 110C194 130 162 136 125 136C88 136 56 130 40 110Z" fill="url(#ksek-s)" stroke="#C6D2E4" stroke-width="3"/>
+<g fill="#FFFFFF" opacity="0.95">
+  <polygon points="94,74 100,80 94,86 88,80"/>
+  <polygon points="134,64 140,70 134,76 128,70"/>
+  <polygon points="162,88 168,94 162,100 156,94"/>
+  <polygon points="112,104 118,110 112,116 106,110"/>
+  <polygon points="146,112 151,117 146,122 141,117"/>
+</g>
+
+<path d="M36 124C44 156 68 178 102 184" fill="none" stroke="#FFFFFF" stroke-width="7" opacity="0.45"/>
+
+</svg>
